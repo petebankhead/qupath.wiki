@@ -5,7 +5,7 @@ The *Viewer* is the main QuPath component in which images are shown.  This secti
 ### Using a mouse (default mode)
 
 #### Panning
-Select the *Move* tool <img src="images/icons/Move.png" style="width: 25px;"/>, then click on the image and drag to move it.
+Select the *Move* tool <img src="images/icons/Move.png" width="25px"/>, then click on the image and drag to move it.
 
 If another tool is currently selected, press *spacebar* to temporarily activate the *Move* tool.  Releasing the *spacebar* returns to the previously selected tool.
 
@@ -20,7 +20,7 @@ Alternatively, to move quickly to a specific region simply click on the area you
 Use the scroll wheel to zoom in and out.
 
 
-> **If everything seems inverted:** In some cases, it may appear that scrolling makes things move in the opposite direction from what is expected.  This can happen, for example, when using a Mac with *Scroll direction: natural* turned off in the *System Preferences*.  If this affects you, open QuPath's *Preferences* panel <img src="images/icons/Cog.png" style="width: 25px;"/> (*Edit &rarr; Preferences...*) and change the setting for *Invert scrolling*.  It should behave better afterwards.
+> **If everything seems inverted:** In some cases, it may appear that scrolling makes things move in the opposite direction from what is expected.  This can happen, for example, when using a Mac with *Scroll direction: natural* turned off in the *System Preferences*.  If this affects you, open QuPath's *Preferences* panel <img src="images/icons/Cog.png" width="25px"/> (*Edit &rarr; Preferences...*) and change the setting for *Invert scrolling*.  It should behave better afterwards.
 
 
 

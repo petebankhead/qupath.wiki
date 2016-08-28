@@ -17,19 +17,19 @@ This section describes the main tools that are available.
 
 ## Drawing tools
 
-#### <img src="images/icons/Rectangle.png" style="width: 50px;"/> Rectangle tool
+#### <img src="images/icons/Rectangle.png" width="50px"/> Rectangle tool
 
 The most basic drawing tool is the *Rectangle tool*.  Click on the starting point within the image and drag the mouse to the opposite corner of the desired rectangle, then release.  Holding *Shift* down while drawing a rectangle will constrain the shape to be square.
 
-#### <img src="images/icons/Ellipse.png" style="width: 50px;"/> Ellipse tool
+#### <img src="images/icons/Ellipse.png" width="50px"/> Ellipse tool
 The *Ellipse tool* works in much the same way as the *Rectangle tool*, except will end up providing an elliptical region instead.
 
 > Rather than drawing rectangles or ellipses, *Objects &rarr; Specify annotation* can be used to set coordinates exactly - and thereby give more control over the exact size and/or location.
 
-#### <img src="images/icons/Line.png" style="width: 50px;"/> Line tool
+#### <img src="images/icons/Line.png" width="50px"/> Line tool
 Lines can be drawn using the *Line tool*, and clicking once for the starting point, and *double-clicking* for the end point.
 
-#### <img src="images/icons/Polygon.png" style="width: 50px;"/>  Polygon tool
+#### <img src="images/icons/Polygon.png" width="50px"/>  Polygon tool
 The *Polygon tool* is a good standard for drawing around regions.  It can be used in one of two ways:
 
 * Click where each vertex should be
@@ -42,7 +42,7 @@ In both cases, the ROI is finished by *double-clicking* on the image at the loca
 > Currently, all polygon ROIs in QuPath are 'closed'.  It's not possible to draw a 'polyline'.
 
 
-#### <img src="images/icons/Brush.png" style="width: 50px;"/> Brush tool
+#### <img src="images/icons/Brush.png" width="50px"/> Brush tool
 The *Brush tool* is probably the drawing tool I use the most for annotating regions.  The idea is simple: it each click of the brush selects a small circle, but by dragging the mouse across the image then a region is 'painted' that way.
 
 This would have limited call for excitement, but the *Brush tool* within QuPath has a few particularly useful features:
@@ -54,14 +54,14 @@ This would have limited call for excitement, but the *Brush tool* within QuPath 
 You can change the absolute size of the brush in the settings, and also optionally turn off the size adaption according to zoom.
 
 
-#### <img src="images/icons/Wand.png" style="width: 50px;"/> Wand tool
+#### <img src="images/icons/Wand.png" width="50px"/> Wand tool
 The *Wand tool* is like a more enthusiastic brush tool.  Not content with painting only a small circular region, it will spread out into a much larger circle - but only for so long as the pixels have intensities similar to the one that was clicked on.
 
 This provides a very powerful way to annotate regions quickly and with a high level of accuracy... provided they are substantially darker or lighter than the surroundings.  It can also work well in selecting dense areas of cells surrounding by more space.  But if the contrast is lower, the wand can appear to go out of control... and it's best to revert back to the 'standard' *Brush tool*.
 
 > Like the *Brush tool*, the *Wand tool* adapts according to magnification: zoom out to select large regions, zoom in to select smaller, more detailed regions.
 
-#### <img src="images/icons/Points.png" style="width: 50px;"/> Points tool
+#### <img src="images/icons/Points.png" width="50px"/> Points tool
 This is something of a special case, covered in the next section...
 
 
