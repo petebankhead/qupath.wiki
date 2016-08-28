@@ -34,7 +34,7 @@
 7. Automation
  * Workflows
  * Introduction to scripting
- * [[Improved scripting with IntelliJ]]
+ * [[Groovy scripting with IntelliJ]]
 8. [[Data exchange]]
  * [[Working with ImageJ]]
  * [[Working with MATLAB]]
