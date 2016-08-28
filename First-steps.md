@@ -149,7 +149,7 @@ If you draw an annotation you don't like, you can delete it from the annotation 
 
 > Mostly, this 'just works'.  But if you are **deleting an object that contains other objects inside it**, then QuPath will ask you if you want to *'Keep the descendant object(s)'*.  If you click *Yes* (or press *Enter*), this only the selected object will be removed.  If you click *No*, then both the selected annotation and all the annotations inside it will be removed.  If you click *Cancel*, nothing will be removed.
 
-> For more information on the strange use of the word *descendant*, see [Understanding object hierarchies](hierarchies.md).
+> For more information on the strange use of the word *descendant*, see [[Object hierarchies]].
 
 
 ### Detecting cells
@@ -188,7 +188,7 @@ These cells are your first **detection objects**.
 As your collections of objects grow on the image, it may start to become cluttered or confusing.  There are four useful toolbar buttons that can help customize how the objects are displayed. These are:
 
 * <img src="images/icons/Annotations.png" width="25px"/> **Show and hide annotations** - shortcut **A**
-* <img src="images/icons/TMA_grid.png" width="25px"/> **Show and hide a TMA grid** (only relevant for [**tissue microarrays**](tmas.md)) - shortcut **G**
+* <img src="images/icons/TMA_grid.png" width="25px"/> **Show and hide a TMA grid** (only relevant for [[Tissue microarrays]]) - shortcut **G**
 * <img src="images/icons/Detections.png" width="25px"/> **Show and hide detections** - shortcut **H** (for 'hide')
 * <img src="images/icons/Detections_fill.png" width="25px"/> **Fill and unfill detections** - shortcut **F**
 
