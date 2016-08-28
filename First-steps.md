@@ -69,7 +69,7 @@ To **pan** around a large image within QuPath, first make sure that the **Move**
 
 Alternatively, you can click on the **Overview image** in the top right to automatically jump to a specific region.
 
-> For other methods to navigate large images - including multitouch support for touchpads, touch-sensitive screens and 3D mice - see [**Viewing images**](viewer_controls.md).
+> For other methods to navigate large images - including multitouch support for touchpads, touch-sensitive screens and 3D mice - see [[Viewing images]].
 
 <center>
 ![Image overview](images/steps_overview.jpg)
@@ -97,7 +97,7 @@ Usually, you end up with a small number of annotations relating to larger region
 > If you've used **ImageJ**, *objects* perform much of the same function as ImageJ's *ROIs* (*Regions of interest*).  However objects are a bit more sophisticated: they not only represent regions, but they also have their own lists of measurements and classifications, and can store relationships to other objects as well. This distinction is part of what makes QuPath a better fit for some applications (such as digital pathology), but ImageJ for others.
 
 <!-- -->
-> For a deeper discussion of objects and why they matter so much, see the [Concepts](concepts.md) section.
+> For a deeper discussion of objects and why they matter so much, see the [[QuPath concepts]] section.
 
 
 ### Drawing annotations
