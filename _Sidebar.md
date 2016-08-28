@@ -38,6 +38,7 @@
 8. [[Data exchange]]
  * [[Working with ImageJ]]
  * [[Working with MATLAB]]
+ * [[Working with R]]
  * [[Working with Python]]
  * [[Working with Weka]]
 9. [[QuPath for Developers]]
