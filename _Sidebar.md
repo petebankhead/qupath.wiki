@@ -1,3 +1,5 @@
+[[Home]]
+
 0. [[What is QuPath?]]
  * [[System requirements]]
  * [[Installing QuPath]]
