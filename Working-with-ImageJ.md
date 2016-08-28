@@ -28,13 +28,13 @@ In general, ImageJ can't open whole slide images directly - the images are just 
 
 Using the excellent [Bio-Formats plugin](https://www.openmicroscopy.org/site/support/bio-formats5.1/users/imagej/) it's possible to open some cropped regions of whole slide images within ImageJ, but this involves entering the coordinates for the desired region - which isn't always very easy to do.
 
-The alternative is to open the image within QuPath, and interactively draw an annotation around any region of interest.  Then by clicking on the *Send region to ImageJ* command <img src="images/icons/Extract_image.svg" style="width: 25px;"/>, ImageJ can be launched and passed the pixels from within the selected region.  Like ImageJ, QuPath can make use of Bio-Formats to enable support for all the same file formats.
+The alternative is to open the image within QuPath, and interactively draw an annotation around any region of interest.  Then by clicking on the *Send region to ImageJ* command <img src="images/icons/Extract_image.png" width="25px"/>, ImageJ can be launched and passed the pixels from within the selected region.  Like ImageJ, QuPath can make use of Bio-Formats to enable support for all the same file formats.
 
 When running *Send region to ImageJ* it is also possible to control the *downsampling* of the region that is passed.  Here, higher numbers indicate smaller images or, equivalently, lower magnification.  If the downsampling factor is 1, then the full resolution image will be sent.  If it is 2, then the width and height will both be divided by 2 and the image rescaled accordingly.
 
 Finally, this also works with color transforms and with objects.  For example, using the *Brightness/Contrast...* dialog (or by pressing one of the numeric keys) it is possible to apply color deconvolution or to digitally separate the stains.  Running *Send region to ImageJ* then will pass the *transformed* pixels, not the raw values.  If there are QuPath objects within the region selected, these will be converted to ImageJ ROIs and passed as well.
 
-> There is also a *Send snapshot to ImageJ* <img src="images/icons/Screenshot.svg" style="width: 25px;"/>.  This will also launch ImageJ, this time giving it a screenshot from the current viewer instead of raw pixel values.
+> There is also a *Send snapshot to ImageJ* <img src="images/icons/Screenshot.png" width="25px"/>.  This will also launch ImageJ, this time giving it a screenshot from the current viewer instead of raw pixel values.
 
 
 Accessing ImageJ plugins
