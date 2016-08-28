@@ -5,10 +5,10 @@ Projects provide a means to:
 
 * Group together related images
 * Easily switch between images (by clicking on thumbnails in the project image list)
-* Manage *.qpdata* files for you, storing them together
+* Organize your *.qpdata* files, along with scripts, classifiers and other useful things
 * View a larger thumbnail and some file data by hovering the mouse over an image, without needing to open it fully
 
-For any serious studies using QuPath, you will almost certainly want to make a project to contain your images.
+For any serious studies using QuPath where you need to work with more than one image, you will almost certainly want to make a project.
 
 <center>
 ![Importing images to project](images/project_images.jpg)
@@ -19,7 +19,7 @@ For any serious studies using QuPath, you will almost certainly want to make a p
 ## Creating a project
 To create a project, choose *File &rarr; Project... &rarr; Create new project*.  You will then have to select a folder in which the project will be made.
 
-> **Warning!**  The new project folder must be empty. QuPath will assume it's allowed to do whatever you like within the folder you give it - which may include overwriting files.  For this reason, it's best to leave the management of that folder entirely up to QuPath and to avoid adding, removing or renaming files manually within it (at least unless you've read the [Project structure](project_structure.md) section thoroughly).
+> **Warning!**  The new project folder must be empty. QuPath will assume it's allowed to do whatever you like within the folder you give it - which may include overwriting files.  For this reason, it's best to leave the management of that folder entirely up to QuPath and to avoid adding, removing or renaming files manually within it (at least unless you've read the [[Project structure]] section thoroughly).
 
 ## Adding single images to a project
 Once a project has been created and opened, any time you open another image you will be asked whether you want to add it to the project.  If so, it will appear in the list shown on the *Project* tab of the left-hand panel, along with a thumbnail image.
@@ -45,6 +45,6 @@ It isn't yet possible to correct any errors here from within QuPath's main user 
 
 
 ## The future of projects
-For now, QuPath's projects are rather simple.  At some point it's planned to make them rather more sophisticated, and able to represent more complicated relationships between images or to store additional data (e.g. algorithm parameters or classifiers)... but not yet.
+For now, QuPath's projects are rather simple.  At some point it's planned to make them rather more sophisticated, and able to represent more complicated relationships between images or to store additional data... but not everything is there yet.
 
-> If you would like more of the technical details about projects as they currently are - which can help overcome some of their limitations - see the [Project structure](project_structure.md) section.
+> If you would like more of the technical details about projects as they currently are - which can help overcome some of their limitations - see the [[Project structure]] section.
