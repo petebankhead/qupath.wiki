@@ -2,7 +2,7 @@
  * [[System requirements]]
  * [[Installing QuPath]]
 1. [[Getting started]]
- * [First steps]]
+ * [[First steps]]
  * [[Viewing images]]
  * [[Drawing regions]]
  * [[Counting cells]]
