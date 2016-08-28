@@ -13,6 +13,6 @@ When QuPath is installed at started for the first time, it will allow itself a d
 
 There are three main things to note about this setting:
 
-* The setting is is megabytes (rather than gigabytes), so if you want approximately 4 GB you should type 4000 (in truth, you'll probably get a bit less after conversion).
+* The setting is in megabytes (rather than gigabytes), so if you want approximately 4 GB you should type 4000 (in truth, you'll probably get a bit less after conversion).
 * You want to make sure the value you enter leaves your computer enough RAM to do everything else it needs.  So if you only have 4 GB RAM, then you should restrict QuPath to something much less (e.g. 2 GB... or 2000 MB).  This may limit your ability to do complex analysis, but it should be fine for viewing images and making some measurements.
 * One of the things that uses most memory is when you run memory-intensity commands in parallel, e.g. to detect cells.  If you're struggling with not having enough RAM for your analysis to complete successfully, you can instruct QuPath to try doing fewer tasks in parallel by reducing the *Number of processors for parallel commands* setting.  By default, this uses all the processors you've got - but that might be too much.  (Incidentally, increasing this value above the number of processors you have is probably not a good idea.)
