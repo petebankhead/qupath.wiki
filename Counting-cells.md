@@ -18,7 +18,7 @@ Fully automated analysis, in which QuPath itself is trained to identify the regi
 ## Manual cell counting
 
 ### Choosing a region
-The first task is to find a suitable region in which cells should be counted, using the [viewer controls](viewer_controls.md) to browse around the slide.
+The first task is to find a suitable region in which cells should be counted, using the controls described in [[Viewing images]] to browse around the slide.
 
 <center>
 ![Ki67 counting region](images/counting_region.jpg)
@@ -47,7 +47,7 @@ To begin counting in earnest, choose the **Point tool** in the toolbar <img src=
 <div style="font-style: italic;" >Starting to count</div><br/>
 </center>
 
-After you have clicked for a while, you may want to start counting cells of a different class (e.g. negative).  Pressing the *Add* button in the counting panel will start a new annotation to collect your new set of points, but it's likely you'll want to distinguish between points more clearly.  You can do this by double-clicking on an entry in the counting panel, and setting a more informative name and color.  Whenever you click on the image, you will add points to whichever entry in the list is selected.
+After you have clicked for a while, you may want to start counting cells of a different class (e.g. 'negative').  Pressing the *Add* button in the counting panel will start a new annotation to collect your new set of points, but it's likely you'll want to distinguish between points more clearly.  You can do this by double-clicking on an entry in the counting panel, and setting a more informative name and color.  Whenever you click on the image, you will add points to whichever entry in the list is selected.
 
 <center>
 ![Continuing to count](images/counting_manual_continued.jpg)
@@ -56,22 +56,22 @@ After you have clicked for a while, you may want to start counting cells of a di
 
 
 ### Saving & exporting
-Once you're finished, you may only need to read off the number of points from the list.  If you [save image as normal](first_steps.md), the points will be included in the *.qpdata* file and can be recovered that way if necessary.  This is the preferred method of saving if you want to contain working on the data with QuPath.
+Once you're finished, you may only need to read off the number of points from the list.  If you [save the image data as normal](First steps.md), the points will be included in the *.qpdata* file and can be recovered that way if necessary.  This is the preferred method of saving if you want to contain working on the data with QuPath.
 
-However you can also select the *Save points* option in the counting panel if you would like to export the coordinates of all your points for import elsewhere.  This will save the coordinates in a simple tab-delimited format.
+However, you can also select the *Save points* option in the counting panel if you would like to export the coordinates of all your points for import elsewhere.  This will save the coordinates in a simple tab-delimited format that may be useful to get the data into another software application.
 
 
 ### Tips for more effective counting
 Manual counting is generally not very pleasurable - although it can be necessary when considerable human expertise is needed.  The following tips and hidden features may help (note: they assume that you have selected the <img src="images/icons/Points.png" width=25 /> tool).
 * If you click on an existing point, within the same collection of points currently selected in the counting panel list, you can drag the point to move it to a new location.
-* If you click on an existing point, within the same collection of points currently selected in the counting panel list, while holding down the *Alt* key the point will be deleted.
-* If you click on an existing point, within the *a different* collection of points to the one currently selected in the counting panel list, while holding down the *Alt* key, *the class of the point that was clicked will become selected*.  This gives a fast way to switch between counting e.g. positive and negative cells, without needing to go back to the list - just *Alt + click* on the nearest cell belonging to the collection you want to switch to.
+* If you click on an existing point, within the same collection of points currently selected in the counting panel list, while holding down the *Alt* key, the point will be deleted.
+* If you click on an existing point, within the *a different* collection of points to the one currently selected in the counting panel list, while holding down the *Alt* key, *the collection of points containing the one that was clicked will become selected*.  This gives a fast way to switch between counting e.g. positive and negative cells, without needing to go back to the list - just *Alt + click* on the nearest cell belonging to the collection you want to switch to.
 * If you aren't sure if you've made some errant click elsewhere in the image, select *Show point convex hull*.  This will draw a shape around all the points you've drawn - which can help determine if there is a wild outlier somewhere else.
 
 
 <center>
 ![Convex hull](images/counting_convex.jpg)
-<div style="font-style: italic;" >Turning on the convex hull reveals that a positive cell must have been clicked somewhere way out to the right - beyond the current field of view.  Most likely this was a point that was clicked in error.</div><br/>
+<div style="font-style: italic;" >Turning on the convex hull reveals that a positive cell (red) must have been clicked somewhere way out to the right - beyond the current field of view.  Most likely this was a point that was clicked in error.</div><br/>
 </center>
 
 
@@ -93,7 +93,7 @@ Here, an annotation object was created firstly by using the **Wand tool** <img s
 ### Run a cell detection command
 The next step is to actually run the cell detection.
 
-QuPath has several cell detection commands; for Ki67, the most preferable is often *Positive nucleus detection*.  Upon running this on a small region of interest, the total number of cells and percentage of positive cells is shown immediately.  With the command window still open, it's possible to check the markup to ensure that the correct cells have been detected - and to try adjusting settings (e.g. to vary the *Positive threshold*) if not.
+QuPath has several cell detection commands; for Ki67, the most preferable is likely to be *Analyze &rarr; Cell analysis &rarr; Positive Nucleus Detection*.  Upon running this on a small region of interest, the total number of cells and percentage of positive cells is shown immediately.  With the command window still open, it's possible to check the markup to ensure that the correct cells have been detected - and to try adjusting settings (e.g. to vary the *Positive threshold* value at the bottom) if not.
 
 <center>
 ![Positive cell detection](images/counting_semi.jpg)
