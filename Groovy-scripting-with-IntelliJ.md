@@ -114,7 +114,7 @@ print("Current hierarchy contains " + hierarchy.nObjects() + " objects");
 
 * Start QuPath and open your script there, either by
     * Dragging the *.groovy* file you've written onto the QuPath window, or
-    * Using *Automate &rarr; Scripts... &rarr; Set script directory...* within QuPath to set the primary directory containing scripts, and then select it from the resulting menu inside *Automate &rarr; Scripts... &rarr;*
+    * Using *Automate &rarr; Shared scripts... &rarr; Set script directory...* within QuPath to set the primary directory containing scripts, and then select it from the resulting menu inside *Automate &rarr; Scripts... &rarr;*
 
 * Run your script in QuPath using *Run &rarr; Run*
 
