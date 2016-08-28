@@ -58,7 +58,7 @@ To **zoom in and out** of an image within QuPath, use the **scroll wheel** of yo
 
 <center>
 ![Changing magnification](images/steps_mag.jpg)
-<div style="font-style: italic;" >Double-clicking on the magnification box on the toolbar (here, the bits that shows 0.33x) opens an input dialog to enter a specific magnification.</div><br/>
+<div style="font-style: italic;" >Double-clicking on the magnification box on the toolbar (here, the bit that shows 0.33x) opens an input dialog to enter a specific magnification.</div><br/>
 </center>
 
 
