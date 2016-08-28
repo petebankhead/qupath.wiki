@@ -25,7 +25,7 @@ Ideally, for better performance you would have the following:
 
 It's may be difficult (or prohibitively expensive) to meet both of the last two criteria of the recommended specification; a good compromise is a solid state hard drive for what you're currently working on, and a larger external hard drive or network storage for archiving results.  If you're working with whole slide images stored on your local computer, the faster performance of solid state hard drive is a major help because of the need to constantly read new parts of the image from disk.
 
-In general, QuPath tries to make the most of whatever hardware is available.  So if you've more processors, QuPath can use them and the analysis will be faster... as long as you've enough RAM to support them.  See [Setting memory limits](memory.html) for more information.
+In general, QuPath tries to make the most of whatever hardware is available.  So if you've more processors, QuPath can use them and the analysis will be faster... as long as you've enough RAM to support them.  See [[Setting memory limits]] for more information.
 
 For what it's worth, QuPath has been developed and regularly used on the following systems:
 
