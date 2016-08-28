@@ -25,7 +25,7 @@ The first task is to find a suitable region in which cells should be counted, us
 <div style="font-style: italic;" >Selected region for counting</div><br/>
 </center>
 
-Having done this, it is optional - but helpful - to overlay a grid on top of the image to assist with counting in a fixed area.  This can be done simply by clicking the **Show grid** toolbar button <img src="images/icons/Grid.svg" width=25 />.
+Having done this, it is optional - but helpful - to overlay a grid on top of the image to assist with counting in a fixed area.  This can be done simply by clicking the **Show grid** toolbar button <img src="images/icons/Grid.png" width=25 />.
 
 <center>
 ![Counting grid](images/counting_grid.jpg)
@@ -40,7 +40,7 @@ If necessary, the grid spacing can be adjusted with *View &rarr; Set grid spacin
 
 
 ### Clicking cells
-To begin counting in earnest, choose the **Point tool** in the toolbar <img src="images/icons/Points.svg" width=25 />.  This will automatically open up a *Counting panel* containing a list of separate point annotations.  You can then begin to click on the image, and a point will be created for each click.  Note: at this stage, you should only click on cells that are of the same class (e.g. positive).
+To begin counting in earnest, choose the **Point tool** in the toolbar <img src="images/icons/Points.png" width=25 />.  This will automatically open up a *Counting panel* containing a list of separate point annotations.  You can then begin to click on the image, and a point will be created for each click.  Note: at this stage, you should only click on cells that are of the same class (e.g. positive).
 
 <center>
 ![Starting to count](images/counting_manual_start.jpg)
@@ -62,7 +62,7 @@ However you can also select the *Save points* option in the counting panel if yo
 
 
 ### Tips for more effective counting
-Manual counting is generally not very pleasurable - although it can be necessary when considerable human expertise is needed.  The following tips and hidden features may help (note: they assume that you have selected the <img src="images/icons/Points.svg" width=25 /> tool).
+Manual counting is generally not very pleasurable - although it can be necessary when considerable human expertise is needed.  The following tips and hidden features may help (note: they assume that you have selected the <img src="images/icons/Points.png" width=25 /> tool).
 * If you click on an existing point, within the same collection of points currently selected in the counting panel list, you can drag the point to move it to a new location.
 * If you click on an existing point, within the same collection of points currently selected in the counting panel list, while holding down the *Alt* key the point will be deleted.
 * If you click on an existing point, within the *a different* collection of points to the one currently selected in the counting panel list, while holding down the *Alt* key, *the class of the point that was clicked will become selected*.  This gives a fast way to switch between counting e.g. positive and negative cells, without needing to go back to the list - just *Alt + click* on the nearest cell belonging to the collection you want to switch to.
@@ -82,7 +82,7 @@ Manual counting requires considerable time and patience - and can suffer from a 
 ### Draw an annotation
 Semi-automated counting in QuPath first requires one or more annotations in which the counting will be performed.
 
-Here, an annotation object was created firstly by using the **Wand tool** <img src="images/icons/Wand.svg" width=25 />, and then subsequently cleaning up the region with the **Brush tool** <img src="images/icons/Brush.svg" width=25 /> (along with pressing *Alt* to remove undesirable regions).
+Here, an annotation object was created firstly by using the **Wand tool** <img src="images/icons/Wand.png" width=25 />, and then subsequently cleaning up the region with the **Brush tool** <img src="images/icons/Brush.png" width=25 /> (along with pressing *Alt* to remove undesirable regions).
 
 <center>
 ![Counting region](images/counting_semi_region.jpg)
@@ -109,7 +109,7 @@ Because cell detection gives detection objects (rather than points), these can b
 <div style="font-style: italic;" >Viewing cell counting results</div><br/>
 </center>
 
-However if for some reason you would like to have the benefits of automated detection combined with the flexibility of manual counting (using points), you can convert your detections to points.  To do this, simply select the **Points tool** <img src="images/icons/Points.svg" width=25 /> again, and select *Convert detections to points*.
+However if for some reason you would like to have the benefits of automated detection combined with the flexibility of manual counting (using points), you can convert your detections to points.  To do this, simply select the **Points tool** <img src="images/icons/Points.png" width=25 /> again, and select *Convert detections to points*.
 
 > Be warned: it's not possible to go the other way, and convert points back to detections.  Therefore if you might want to go back, be sure to save your detections first.
 
