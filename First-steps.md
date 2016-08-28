@@ -38,13 +38,13 @@ But that quickly becomes tiresome.  A better plan is to simply drag the file you
 
 
 ### Seeing the image properties
-Usually, there's a panel on the left of the QuPath window: the **Analysis panel**.  If not, click the **Analysis panel** button on the toolbar to open it <img src="images/icons/Measure.svg" style="width: 25px;"/>.
+Usually, there's a panel on the left of the QuPath window: the **Analysis panel**.  If not, click the **Analysis panel** button on the toolbar to open it <img src="images/icons/Measure.png" style="width: 25px;"/>.
 
 There are a few tabs here that you will meet later.  For now, click the **Image** tab to get a table of properties related to your image.
 
 Most of these are fixed, but if you double-click on the right column of *Image type* you can adjust this if you like.
 
-> The image type might already be 'magically' set, because QuPath can make a guess when the image is open.  This feature can be turned off under the **Preferences** <img src="images/icons/Cog.svg" style="width: 25px;"/> if you don't approve, or you find QuPath often gets it wrong.
+> The image type might already be 'magically' set, because QuPath can make a guess when the image is open.  This feature can be turned off under the **Preferences** <img src="images/icons/Cog.png" style="width: 25px;"/> if you don't approve, or you find QuPath often gets it wrong.
 
 
 ## Looking around
@@ -63,7 +63,7 @@ To **zoom in and out** of an image within QuPath, use the **scroll wheel** of yo
 
 
 ### Panning
-To **pan** around a large image within QuPath, first make sure that the **Move** tool <img src="images/icons/Move.svg" style="width: 25px;"/> is selected in the toolbar.  Then click anywhere on the image, and drag the mouse with the button held down to move.
+To **pan** around a large image within QuPath, first make sure that the **Move** tool <img src="images/icons/Move.png" style="width: 25px;"/> is selected in the toolbar.  Then click anywhere on the image, and drag the mouse with the button held down to move.
 
 > To move quickly, you can swipe more vigorously and release the button at the end to 'fling' the image elsewhere.
 
@@ -101,15 +101,15 @@ Usually, you end up with a small number of annotations relating to larger region
 
 
 ### Drawing annotations
-Create your first **annotation object** by drawing a rectangle on top of the image.  Do this by clicking on the **Rectangle tool** <img src="images/icons/Rectangle.svg" style="width: 25px;"/> to select it, then click and drag over a region in the image.  When releasing the mouse button, the rectangle should remain drawn on top of the image.
+Create your first **annotation object** by drawing a rectangle on top of the image.  Do this by clicking on the **Rectangle tool** <img src="images/icons/Rectangle.png" style="width: 25px;"/> to select it, then click and drag over a region in the image.  When releasing the mouse button, the rectangle should remain drawn on top of the image.
 
-Now try drawing several more annotations of different shapes around different areas in the image using the **Ellipse** <img src="images/icons/Ellipse.svg" style="width: 25px;"/>, **Polygon** <img src="images/icons/Polygon.svg" style="width: 25px;"/> and **Brush tools** <img src="images/icons/Brush.svg" style="width: 25px;"/>.
+Now try drawing several more annotations of different shapes around different areas in the image using the **Ellipse** <img src="images/icons/Ellipse.png" style="width: 25px;"/>, **Polygon** <img src="images/icons/Polygon.png" style="width: 25px;"/> and **Brush tools** <img src="images/icons/Brush.png" style="width: 25px;"/>.
 
 Most of QuPath's drawing tools work similarly (i.e. select the tool, click on the image, drag the mouse), but note that the polygon tool also allows you to eschew dragging and instead click each point where you want a vertex on the polygon.  Double-click to set the final point.
 
-> By default, QuPath will switch back to the **Move tool** <img src="images/icons/Move.svg" style="width: 25px;"/> after you've drawn an annotation with any tool except the **Brush**.  This is to help accidentally drawing new annotations when you really just wanted to move around in the image or do something with an existing annotation.  The **Brush** is different, because it's commonly used to paint or edit multiple regions at a time, and it can be annoying to have to switch it back on regularly.
+> By default, QuPath will switch back to the **Move tool** <img src="images/icons/Move.png" style="width: 25px;"/> after you've drawn an annotation with any tool except the **Brush**.  This is to help accidentally drawing new annotations when you really just wanted to move around in the image or do something with an existing annotation.  The **Brush** is different, because it's commonly used to paint or edit multiple regions at a time, and it can be annoying to have to switch it back on regularly.
 
-> If you don't like the default behavior, it can be changed with the *Return to Move Tool automatically* option in the **Preferences** <img src="images/icons/Cog.svg" style="width: 25px;"/>.
+> If you don't like the default behavior, it can be changed with the *Return to Move Tool automatically* option in the **Preferences** <img src="images/icons/Cog.png" style="width: 25px;"/>.
 
 > Either way, you can quickly activate the tool you want using a shortcut key, e.g. just type **M** for **Move**, **B** for **Brush**, **P** for **Polygon** etc.  You can see all the shortcut keys for drawing tools under the **Tools** menu.
 
@@ -123,9 +123,9 @@ Most of QuPath's drawing tools work similarly (i.e. select the tool, click on th
 ### Identifying selections
 You should find that when you draw an annotation object, it is initially selected.  In the screenshot above, the selected (polygon) annotation is shown in **yellow** - with little square handles indicating vertices that could be adjusted if necessary.
 
-Usually, you want to make sure an object is selected before you can do something with it.  If the object you want isn't selected already, return to the **Move tool** <img src="images/icons/Move.svg" style="width: 25px;"/>, either by clicking on the tool button or pressing **M**, and then double-clicking on it to select it.
+Usually, you want to make sure an object is selected before you can do something with it.  If the object you want isn't selected already, return to the **Move tool** <img src="images/icons/Move.png" style="width: 25px;"/>, either by clicking on the tool button or pressing **M**, and then double-clicking on it to select it.
 
-> By default, selections are shown in yellow.  You can change this color in the **Preferences** <img src="images/icons/Cog.svg" style="width: 25px;"/>, or turn it off entirely.  If you turn off using a selected color, QuPath will look for another way to show you whether an object is selected, e.g. by using thicker outlines or drawing a box around it.
+> By default, selections are shown in yellow.  You can change this color in the **Preferences** <img src="images/icons/Cog.png" style="width: 25px;"/>, or turn it off entirely.  If you turn off using a selected color, QuPath will look for another way to show you whether an object is selected, e.g. by using thicker outlines or drawing a box around it.
 
 <!-- -->
 
@@ -133,7 +133,7 @@ Usually, you want to make sure an object is selected before you can do something
 
 
 ### Changing colors & properties
-Return now to the **Analysis panel** (left of the screen, <img src="images/icons/Measure.svg" style="width: 25px;"/>) and click on the **Objects** tab.
+Return now to the **Analysis panel** (left of the screen, <img src="images/icons/Measure.png" style="width: 25px;"/>) and click on the **Objects** tab.
 
 You should see a list of your annotations here.  Clicking on this list gives another way to select an object.  But you can also set the properties of your annotations here if you like.  One way is to select from a predefined list of classifications on the right, and choose **Set class**.  Alternatively, right-click on any listed annotation and choose **Set properties** to choose any arbitrary name or color.
 
@@ -189,10 +189,10 @@ These cells are your first **detection objects**.
 ### Showing & hiding
 As your collections of objects grow on the image, it may start to become cluttered or confusing.  There are four useful toolbar buttons that can help customize how the objects are displayed. These are:
 
-* <img src="images/icons/Annotations.svg" style="width: 25px;"/> **Show and hide annotations** - shortcut **A**
-* <img src="images/icons/TMA_grid.svg" style="width: 25px;"/> **Show and hide a TMA grid** (only relevant for [**tissue microarrays**](tmas.md)) - shortcut **G**
-* <img src="images/icons/Detections.svg" style="width: 25px;"/> **Show and hide detections** - shortcut **H** (for 'hide')
-* <img src="images/icons/Detections_fill.svg" style="width: 25px;"/> **Fill and unfill detections** - shortcut **F**
+* <img src="images/icons/Annotations.png" style="width: 25px;"/> **Show and hide annotations** - shortcut **A**
+* <img src="images/icons/TMA_grid.png" style="width: 25px;"/> **Show and hide a TMA grid** (only relevant for [**tissue microarrays**](tmas.md)) - shortcut **G**
+* <img src="images/icons/Detections.png" style="width: 25px;"/> **Show and hide detections** - shortcut **H** (for 'hide')
+* <img src="images/icons/Detections_fill.png" style="width: 25px;"/> **Fill and unfill detections** - shortcut **F**
 
 These allow you to quickly toggle on and off your markup to see switch between looking at analysis data and the underlying image.
 
@@ -204,7 +204,7 @@ You can also right-click on the image, and further modify how cells are displaye
 </center>
 
 ### Creating measurement tables
-You can generate a results table containing measurements for your objects by selecting the **Table** button in the toolbar <img src="images/icons/Table.svg" style="width: 25px;"/>.  You can then choose whether you want your table to contain annotations or detections.
+You can generate a results table containing measurements for your objects by selecting the **Table** button in the toolbar <img src="images/icons/Table.png" style="width: 25px;"/>.  You can then choose whether you want your table to contain annotations or detections.
 
 Note that this table remains connected to the image, and allows you to select individual objects, or sort by columns.  You can also generate histograms for any measurements, and save the table to a CSV file or copy its contents for pasting into another application, e.g. Excel.
 
