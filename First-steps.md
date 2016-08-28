@@ -10,8 +10,6 @@ The following tutorial will guide you through your first steps with QuPath, and 
 * Save & reload your data
 * Find help if you get stuck
 
-> Note: The H&E image used here is from the [OpenSlide freely-distributable test data (CMU-1.svs)](http://openslide.cs.cmu.edu/download/openslide-testdata/Aperio/).
-
 > Sidenotes like this are included to give extra information, or address something you might have noticed.  You can safely ignore them if they don't seem relevant, or don't answer a question you actually had.
 
 > (My advice: read the sidenotes quickly as you go through in case they help immediately, but don't get too distracted by them.  Then return to the tutorial after you've spent some more time using QuPath to check if they have any extra insights you can use.)
@@ -24,7 +22,7 @@ You can open an image with *File &rarr; Open...*.
 
 But that quickly becomes tiresome.  A better plan is to simply drag the file you want to open onto QuPath's main window, and let QuPath do the rest.  This also works for lots of other file types that QuPath can handle - not only images.
 
-> If you do not have a whole slide image handy, there are freely-available examples from the people at [OpenSlide](http://openslide.cs.cmu.edu/download/openslide-testdata/).  Not all formats are fully-supported, but the *Aperio* folder is a good place to start.
+> If you do not have a whole slide image handy, there are freely-available examples from the people at [OpenSlide](http://openslide.cs.cmu.edu/download/openslide-testdata/).  Not all formats are fully-supported, but the *Aperio* folder is a good place to start.  The H&E image used here is [CMU-1.svs](http://openslide.cs.cmu.edu/download/openslide-testdata/Aperio/).
 
 > The **Bio-Formats extension (coming soon)** enables additional file formats.
 
