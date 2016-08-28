@@ -155,7 +155,7 @@ If you draw an annotation you don't like, you can delete it from the annotation 
 ### Detecting cells
 Next, try creating detection objects inside an annotation.  First, draw an annotation in an area of the image containing cells - ideally quite small, to contain perhaps 100 cells.
 
-Run the **Analyze &rarr; Cell detection** command.  This should bring up an intimidating list of parameters to adapt the detection to different images.  If you like you can explore these, and hover the mouse over each parameter for a description - but for now, you can also just ignore them and use the defaults (which tend to behave sensibly across a range of images).
+Run the **Analyze &rarr; Cell analysis &rarr; Cell detection** command.  This should bring up an intimidating list of parameters to adapt the detection to different images.  If you like you can explore these, and hover the mouse over each parameter for a description - but for now, you can also just ignore them and use the defaults (which tend to behave sensibly across a range of images).
 
 <center>
 ![Cell detection parameters](images/steps_cell_detection.jpg)
@@ -219,7 +219,7 @@ When you're done, you can save your analysis with **File &rarr; Save As...**, or
 
 This will save a *.qpdata* file, which is QuPath's primary file format for storing objects and other image-related data.  Note that this *does not* actually store the image itself (which may be huge), but rather only a link to it.
 
-> You can also export your annotations as XML (e.g. for reading into free Aperio's *ImageScope* viewer software, and some other commercial platforms) with **File &rarr; Export images as XML**.
+> You can also export your annotations as XML (e.g. for reading into free Aperio's *ImageScope* viewer software, and some other commercial platforms) with **File &rarr; Export annotations as XML**.
 
 > You can't export detections in this way (the files could be huge if you did), but you can create screenshots using **Edit &rarr; Copy view to clipboard**.
 
