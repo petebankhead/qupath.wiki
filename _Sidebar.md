@@ -16,7 +16,7 @@
  * [[Image fundamentals]]
  * [[Detecting objects]]
  * [[Classifying objects]]
- * [[Exporting results]]
+ * [[Viewing results]]
  * [[Exporting images]]
 4. [[Sample applications]]
  * [[TMA biomarker analysis]]
