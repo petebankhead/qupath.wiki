@@ -1,9 +1,9 @@
 [[Home]]
 
-0. [[What is QuPath?]]
+1. [[What is QuPath?]]
  * [[System requirements]]
  * [[Installing QuPath]]
-1. [[Getting started]]
+2. [[Getting started]]
  * [[First steps]]
  * [[Viewing images]]
  * [[Drawing regions]]
@@ -12,45 +12,42 @@
  * [[Multiple images]]
  * [[Preferences]]
  * [[Getting help]]
-2. Image analysis fundamentals
+3. [[Introduction to analysis]]
  * [[Image fundamentals]]
- * [[Brightfield images]]
- * [[Fluorescence images]]
-3. Starting analysis
- * [[Stain estimation]]
- * Cell detection
- * Adding features
- * Cell classification
- * Viewing results
- * Automating workflows
-4. [[Tissue Microarrays]]
- * TMA biomarker workflow
- * Survival analysis
-5. Tissue sections
- * Tissue detection
- * Parallelized detection
- * Region identification
-6. [[QuPath concepts]]
+ * [[Detecting objects]]
+ * [[Classifying objects]]
+ * [[Exporting results]]
+4. [[Sample applications]]
+ * [[TMA biomarker analysis]]
+ * [[Survival analysis]]
+ * [[Tissue section analysis]]
+5. [[QuPath concepts]]
  * [[Object-oriented analysis]]
  * [[Object hierarchies]]
  * [[Image processing]]
-7. Automation
- * Workflows
- * Introduction to scripting
+6. [[Automation]]
+ * [[Workflows]]
+ * [[Introduction to scripting]]
  * [[Groovy scripting with IntelliJ]]
-8. [[Data exchange]]
+7. [[Data exchange]]
  * [[Working with ImageJ]]
  * [[Working with MATLAB]]
  * [[Working with Python]]
  * [[Working with R]]
  * [[Working with Weka]]
-9. [[QuPath for Developers]]
- * QuPath architecture
+8. [[QuPath for Developers]]
+ * [[QuPath architecture]]
  * [[Developing in Eclipse]]
  * [[Project structure]]
- * Creating extensions
- * Writing an *ImageServer*
-10. Appendices
+ * [[Creating extensions]]
+ * [[Writing an *ImageServer*]]
+9. [[Appendices]]
  * [[Setting memory limits]]
  * [[Viewer tracking]]
  * [[Tips & tricks]]
+10. [[Analysis reference]]
+ * [[Preprocessing]]
+ * [[Region classification]]
+ * [[Calculate features]]
+ * [[Cell analysis]]
+ * [[Classification]]
