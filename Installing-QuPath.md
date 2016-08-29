@@ -4,7 +4,7 @@ Download QuPath for your platform (Windows, Linux, OS X) and install it 'as norm
 * On **Linux**, download and extract the package
 * On **OS X**, drag *QuPath.app* to wherever you want to keep it
 
-Once you have done this, it is a good idea to set the **maximum memory** available to QuPath before starting to analyze any large images.  See [Troubleshooting](#setting-memory-limits) for more information.
+Once you have done this, it is a good idea to set the **maximum memory** available to QuPath before starting to analyze any large images.  See [Setting memory limits](Troubleshooting#setting-memory-limits) for more information.
 
 ## Troubleshooting
 
