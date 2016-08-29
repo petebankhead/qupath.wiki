@@ -10,6 +10,7 @@
  * [[Counting cells]]
  * [[Projects]]
  * [[Multiple images]]
+ * [[Customizing QuPath]]
  * [[Getting help]]
 2. Image analysis fundamentals
  * [[Image fundamentals]]
