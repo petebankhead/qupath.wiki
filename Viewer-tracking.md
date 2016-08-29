@@ -16,4 +16,4 @@ Since then, the entire QuPath GUI was rewritten (for Java people: Swing &rarr; J
 Reintroducing this is currently rather low down the priority list, but it's mentioned here to say:
 
 * It's certainly technically possible, and much of the code already exists internally at QUB (just in an out-of-date, inactive form)
-* If there is a compelling need, it's something to bring up on the **user forum** and it could be looked at again - possibly in the form of a collaboration
+* If there is a compelling need, please let me (i.e. Pete) know about it and it could be looked at again - possibly in the form of a collaboration
