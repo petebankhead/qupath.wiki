@@ -5,7 +5,7 @@ QuPath is designed to be user-friendly without compromising on power and flexibi
 
 ## Who is QuPath designed for?
 
-QuPath aims to meet the diverse needs for a wide range of users: including reseachers, pathologists and algorithm developers.
+QuPath aims to meet the diverse needs for a range of users: including reseachers and algorithm developers.
 
 
 ## For which applications is QuPath suitable?
