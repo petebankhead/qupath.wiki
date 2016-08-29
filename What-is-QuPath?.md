@@ -51,7 +51,7 @@ One way to use QuPath is to detect some structures and export summary measuremen
 #### QuPath can exchange data with existing open source software (& MATLAB)
 It may be that you already have your favorite image analysis tools, and you don't really want to learn a new one.  The good news is: QuPath can integrate with some of the most popular tools available - and be adapted to integrate with others.
 
-See the [Data exchange](integration.html) section for more details.
+See the [[Data exchange]] section for more details.
 
 
 #### QuPath can help with *Grand Challenges* & other machine learning contests
@@ -65,22 +65,19 @@ In general, not every part of an huge image is interesting.  Experienced patholo
 
 Some studies have looked at slide viewing behavior to explore what can be learned from that - either to develop better analysis methods that better mimic an experienced human, or to look for differences between how people of different levels of experience view images.
 
-QuPath incorporates optional view tracking to help with studies like these.  See the [Viewer tracking](tracking.html) section for more details.
+QuPath incorporates optional view tracking to help with studies like these.  See the [[Viewer tracking]] section for more details.
 
 
 #### QuPath is free, open & extensible
 It's free & open source - you can make it do something else if you like!
 
-The easiest way to start is by scripting.  See [Groovy scripting with IntelliJ](intellij_groovy.html) to find out how to set this up quickly, with all the benefits of a full IDE.
+The easiest way to start is by scripting.  See [[Groovy scripting with IntelliJ]] to find out how to set this up quickly, with all the benefits of a full IDE.
 
 
 #### Supporting QuPath can help cancer research
 One of the primary uses of digital pathology is in cancer research, with the goal of ultimately improving patient care.  One way to help researchers in this area is to help improve the software tools they used - including QuPath.
 
 Like many open source bioimage analysis tools, QuPath has been developed by researchers within a university, with limited time, resources and experience in software design.  It could benefit hugely from the input of others: be that in the form of filing bug reports or suggesting code improvements, or the development of new extensions to add entirely new functionality.
-
-If you have some background in programming and would be interested in contributing in this way, see [Suggested Projects](suggested_projects.html) for some ideas.
-
 
 
 ## Why should you *not* use QuPath?
