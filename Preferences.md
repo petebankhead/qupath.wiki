@@ -1,4 +1,4 @@
-QuPath's **Preferences** <img src="images/icons/Cog.png" width="25px"/> provides a (growing) range of ways to customize the behavior of QuPath more to your liking.  You can access the preferences through the toolbar icon, or under *Edit &rarr; Preferences*.
+QuPath's **Preferences** <img src="images/icons/Cog.png" width="25px"/> provide a (growing) range of ways to customize the behavior of QuPath more to your liking.  You can access the preferences through the toolbar icon, or under *Edit &rarr; Preferences*.
 
 While the usefulness of some preferences might not be immediately obvious, hovering your mouse over the name should provide a longer description (see figure below).
 
