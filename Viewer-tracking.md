@@ -1,7 +1,7 @@
 ## Using the *View tracker*
 The view tracker is launched with *View &rarr; Show tracking panel*.
 
-This brings up a rather minimalist toolbar, with an option to start recording <img src="images/icons/Record.svg" style="width: 20px;"/>.  After selecting this, all cursor movements and slide pan and zoom operations will be recorded.  After stopping the recording <img src="images/icons/Stop.svg" style="width: 20px;"/> the play button will be activated <img src="images/icons/Play.svg" style="width: 20px;"/> to start playback.
+This brings up a rather minimalist toolbar, with an option to start recording <img src="images/icons/Record.png" width="20px"/>.  After selecting this, all cursor movements and slide pan and zoom operations will be recorded.  After stopping the recording <img src="images/icons/Stop.png" width="20px"/> the play button will be activated <img src="images/icons/Play.png" width="20px"/> to start playback.
 
 The *More...* button opens up a table containing the raw data, which can be copied or exported as required.
 
