@@ -49,7 +49,7 @@
  * [[Tips & tricks]]
 10. [[Reference]]
  * [[Preprocessing]]
- * [[Region classification]]
+ * [[Region identification]]
  * [[Calculate features]]
  * [[Cell analysis]]
  * [[Classification]]
