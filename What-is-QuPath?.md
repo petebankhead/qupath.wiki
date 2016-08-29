@@ -84,5 +84,5 @@ Like many open source bioimage analysis tools, QuPath has been developed by rese
 
 For the sake of (some) balance, here are some reasons why you might want to use something other than QuPath for your image analysis:
 
-* You want commercial-grade support & quality assurance, or are looking for approved analysis for clinical diagnostics.  Then you almost certainly want a commercial software product instead.
+* You want commercial-grade support & quality assurance, or are looking for approved analysis for clinical diagnostics.  Then you almost certainly want a commercial software product instead. QuPath is **not** developed for this purpose, but has rather been designed as part of a university research project and is made available to help other researchers.
 * You don't need whole slide support or QuPath's cell detection classification features.  In this case, [ImageJ](http://imagej.net/Welcome) or [Icy](http://icy.bioimageanalysis.org) might be more for you.  If you want an alternative focussed on machine learning, be sure to check out [ilastik](http://ilastik.org).
