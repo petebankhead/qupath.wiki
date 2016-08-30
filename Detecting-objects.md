@@ -35,11 +35,13 @@ Below this, up to three different thresholds can be set to categorize cells acco
 
 ![Positive cell detection dialog](images/ki67_detecting_positive_dialog.jpg)
 
-After pressing the *Run* button on the dialog, the results should appear as below.
+After pressing the *Run* button on the dialog, the results should appear as below.  In this case, the original single 'annotation object' has been added to with 1207 'detection objects' (the cells).
 
-> If you find that the cells do not appear, check that you do not have detection objects hidden.  This is controlled with the *Show/hide detection objects* button on the toolbar <img src="images/icons/Detections.png" width=25 />.  You can also control whether the detections are shown 'hollow' or 'filled' with the button beside <img src="images/icons/Detections_fill.png" width=25 />.
+> For a quick recap on the difference between annotation and detection objects, see [Introducing objects](First-steps#introducing-objects)
 
 ![Positive cell detection image results](images/ki67_detecting_final_markup.jpg)
+
+> If you find that the cells do not appear, check that you do not have detection objects hidden.  This is controlled with the *Show/hide detection objects* button on the toolbar <img src="images/icons/Detections.png" width=25 />.  You can also control whether the detections are shown 'hollow' or 'filled' with the button beside <img src="images/icons/Detections_fill.png" width=25 />.
 
 
 ### View cell-by-cell results
