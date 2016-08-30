@@ -35,7 +35,7 @@ Below this, up to three different thresholds can be set to categorize cells acco
 
 ![Positive cell detection dialog](images/ki67_detecting_positive_dialog.jpg)
 
-After pressing the *Run* button on the dialog, the results should appear as below.  In this case, the original single 'annotation object' has been added to with 1207 'detection objects' (the cells).
+After pressing the *Run* button on the dialog, the results should appear as below.  In this case, the original single 'annotation object' has been added to with 1207 'detection objects' (the cells).  While the annotation is selected, you can also see from the panel on the left that 12.4% of the detected cells are classed as positive.
 
 > For a quick recap on the difference between annotation and detection objects, see [Introducing objects](First-steps#introducing-objects)
 
@@ -46,8 +46,19 @@ After pressing the *Run* button on the dialog, the results should appear as belo
 
 ### View cell-by-cell results
 
+It may be the case that 12.4% is already the final result that is required and the work is done.  However, QuPath provides the opportunity to look in more detail.
+
+One way is to double-click on individual cells to select them (make sure the *Move* tool <img src="images/icons/Move.png" width=25 /> is selected in the toolbar, to avoid accidentally drawing on the image when clicking instead), in which case the results shown on the left panel should update to become the measurements for the selected cell.
+
+Another way to view all the measurements of all the cells is by selecting *Measure &rarr; Show detection measurements*; this command is also accessible from the *Measurement table* icon in the toolbar <img src="images/icons/Table.png" width=25 />.
+
+This should open up a results table with the measurements of all cells.  From this, it is possible to generate histograms, sort columns, select individual cells (which will then be selected on the image) and to export the measurements to a CSV file for use elsewhere.
+
+One particular use of this table is to help determine what threshold is most appropriate to apply to the *Nucleus: DAB OD mean* measurements to determine if a cell is positive or not.  Since this measurement is included in the table, a histogram can be generated for this value from all detected cells.  Because most cells in this example are negative, the image below shows a large peak around 0 and a long tail to the right.  A threshold of around 0.1 looks like it is likely to perform well (note, the threshold that was actually used was 0.2... therefore we should expect few, false positives, but we may have missed a small number of some true positive cells and instead classified them as negative).
+
 ![Cell detection results table](images/ki67_detecting_results_detections.jpg)
 
+> Note: The fact that a considerable number of the cells appear to have *negative* DAB OD staining (i.e. values below zero) - which ought not to be possible - the histogram suggests that the stain separation has not been perfect.  A small proportion of negative values is generally tolerable because of the inherent limitations in trying to quantify DAB staining in imperfect images, however the situation can (and in this case probably should) be improved using the [[Estimate-stains]] command.  However, it is important to note that when the stain estimates are improved then all cell detection should be repeated.
 
 ### Analyze additional annotations if required
 
