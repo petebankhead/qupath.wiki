@@ -13,6 +13,8 @@ The example used is the same [(Ki67 image from the OpenSlide freely-distributabl
 
 In this case, tumor cells are identified by manually drawing around them to create annotations, after which QuPath is able to very quickly detect the cells and calculate the positive percentage inside each annotation.
 
+(In [[Classifying-objects]] we will look at improving on this by training QuPath to identify tumor cells itself.)
+
 ![Ki67 image](images/ki67_detecting_origin.jpg)
 
 
@@ -29,10 +31,18 @@ In this case, tumor cells are identified by manually drawing around them to crea
 ![Positive cell detection image results](images/ki67_detecting_final_markup.jpg)
 
 
+### View cell-by-cell results
+
 ![Cell detection results table](images/ki67_detecting_results_detections.jpg)
+
+
+### Analyze additional annotations if required
 
 ![Positive cell detection in parallel for multiple annotations](images/ki67_detecting_multiple_parallel_annotations.jpg)
 
 ![Multiple annotations for Ki67 image](images/ki67_detecting_multiple_rois.jpg)
+
+
+### View results for each annotation
 
 ![Annotation results table](images/ki67_detecting_results_annotations.jpg)
