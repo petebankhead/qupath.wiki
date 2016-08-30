@@ -41,7 +41,7 @@ After pressing the *Run* button on the dialog, the results should appear as belo
 
 ![Positive cell detection image results](images/ki67_detecting_final_markup.jpg)
 
-> If you find that the cells do not appear, check that you do not have detection objects hidden.  This is controlled with the *Show/hide detection objects* button on the toolbar <img src="images/icons/Detections.png" width=25 />.  You can also control whether the detections are shown 'hollow' or 'filled' with the button beside <img src="images/icons/Detections_fill.png" width=25 />.
+> If you find that the cells do not appear, check that you do not have detection objects hidden.  This is controlled with the *Show/hide detection objects* button on the toolbar <img src="images/icons/Detections.png" width=25 />.  You can also control whether the detections are shown 'hollow' or 'filled' with the button beside <img src="images/icons/Detections_fill.png" width=25 />.  It is a good idea to use these buttons (or their shortcuts *h* and *f*) to help confirm that the cells have been correctly detected.
 
 
 ### View cell-by-cell results
