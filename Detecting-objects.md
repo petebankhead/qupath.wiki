@@ -62,11 +62,17 @@ One particular use of this table is to help determine what threshold is most app
 
 ### Analyze additional annotations if required
 
+It necessary, it is possible to then proceed to draw further annotations around areas of interest.  These can be processed one-by-one by running *Positive cell detection* on an annotation when it is selected, or else they can be processed all together (in parallel).  The easiest way to do the latter is to ensure that no annotations are selected (e.g. double-click a background area with the *Move* tool <img src="images/icons/Move.png" selected), and then press the *Run* button in the *Positive cell detection* dialog window.  QuPath will then prompt you to confirm if you want to run the detection for all *Annotations*.
+
 ![Positive cell detection in parallel for multiple annotations](images/ki67_detecting_multiple_parallel_annotations.jpg)
+
+The final result should look something like that below.
 
 ![Multiple annotations for Ki67 image](images/ki67_detecting_multiple_rois.jpg)
 
 
 ### View results for each annotation
+
+Whenever you have multiple annotations, it can be helpful to generate a results table for these.  This is similar to creating a results table for detections, but requires the *Measure &rarr; Show annotation measurements*; command instead.  You can also access this command from the *Measurement table* icon in the toolbar <img src="images/icons/Table.png" width=25 />.
 
 ![Annotation results table](images/ki67_detecting_results_annotations.jpg)
