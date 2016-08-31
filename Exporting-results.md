@@ -25,16 +25,25 @@ To copy the viewer snapshot to the system clipboard, rather than save it as a fi
 
 ## Exporting image regions
 
-*Exporting image regions* provides a means to export pixel data as a new image, with control over the resolution of the export.  This is particularly useful for creating figures, or for extracting smaller regions from a whole slide image for use or analysis elsewhere.
+*Exporting image regions* provides a means to export (RGB) pixel data as a new image, with control over the resolution of the export.  This is particularly useful for creating figures, or for extracting smaller regions from a whole slide image for use or analysis elsewhere.
 
 > Note: It is currently only possible to export small image regions, and without pixel calibration data (i.e. pixel size in microns).  Also, it is *not* possible to export a full whole slide image using QuPath.
 
-> If pixel calibration information is needed in the exported image, consider instead [sending the image region to ImageJ](Working-with-ImageJ), and then using ImageJ's save/export commands to create a TIFF file.
+> If pixel calibration information is needed in the exported image, or non-RGB pixel values, consider instead [sending the image region to ImageJ](Working-with-ImageJ), and then using ImageJ's save/export commands to create a TIFF file.
+
+### Export image dialog box
+If you select *File &rarr; Export image region*, you will be presented with a dialog box to customize the export.
 
 ![Export image dialog](images/ki67_export_dialog.jpg)
 
+* **Export format**, which controls the output file format
+   * JPEG - smaller file size, but with some loss in quality
+   * PNG - larger file size, but with best quality
+* **Downsample factor**, which controls how much to scale the image down.  Note that the output image size is estimated, and if the image is not scaled down then sometimes the resulting file may be too large (in which case QuPath will give a warning).
+* **Include overlay**, which controls whether objects are drawn on top of the exported image or not
 
+### Export image with overlay
 ![Export image with overlay](images/ki67_export_with_overlay.jpg)
 
-
+### Export image without overlay
 ![Export image without overlay](images/ki67_export_no_overlay.jpg)
