@@ -56,15 +56,29 @@ A particularly useful measurement for the purposes of tumor cell identification 
 
 ![Measurement map for smoothed Nucleus/Cell area ratio](images/ki67_auto_map_smoothed.jpg)
 
+
+### Annotate regions containing different cell types
+
 ![Training cell classification](images/ki67_auto_training_first.jpg)
 
 ![Training cell classification with right-click](images/ki67_auto_training_tumor.jpg)
 
+
+### Train a cell classifier based on annotations
+
 ![Training cell classification with preview](images/ki67_auto_training_updated.jpg)
+
+
+### Interactively improve classification performance
 
 ![Training cell classification with shift + right-click](images/ki67_auto_training_ring.jpg)
 
+
+### Apply intensity classification
+
 ![Intensity classification](images/ki67_auto_training_intensity.jpg)
 
+
+### View the results
 
 ![Ki67 analysis results with cell classification](images/ki67_auto_final_markup.jpg)
