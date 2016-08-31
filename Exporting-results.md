@@ -5,25 +5,31 @@
 
 *Snapshots* are basically equivalent to screenshots, but cropped to only include all or part of the QuPath window.  They are particularly useful for creating documentation (such as throughout this Wiki).
 
-### Export window
+### Window snapshot
 
 *File &rarr; Export snapshot... &rarr; Window snapshot* will export a screenshot of the main QuPath window as it currently appears - including toolbar etc. if visible.
+
+To copy the window snapshot to the system clipboard, rather than save it as a file, choose *Edit &rarr; Copy window to clipboard* instead.
 
 ![Export window](images/ki67_export_window.jpg)
 
 
-### Export viewer
+### Viewer snapshow
 
-*File &rarr; Export snapshot... &rarr; Window viewer* will export of a screenshot of whatever appears in the currently-active image viewer, but without all the other adornments of the *Window snapshot*.
+*File &rarr; Export snapshot... &rarr; Viewer snapshot* will export of a screenshot of whatever appears in the currently-active image viewer, but without all the other adornments of the *Window snapshot*.
+
+To copy the viewer snapshot to the system clipboard, rather than save it as a file, choose *Edit &rarr; Copy view to clipboard* instead.
 
 ![Export viewer](images/ki67_export_viewer.jpg)
 
 
 ## Exporting image regions
 
-*Exporting image regions* provides a means to export pixel data as a new image, with control over the resolution of the export.  They are particularly useful for creating figures, or for extracting smaller regions from a whole slide image for use or analysis elsewhere.
+*Exporting image regions* provides a means to export pixel data as a new image, with control over the resolution of the export.  This is particularly useful for creating figures, or for extracting smaller regions from a whole slide image for use or analysis elsewhere.
 
-> Note: It is currently only possible to export small image regions, and without pixel calibration data (i.e. pixel size in microns).  It is *not* possible to export a full whole slide image using QuPath.
+> Note: It is currently only possible to export small image regions, and without pixel calibration data (i.e. pixel size in microns).  Also, it is *not* possible to export a full whole slide image using QuPath.
+
+> If pixel calibration information is needed in the exported image, consider instead [sending the image region to ImageJ](Working-with-ImageJ), and then using ImageJ's save/export commands to create a TIFF file.
 
 ![Export image dialog](images/ki67_export_dialog.jpg)
 
