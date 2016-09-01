@@ -19,7 +19,7 @@ So *images* are a means to an end.  *Objects* are fundamental.
 
 ---
 
-The following three sections expand on these ideas, and explain more details what objects are, why they exist, and how they can be used.
+The following subsections expand on these ideas, and explain more details what objects are, why they exist, and how they can be used.
 
  * [[Object-oriented analysis]]
  * [[Object measurements]]
