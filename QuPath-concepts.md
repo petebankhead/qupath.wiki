@@ -19,10 +19,11 @@ So *images* are a means to an end.  *Objects* are fundamental.
 
 ---
 
-The following three sections expand on these ideas.  The first two deal with objects, and the third looks at images.
+The following three sections expand on these ideas, and explain more details what objects are, why they exist, and how they can be used.
 
-* [[Object-oriented analysis]]
-* [[Object hierarchies]]
-* [[Image processing]]
+ * [[Object-oriented analysis]]
+ * [[Object measurements]]
+ * [[Object classifications]]
+ * [[Object hierarchies]]
 
 > Please be assured: nothing here is willfully complex! If something here is hard to follow or doesn't seem important, then it may help to ignore it for now and return to this page after using QuPath for longer... by which time the explanations may be clearer.  (Or, if they are not, you may be able to improve the documentation by providing clearer explanations of your own.)
