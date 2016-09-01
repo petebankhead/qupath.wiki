@@ -26,7 +26,6 @@
  * [[Object measurements]]
  * [[Object classifications]]
  * [[Object hierarchies]]
- * [[Image processing]]
 6. [[Automation]]
  * [[Workflows]]
  * [[Introduction to scripting]]
