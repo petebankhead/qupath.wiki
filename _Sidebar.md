@@ -39,6 +39,7 @@
  * [[Working with Weka]]
 8. [[QuPath for Developers]]
  * [[QuPath architecture]]
+ * [[Important classes]]
  * [[Developing in Eclipse]]
  * [[Creating extensions]]
  * [[Writing an ImageServer]]
