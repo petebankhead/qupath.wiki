@@ -49,16 +49,17 @@ The ROI for each object is drawn on top of the image.
 
 As described above, objects can relate to very different things, e.g. cells, hand-drawn regions, tissue microarray cores.  Classifications can be used to distinguish between objects, but this doesn't deal with these kinds of distinctions.  For example, it might be desirable to hand-draw a region and classify it as tumor - but it's not comparable to a detected tumor cell with the same classification.  Therefore there needs to be another way to distinguish between types of object.
 
+
+### Annotations, detections & TMA cores
+
+
 Currently, there are four main object types within QuPath, which are:
 
 | Type | Example | Description |
 |------|---------|-------------|
 | Annotation | Hand-drawn ROI, Tissue ROI | Usually hand-drawn by the user, but sometimes also created by a detection command where a larger region of interest is needed, e.g. to represent an entire region of tissue. |
-| Detection | Nucleus, Cell | Usually something small and detected by running a QuPath command, e.g. a nucleus or cell. |
-| Tile | Square, Superpixel | Similar to a detection, but with less intrinsic 'meaning'.  Represents a (usually small) region of an image suitable for classification. Larger objects can be created by merging tiles with the same classification together. This is one way to automatically create annotations for regions of interest. |
+| Detection | Nucleus | Usually something small and detected by running a QuPath command, e.g. a cell nucleus. |
 | TMA core | TMA core | Used only for TMA analysis.  Has a extra *isMissing* property that is used to indicate a core that shouldn't be analyzed or included in output results. |
-
-**TODO: LIMIT TO 3... THEN SAY THERE ARE A FEW SUB-TYPES, E.G. TILE & CELL, WHICH ARE SPECIAL EXAMPLES OF DETECTIONS... BUT BEHAVE IN MUCH THE SAME WAY**
 
 The distinction between objects is very important for how they are represented, behave and are displayed.
 
@@ -66,17 +67,33 @@ For example, in a whole slide image there can easily be millions of detected cel
 
 Annotations are different.  There wouldn't typically be more than a hundred or so per image (and often far fewer).  They may be viewed as 'filled-in', but are more often displayed as outlines to avoid obscuring the image below.  Also, they represent larger regions of interest, which should remain visible when viewing the image at low magnification.  This means the thickness of their outlines needs to be adjusted depending on magnification to avoid them disappearing when zoomed out.
 
-Generally, annotations are for defining larger regions, and detections are made inside them.  When this happens, detections are stored in the 'child list' of the annotation.  The annotation is stored in the 'parent' property of each detection.  That way, every annotation knows about the detections it contains, and every detection knows about the annotation it belongs to.
+Generally, annotations are for defining larger regions, and detections are made inside them.  When this happens, detections are stored in the 'child list' of the annotation.  The annotation is stored in the 'parent' property of each detection.  That way, every annotation knows about the detections it contains, and every detection knows about the annotation it belongs to.  This is described in more detail in [[Object hierarchies]].
 
 * SHOW DIAGRAM
 
-Tiles behave quite like detections, and TMA cores behave quite like annotations.  There are a few differences (e.g. TMA cores are currently restricted to being circular, and always arranged in a grid; tiles can be merged together), but not enough to bother us at this point.
 
 It's possible to independently change whether TMA cores, annotations or detections are displayed, and also to independently change whether annotations or detections are shown as outlines or filled.  In terms of display, tiles more or less follow detections and use the same commands to control them, since you generally only have one or the other.
 
 * SHOW ICONS
 
-Generally, you want to create TMA cores or annotations first when analyzing an image.  You may then want to add detections (or tiles) within these.  Once created, detections can't be edited.  Annotations and TMA cores can usually be edited, for example by moving or resizing them.  However this isn't always the case, because sometimes editing an existing annotation or TMA core accidentally could confuse things.  The main example is if detections are made within a TMA core or annotation, then we normally want the parent to remain fixed in place from that point on - and not shifted arbitrarily to no longer coincide with the detection it contains.  For this reason, TMA cores and annotations can sometimes be locked.  Locking almost always takes care of itself without you needing to worry about it, but if you want more control then right-clicking on an annotation gives an option to lock or unlock it.
+
+### Special examples of detections
+
+
+| Type | Description |
+|------|-------------|
+| Cell | This has two ROIs - the main one represents the cell boundary, while a second (optional) ROI represents the nucleus. |
+| Tile | Differs from a standard detection, in that a tile has less intrinsic 'meaning' in itself - i.e. it does not directly correspond to a recognizable structure within the image. Used to represent a (usually small) region of an image suitable for classification. Larger objects can be created by merging tiles with the same classification together. This is one way to automatically create annotations for regions of interest. |
+
+
+## Working with objects
+
+Generally, you want to create TMA cores or annotations first when analyzing an image.  You may then want to add detections within these.  Often, this is already be sufficient to generate the results that are needed.  For some more complex applications further steps might be included to add/remove objects of different types - e.g. by merging tiles to create new annotations, or identifying and removing detections that are not of interest.
+
+
+### Editing & locking objects
+
+Once created, detections can't be edited.  Annotations and TMA cores can usually be edited, for example by moving or resizing them.  However this isn't always the case, because sometimes editing an existing annotation or TMA core accidentally could confuse things.  The main example is if detections are made within a TMA core or annotation, then we normally want the parent to remain fixed in place from that point on - and not shifted arbitrarily to no longer coincide with the detection it contains.  For this reason, TMA cores and annotations can sometimes be locked.  Locking almost always takes care of itself without you needing to worry about it, but if you want more control then right-clicking on an annotation gives an option to lock or unlock it.
 
 ![Unlocked annotation](images/annotation_unlocked.jpg)
 
@@ -123,10 +140,6 @@ The name usually isn't very important - it can just be helpful for the user to i
 A type (e.g. detection, annotation, TMA core)
 
 
-## Hierarchies of objects
-----------------------
-
-* DESCRIBE HOW AND WHY
 
 
 
