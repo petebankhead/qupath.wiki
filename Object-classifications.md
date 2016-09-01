@@ -1,0 +1,19 @@
+## Hierarchies of classifications
+Unfortunately there is a hidden element of complexity when it comes to classifications, from which I would prefer to spare you - but we're in too deep now to go back.
+
+As described above, objects each have a single classification.  This is fine for many applications, but sometimes it isn't enough.  For example, an epithelial cell might also need an intensity classification, or a designation as benign or malignant.  Assigning completely separate classifications ("Benign epithelial" and "Malignant epithelial") are possible, but there is something deficient in using separate classifications when there is a deeper relationship to preserve.
+
+The solution QuPath gives is to allow classifications themselves to have parents and derived classes.  Therefore a cell could have the classification "Tumor: Positive".  Here, the base classification is "Tumor".  The sub-classification is "Tumor: Positive".  It's possible to count all the tumor cells by checking all the base classifications.  It's also possible to count all the positive tumor cells by comparing all the sub-classifications.
+
+Note: I referred to the sub-classification as being "Tumor: Positive" and not just "Positive".  The reason is that a cell classified as "Stroma: Positive" has a completely different sub-classification, that derives from it being a "Stroma" cell in the first place.
+
+In principle, it's possible to have longer lists of sub-classifications, e.g. "Tumor: Positive: Strong".  The object itself stores the sub-classification with the most information, but it's always possible to check the ancestors of the classification to see where it comes frome.
+
+
+> It may have been a good idea to allow objects to have multiple classifications, but QuPath wasn't designed to allow this for two reasons:
+* I didn't think of it at the start (the reason for many things)
+* After I did think of it, I decided it would be too difficult to manage
+
+> The approach that has been taken reduces risk of these issues by ensuring that each sub-classification has to be descended from the base.  This means same cell can't be both "Tumor" and "Stroma".  If the user really wanted to, there could be a "Tumor: Stroma" classification - but the base would still be "Tumor", and it wouldn't be the same as a "Stroma: Tumor" classification.
+
+> In other words, there is still considerable flexibility with the current approach.  It can still be abused to result in meaningless classifications, but it's hard to do by accident than it would be if multiple classifications per object were allowed.
