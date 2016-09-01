@@ -23,6 +23,8 @@
  * [[Tissue section analysis]]
 5. [[QuPath concepts]]
  * [[Object-oriented analysis]]
+ * [[Object measurements]]
+ * [[Object classifications]]
  * [[Object hierarchies]]
  * [[Image processing]]
 6. [[Automation]]
