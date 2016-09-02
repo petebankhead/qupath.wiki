@@ -25,6 +25,8 @@ However, it is important to be aware that not all summary measurements are neces
 > Because this can be confusing, in the future QuPath may make it clearer when measurements are dynamic and when they are not.  It is also planned to make it easier for developers to write their own dynamic measurements.
 
 
+### Illustration of the different measurement types within QuPath
+
 ![Measurement types](images/qupath_measurement_types.jpg)
 
-Illustration of the different measurement types within QuPath.  Note that the measurement list on the left relates to the individual selected cell shown in yellow.  The measurement table contains both dynamic and shape measurements for the polygonal annotation.
+The measurement list on the left relates to the individual selected cell shown in yellow (a **detection** object).  The measurement table contains both dynamic and shape measurements for the polygonal **annotation** object.
