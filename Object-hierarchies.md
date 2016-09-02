@@ -1,6 +1,3 @@
-Understanding object hierarchies
-================================
-
 Analysis in QuPath involves working with **objects**.  Every annotation, TMA core or detection is an object.  Furthermore, every object in QuPath can contain a **ROI**, a **measurement list** and a **classification**.  You can read more about this in the [Objects](objects.md) section.
 
 This section focusses on two other things that all objects can have: **parents** and **children**.  This is what lets QuPath maintain relationships between objects, within a tree-like structure called the **object hierarchy**.
