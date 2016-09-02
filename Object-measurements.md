@@ -1,4 +1,6 @@
-In [[Object-oriented analysis]] it was stated that all objects have their own measurement lists.  While this is true, these lists don't necessarily contain all the interesting measurements that they could... and again this depends on object type.
+In [[Object-oriented analysis]] it was stated that all objects have their own measurement lists.  While this is true, there is a bit more to know about this.
+
+## Different kinds of measurement
 
 There are actually three main sources of measurements for individual objects within QuPath:
 
@@ -6,10 +8,23 @@ There are actually three main sources of measurements for individual objects wit
 2. Shape statistics (dynamic)
 3. Summary statistics (dynamic)
 
-**Measurement lists** are static... basically just lists of measurement names and their numeric values.  These values are usually fixed when the detection is created, or added or updated by running a specific command (e.g. feature smoothing, or to add Haralick texture features).  They are mainly important as the features used to classify detections.
+The main difference between them is whether they are static (i.e. unchanging) or dynamic (i.e. updating automatically).
 
-**Shape statistics** are calculated for each ROI.  QuPath can show the shape statistics for each annotation, adapted for the ROI type (e.g. length for lines, areas for areas, counts for numbers of points).  They are mainly important for manually measuring structures.
+**Measurement lists** are, as the name suggests, basically just lists of measurement names and their numeric values.  These values are usually fixed when the objects is created, or added or updated by running a specific command (e.g. feature smoothing, or to add Haralick texture features).  They are mainly important with **detections**, and provide the features used when training a classifier (see [[Object classifications]]).
 
-**Summary statistics** are calculated for each annotation or TMA core object based upon whatever is known about it.  This could be the number of child or descendent objects of a particular class, or the percentage of positive cells falling within it.  These are mainly important as the final output for biomaker scores, e.g. to provide Allred or H-scores.
+**Shape statistics** are calculated for each ROI.  They are mainly used with **annotations** and important when manually measuring structures.  QuPath can show the shape statistics for each annotation, adapted for the ROI type (e.g. length for lines, areas for areas, counts for numbers of points).  They are not stored statically in measurement lists because it is possible that the ROI for an annotation changes (e.g. if it is being drawn or moved).
 
-When viewing a results table, the actual measurements can be pulled from any or all of these sources.  The end user generally doesn't have to care where the measurements came from, but the distinction is crucial when scripting or trying to decipher the details of what is going on.  Of particular importance, measurement lists need to be explicitly updated and so should be used for 'permanent' measurements.  The others need to be calculated dynamically.  In particular, it's essential that summary statistics are dynamic because it's usually the case that the numbers and classifications of descendent objects could change at any moment... and it's essential to ensure that when a parent object is asked for summary measurements, they are always up-to-date.
+**Summary statistics** are calculated for each **annotation** or **TMA core object** based upon whatever is known about it.  This could be the number of child or descendent objects of a particular class, or the percentage of positive cells falling within it.  These are important as the final output for biomaker scores, e.g. to provide Allred or H-scores.
+
+When viewing a results table, the actual measurements can be pulled from any or all of these sources.  The end user generally doesn't have to care where the measurements came from, but the distinction is crucial when scripting or trying to decipher the details of what is going on.
+
+Of particular importance, measurement lists need to be explicitly updated and so should be used for 'permanent' measurements.  The other measurements need to be calculated dynamically.  In this regard, it is essential that summary statistics are dynamic because it's usually the case that the numbers and classifications of descendent objects could change at any moment... and it's essential to ensure that when a parent object is asked for summary measurements, they are always up-to-date.
+
+However, it is important to be aware that not all summary measurements are necessarily dynamic.  The most common ones for pathology (e.g. Allred score, H-score, Positive %) are dynamic, but others that are added elsewhere may not be.  For example, if you run a particular script to calculate a new measurement somewhere, it is possible that it creates a static measurement and adds it to a measurement list.  If you want it to be updated if you make further changes, you might need to run the script again.  Therefore be careful with measurements, and try to always check that you have definitely measured what you think you have, e.g. by moving or deleting an object that you predict should have an effect on the measurement to see if the measurement in quest updates (i.e. it is dynamic) or not.
+
+> Because this can be confusing, in the future QuPath may make it clearer when measurements are dynamic and when they are not.  It is also planned to make it easier for developers to write their own dynamic measurements.
+
+
+![Measurement types](images/qupath_measurement_types.jpg)
+
+Illustration of the different measurement types within QuPath.  Note that the measurement list on the left relates to the individual selected cell shown in yellow.  The measurement table contains both dynamic and shape measurements for the polygonal annotation.
