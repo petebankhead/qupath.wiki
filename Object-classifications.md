@@ -1,3 +1,13 @@
+As described in [[Object-oriented analysis]], objects in QuPath have (among other things):
+
+* A name
+* A classification (e.g. tumor, stroma, artefact)
+
+The **name** is optional and can be unique for the object.  It can be important for identifying **TMA cores** (e.g. by storing the grid position) or **annotations**, but otherwise the name, frankly, doesn't matter much from a QuPath point of view.  QuPath will display and export the name, but that is about all.
+
+The **classification** is different, and really has an impact on the processing.  This is what can distinguish an object representing a tumor cell from an object representing an immune cell, for example.
+
+
 ## Hierarchies of classifications
 Unfortunately there is a hidden element of complexity when it comes to classifications, from which I would prefer to spare you - but we're in too deep now to go back.
 
