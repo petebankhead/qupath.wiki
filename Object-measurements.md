@@ -27,6 +27,8 @@ However, it is important to be aware that not all summary measurements are neces
 
 ### Illustration of the different measurement types within QuPath
 
-![Measurement types](images/qupath_measurement_types.jpg)
+![Measurement types](images/measurement_types.jpg)
 
-The measurement list on the left relates to the individual selected cell shown in yellow (a **detection** object).  The measurement table contains both dynamic and shape measurements for the polygonal **annotation** object.
+The measurement list on the left relates to the individual selected cell shown in yellow (a **detection** object).  The measurement table contains both summary and shape statistics for the polygonal **annotation** object.
+
+The summary statistics are based upon the detection objects descended from the annotation.  More information is given in [Object hierarchies](Object-hierarchies#Summary-measurements).
