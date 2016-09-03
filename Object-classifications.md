@@ -15,25 +15,25 @@ The **classification** is different, and really has an impact on the analysis re
 When applying analysis within QuPath, there are a default list of available classifications.  These are listed in the *Annotations* tab of the *Analysis panel*.  Double-clicking on any classification within this list gives the option of changing its default color, while right-clicking opens up a menu with options to change the list in some way, such as by adding or removing classes.
 
 ##### *Classification list* in the *Annotations* tab
-![Set class of annotation by right-click](/images/classification_list.jpg)
+![Set class of annotation by right-click](images/classification_list.jpg)
 
 ### Classifying annotations
 Classifications can be assigned to selected annotations directly.  For convenience, there are three main approaches to achieve the same goal.
 
 ##### Classify selected annotation using *Set class* button
-![Set class of annotation](/images/classify_annotation_set_class.jpg)
+![Set class of annotation](images/classify_annotation_set_class.jpg)
 
 The *Set class* button below the classification list can be used to explicitly set the class of the annotation to whichever class is selected in the list.
 
 The *Auto set* button can be used to ensure that all new annotations are automatically set to have the selected class.  This can help slightly when quickly drawing large numbers of annotations that should all have the same class.
 
 ##### Classify selected annotation by right-click
-![Set class of annotation by right-click](/images/classify_annotation_right_click.jpg)
+![Set class of annotation by right-click](images/classify_annotation_right_click.jpg)
 
 Right-clicking on the image whenever an annotation is selected brings up a context menu through which the classification can be set.
 
 ##### Classify selected annotation by shift + right-click
-![Set class of annotation by shift + right-click](/images/classify_annotation_circle_menu.jpg)
+![Set class of annotation by shift + right-click](images/classify_annotation_circle_menu.jpg)
 
 Right-clicking on the image while holding down the *Shift* key whenever an annotation is selected brings up a circular menu through which the classification can be quickly set.  Hovering the mouse over a color should display the name of the classification that will be applied.
 
