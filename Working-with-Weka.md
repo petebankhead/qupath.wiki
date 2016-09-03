@@ -1,6 +1,3 @@
-Using QuPath with Weka
-======================
-
 [Weka](http://www.cs.waikato.ac.nz/ml/weka/) is is powerful data mining software from the Machine Learning Group at the University of Waikato.
 
 While not explicitly aimed towards image analysis applications, the Weka software provides Java implementations of a wide range of machine learning classifiers.

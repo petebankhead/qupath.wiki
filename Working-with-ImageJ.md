@@ -1,6 +1,3 @@
-Working with ImageJ
-===================
-
 QuPath was written by a researcher who was (and is) a big fan of ImageJ, and who has used it rather a lot.
 
 Because of this, there is a considerable amount of ImageJ inspiration that has gone into QuPath's design, and a conscious decision made to try to make QuPath more immediately accessible to someone with ImageJ experience.  This ranges from the design of the icons in the toolbar to the choice of some shortcuts.

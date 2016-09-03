@@ -1,6 +1,3 @@
-Multiple images
-===============
-
 Having lots of images open at the same time isn't really encouraged with QuPath. Because it is intended mainly for whole slide data, this can put substantial demands on the computer's available memory.  Therefore QuPath was initially designed to work only with one image at a time.
 
 Nevertheless, it became clear after a while that having multiple images open is sometimes needed - and so long as they are not all filled with millions of detected objects, the memory requirements can be kept modest.

@@ -1,6 +1,3 @@
-Projects
-========
-
 Projects provide a means to:
 
 * Group together related images
