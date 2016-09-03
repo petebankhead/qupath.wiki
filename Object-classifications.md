@@ -27,7 +27,7 @@ The 'normal' way to classify detections within QuPath is by training up a **dete
 
 There are some other options, e.g. by scripting, or using the *Classify &rarr; Classify by specific feature* command.  This makes it possible to classify detections according to one specific measurement, e.g. immune cells based upon size alone.
 
-**Screenshots of Classify &rarr; Classify by specific feature **
+**Screenshots of Classify &rarr; Classify by specific feature**
 
 
 > The above descriptions apply to 'standard' applications to date.  Classifications of TMA cores are not included, because they are not generally used.  However, by understanding the principles by which object classifications work, it is quite possible to come up with inventive uses of object classification for new applications.
