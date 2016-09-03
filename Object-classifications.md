@@ -1,23 +1,42 @@
 As described in [[Object-oriented analysis]], objects in QuPath have (among other things):
 
-* A name
-* A classification (e.g. tumor, stroma, artefact)
+* A **name**
+* A **classification** (e.g. tumor, stroma, artefact)
 
-The **name** is optional and can be unique for the object.  It can be important for identifying **TMA cores** (e.g. by storing the grid position) or **annotations**, but otherwise the name, frankly, doesn't matter much from a QuPath point of view.  QuPath will display and export the name, but that is about all.
+The **name** is optional and can be unique for the object.  It can be useful for identifying **TMA cores** (e.g. by storing the grid position) or **annotations**, but otherwise the name, frankly, doesn't matter much from a QuPath point of view.  QuPath will display and export the name, but that is about all.
 
-The **classification** is different, and really has an impact on the processing.  This is what can distinguish an object representing a tumor cell from an object representing an immune cell, for example.  Classifications are essential for many of the [Summary statistics](Object-measurements) that QuPath computes, and detecting correct object classifications is often one of the primary tasks in analyzing an image with QuPath.
+The **classification** is different, and really has an impact on the analysis results.  The classification is what can distinguish an object representing a tumor from a stromal region, for example, or whether a cell is positive or negative for a particular staining.  As such, classifications are essential for many of the [Summary statistics](Object-measurements) that QuPath computes, and detecting correct object classifications is often one of the primary tasks in analyzing an image with QuPath.
 
 
 ## Classification basics
 
 ### Available classifications
 
-**Screenshot of classification list**
+When applying analysis within QuPath, there are a default list of available classifications.  These are listed in the *Annotations* tab of the *Analysis panel*.  Double-clicking on any classification within this list gives the option of changing its default color, while right-clicking opens up a menu with options to change the list in some way, such as by adding or removing classes.
+
+##### *Classification list* in the *Annotations* tab
+![Set class of annotation by right-click](/images/classification_list.jpg)
 
 ### Classifying annotations
-Classifications can be assigned to annotations directly.
+Classifications can be assigned to selected annotations directly.  For convenience, there are three main approaches to achieve the same goal.
 
-**Screenshots of Set classification, right-click and shift + right-click**
+##### Classify selected annotation using *Set class* button
+![Set class of annotation](/images/classify_annotation_set_class.jpg)
+
+The *Set class* button below the classification list can be used to explicitly set the class of the annotation to whichever class is selected in the list.
+
+The *Auto set* button can be used to ensure that all new annotations are automatically set to have the selected class.  This can help slightly when quickly drawing large numbers of annotations that should all have the same class.
+
+##### Classify selected annotation by right-click
+![Set class of annotation by right-click](/images/classify_annotation_right_click.jpg)
+
+Right-clicking on the image whenever an annotation is selected brings up a context menu through which the classification can be set.
+
+##### Classify selected annotation by shift + right-click
+![Set class of annotation by shift + right-click](/images/classify_annotation_circle_menu.jpg)
+
+Right-clicking on the image while holding down the *Shift* key whenever an annotation is selected brings up a circular menu through which the classification can be quickly set.  Hovering the mouse over a color should display the name of the classification that will be applied.
+
 
 ### Classifying detections
 The 'normal' way to classify detections within QuPath is by training up a **detection classifier**, as described in [[Classifying objects]].  This applies machine learning techniques to automatically assign classifications based upon:
@@ -25,30 +44,66 @@ The 'normal' way to classify detections within QuPath is by training up a **dete
 * a number of example detections for which the classification is assigned manually (by creating annotations around them)
 * the measurements of each detection
 
-There are some other options, e.g. by scripting, or using the *Classify &rarr; Classify by specific feature* command.  This makes it possible to classify detections according to one specific measurement, e.g. immune cells based upon size alone.
+There are some other methods of classification that can be used, e.g. by scripting, or by using the *Classify &rarr; Classify by specific feature* command.  This makes it possible to classify detections according to one specific measurement, e.g. immune cells based upon size alone.
 
-**Screenshots of Classify &rarr; Classify by specific feature**
+**TODO: Add screenshot of Classify &rarr; Classify by specific feature**
 
 
 > The above descriptions apply to 'standard' applications to date.  Classifications of TMA cores are not included, because they are not generally used.  However, by understanding the principles by which object classifications work, it is quite possible to come up with inventive uses of object classification for new applications.
 
 
 ## Hierarchies of classification
-Unfortunately there is a hidden element of complexity when it comes to classifications, from which I would prefer to spare you - but we're in too deep now to go back.
+While the basics of classification within QuPath have been described above, as is so often the case, the truth is a bit more complicated than that.
 
-As described above, objects each have a single classification.  This is fine for many applications, but sometimes it isn't enough.  For example, an epithelial cell might also need an intensity classification, or a designation as benign or malignant.  Assigning completely separate classifications ("Benign epithelial" and "Malignant epithelial") are possible, but there is something deficient in using separate classifications when there is a deeper relationship to preserve.
+### The limits of single classifications
 
-The solution QuPath gives is to allow classifications themselves to have parents and derived classes.  Therefore a cell could have the classification "Tumor: Positive".  Here, the base classification is "Tumor".  The sub-classification is "Tumor: Positive".  It's possible to count all the tumor cells by checking all the base classifications.  It's also possible to count all the positive tumor cells by comparing all the sub-classifications.
+Objects within QuPath can only have a single classification.  However, it is often the case that none of the kinds of classifications provided above would be capable of providing enough information about the actual 'class' of an object.
 
-Note: I referred to the sub-classification as being "Tumor: Positive" and not just "Positive".  The reason is that a cell classified as "Stroma: Positive" has a completely different sub-classification, that derives from it being a "Stroma" cell in the first place.
+To take a common example in biomarker scoring, it is not enough to know whether a cell is a tumor cell; rather, we also need to know if it is positive or negative for the biomarker - and, if positive, we might even want to know if it is strongly or weakly positive.  As another example, an epithelial cell might also need a designation as benign or malignant.  Since these additional properties are somehow connected with the idea of 'classification', we might want to be able to assign multiple classes to each object... but QuPath does not allow this.
 
-In principle, it's possible to have longer lists of sub-classifications, e.g. "Tumor: Positive: Strong".  The object itself stores the sub-classification with the most information, but it's always possible to check the ancestors of the classification to see where it comes frome.
+One way to deal with this would be to create and assign completely separate classifications ("Benign epithelial" and "Malignant epithelial") that could be used.  While this would be possible possible, but there is something very awkward about using separate classifications when there is a deeper relationship to preserve.
 
 
-> It may have been a good idea to allow objects to have multiple classifications, but QuPath wasn't designed to allow this for two reasons:
-* I didn't think of it at the start (the reason for many things)
-* After I did think of it, I decided it would be too difficult to manage
+### Base classes & derived classes
 
-> The approach that has been taken reduces risk of these issues by ensuring that each sub-classification has to be descended from the base.  This means same cell can't be both "Tumor" and "Stroma".  If the user really wanted to, there could be a "Tumor: Stroma" classification - but the base would still be "Tumor", and it wouldn't be the same as a "Stroma: Tumor" classification.
+The solution QuPath gives is to allow new classifications to be *derived* from existing classifications.
 
-> In other words, there is still considerable flexibility with the current approach.  It can still be abused to result in meaningless classifications, but it's hard to do by accident than it would be if multiple classifications per object were allowed.
+The classifications listed within the *Annotations tab* (shown [above](#available-classifications)) are really *base classifications*.  Any number of additional (sub)classifications can be derived from this.
+
+To take an example, suppose a cell is classified as *'Tumor'*.  A staining intensity threshold might then be set within QuPath, with the result that the cell is identified as being *'Positive'* for a particular biomarker - and somehow QuPath needs to store that information as well within the object's class.  Since it is not possible to add a second classification to the object, the solution is to derive a classification *'Tumor: Positive'*, and assign this to the cell - replacing its initial classification *'Tumor'*.
+
+
+### The uses of derived classes
+
+Derived classes give the possibility to store multiple pieces of relevant information within a single classification.  This is essential to some important features of QuPath, such as the use of dynamic [Summary statistics](Object-measurements.md).  These are able (for example) to calculate the percentages of cells that are positive or negative, split according to base classification (e.g. tumor or non-tumor).
+
+
+### A note about classifications
+
+It is important to note that the classification stored within the QuPath object in the example above is *'Tumor: Positive'*, and not just *'Positive'*.  A cell classified as *'Stroma: Positive'* has a completely different classification, which has been derived from it being a *'Stroma'* cell in the first place.
+
+
+### Classes & complexity
+
+In principle, it's possible to have longer lists of derived classifications, e.g. *'Epithelial: Malignant: Positive: Strong'*.  The object itself stores the derived classification with the most information, but it's always possible to check the 'ancestors' of the classification to see where it comes from.
+
+Still, for most practical purposes a one or two-level classification is sufficient, e.g. *'Tumor'*, *'Tumor: Positive'* or *'Tumor: Negative'*.  Analysis of large images is complicated enough, that it is generally best to reduce complexity where possible.
+
+
+----
+
+### Why are classifications designed this way?
+
+Reading the above, you may wonder if it is really necessary.  For example, it would be natural to think that the same goal could have been achieved in a simpler way by allowing objects to have multiple classifications.
+
+However, QuPath wasn't designed this way for two reasons:
+* I didn't think of allowing multiple classifications at the start (the reason for many things).
+* After I did think of it, I decided it would be too difficult to manage.
+
+My reasoning was that the approach of enforcing one-classification-per-object, and overcoming its limitations using derived classifications, is that this reduces risk of inadvertently creating complicated, non-sensical results.
+
+For example, suppose that many different cell types were being classified.  If multiple classifications were to be allowed, then it might be easy to accidentally assign incompatible classifications to the same cell.  The same cell could end up being classified as both "Epithelial" and "Red blood cell".  This would not only give 'wrong' results on a cell-by-cell basis, but counting up all cells of each class separately could result in a total number of cells that exceeds the actual number of cells within the image.
+
+With derived classifications, this simply cannot happen.  Of course, if the user really wanted to, there could be a "Epithelial: Red blood cell" classification.  But even here, the base class would still be "Epithelial".  It wouldn't be the same as a "Red blood cell: Epithelial" classification.
+
+In other words, there is considerable flexibility with the current approach.  It can still be abused to result in meaningless classifications, but it's harder to do by accident than it would be if multiple classifications per object were allowed.
