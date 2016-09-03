@@ -65,9 +65,9 @@ While the basics of classification within QuPath have been described above, as i
 
 Objects within QuPath can only have a single classification.  However, it is often the case that none of the kinds of classifications provided above would be capable of providing enough information about the actual 'class' of an object.
 
-To take a common example in biomarker scoring, it is not enough to know whether a cell is a tumor cell; rather, we also need to know if it is positive or negative for the biomarker - and, if positive, we might even want to know if it is strongly or weakly positive.  As another example, an epithelial cell might also need a designation as benign or malignant.  Since these additional properties are somehow connected with the idea of 'classification', we might want to be able to assign multiple classes to each object... but QuPath does not allow this.
+To take a common example in biomarker scoring, it is not enough to know whether a cell is a tumor cell; rather, we also need to know if it is positive or negative for the biomarker - and, if positive, we might even want to know if it is strongly or weakly positive.  As another example, an epithelial cell might also need a designation as benign or malignant.
 
-One way to deal with this would be to create and assign completely separate classifications ('Benign epithelial' and 'Malignant epithelial') that could be used.  While this would be possible possible, but there is something very awkward about using separate classifications when there is a deeper relationship to preserve.
+One way to deal with this would be to create and assign completely separate classifications ('Benign epithelial' and 'Malignant epithelial') that could be used.  While this would be possible, it misses the connection between the cell types.
 
 
 
