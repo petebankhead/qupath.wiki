@@ -44,12 +44,18 @@ The 'normal' way to classify detections within QuPath is by training up a **dete
 * a number of example detections for which the classification is assigned manually (by creating annotations around them)
 * the measurements of each detection
 
+##### Classified detection objects
+![Classification of detections](images/classification_detections.jpg)
+
 There are some other methods of classification that can be used, e.g. by scripting, or by using the *Classify &rarr; Classify by specific feature* command.  This makes it possible to classify detections according to one specific measurement, e.g. immune cells based upon size alone.
 
-**TODO: Add screenshot of Classify &rarr; Classify by specific feature**
+##### Single feature classification dialog
+![Classification of detections by single feature dialog](images/classification_single_feature_dialog.jpg)
 
 
-> The above descriptions apply to 'standard' applications to date.  Classifications of TMA cores are not included, because they are not generally used.  However, by understanding the principles by which object classifications work, it is quite possible to come up with inventive uses of object classification for new applications.
+##### Application of single feature classification
+![Classification of detections by single feature result](images/classification_single_feature_immune_cells.jpg)
+
 
 
 ## Hierarchies of classification
@@ -61,7 +67,8 @@ Objects within QuPath can only have a single classification.  However, it is oft
 
 To take a common example in biomarker scoring, it is not enough to know whether a cell is a tumor cell; rather, we also need to know if it is positive or negative for the biomarker - and, if positive, we might even want to know if it is strongly or weakly positive.  As another example, an epithelial cell might also need a designation as benign or malignant.  Since these additional properties are somehow connected with the idea of 'classification', we might want to be able to assign multiple classes to each object... but QuPath does not allow this.
 
-One way to deal with this would be to create and assign completely separate classifications ("Benign epithelial" and "Malignant epithelial") that could be used.  While this would be possible possible, but there is something very awkward about using separate classifications when there is a deeper relationship to preserve.
+One way to deal with this would be to create and assign completely separate classifications ('Benign epithelial' and 'Malignant epithelial') that could be used.  While this would be possible possible, but there is something very awkward about using separate classifications when there is a deeper relationship to preserve.
+
 
 
 ### Base classes & derived classes
@@ -71,6 +78,9 @@ The solution QuPath gives is to allow new classifications to be *derived* from e
 The classifications listed within the *Annotations tab* (shown [above](#available-classifications)) are really *base classifications*.  Any number of additional (sub)classifications can be derived from this.
 
 To take an example, suppose a cell is classified as *'Tumor'*.  A staining intensity threshold might then be set within QuPath, with the result that the cell is identified as being *'Positive'* for a particular biomarker - and somehow QuPath needs to store that information as well within the object's class.  Since it is not possible to add a second classification to the object, the solution is to derive a classification *'Tumor: Positive'*, and assign this to the cell - replacing its initial classification *'Tumor'*.
+
+##### Derived *'Tumor: Positive'* class for cell scoring
+![Positive tumor cell classification](images/classification_tumor_positive.jpg)
 
 
 ### The uses of derived classes
@@ -111,8 +121,8 @@ However, QuPath wasn't designed this way for two reasons:
 
 My reasoning was that the approach of enforcing one-classification-per-object, and overcoming its limitations using derived classifications, is that this reduces risk of inadvertently creating complicated, non-sensical results.
 
-For example, suppose that many different cell types were being classified.  If multiple classifications were to be allowed, then it might be easy to accidentally assign incompatible classifications to the same cell.  The same cell could end up being classified as both "Epithelial" and "Red blood cell".  This would not only give 'wrong' results on a cell-by-cell basis, but counting up all cells of each class separately could result in a total number of cells that exceeds the actual number of cells within the image.
+For example, suppose that many different cell types were being classified.  If multiple classifications were to be allowed, then it might be easy to accidentally assign incompatible classifications to the same cell.  The same cell could end up being classified as both *'Epithelial'* and *'Red blood cell'*.  This would not only give 'wrong' results on a cell-by-cell basis, but counting up all cells of each class separately could result in a total number of cells that exceeds the actual number of cells within the image.
 
-With derived classifications, this simply cannot happen.  Of course, if the user really wanted to, there could be a "Epithelial: Red blood cell" classification.  But even here, the base class would still be "Epithelial".  It wouldn't be the same as a "Red blood cell: Epithelial" classification.
+With derived classifications, this simply cannot happen.  Of course, if the user really wanted to, there could be a *'Epithelial: Red blood cell'* classification.  But even here, the base class would still be *'Epithelial'*.  It wouldn't be the same as a *'Red blood cell: Epithelial'* classification.
 
 In other words, there is considerable flexibility with the current approach.  It can still be abused to result in meaningless classifications, but it's harder to do by accident than it would be if multiple classifications per object were allowed.
