@@ -78,9 +78,18 @@ To take an example, suppose a cell is classified as *'Tumor'*.  A staining inten
 Derived classes give the possibility to store multiple pieces of relevant information within a single classification.  This is essential to some important features of QuPath, such as the use of dynamic [Summary statistics](Object-measurements.md).  These are able (for example) to calculate the percentages of cells that are positive or negative, split according to base classification (e.g. tumor or non-tumor).
 
 
-### A note about classifications
+### Visualizing classifications
 
-It is important to note that the classification stored within the QuPath object in the example above is *'Tumor: Positive'*, and not just *'Positive'*.  A cell classified as *'Stroma: Positive'* has a completely different classification, which has been derived from it being a *'Stroma'* cell in the first place.
+One way to visualize base and derived classifications is in terms of a tree-like structure - very much like the way objects are stored within QuPath, as described in [[Object hierarchies]].
+
+##### Viewing classifications as a hierarchy
+![Classification hierarchies](images/classification_hierarchy.png)
+
+The diagram above shows conceptually how derived classifications work.  *'Tumor'* and *'Immune cell'* are base classifications, while *'Tumor: Positive'*, *'Tumor: Negative'*, *'Immune cell: Positive'* and *'Immune cell: Negative'* are all derived classifications.
+
+It is important to note that *'Tumor: Positive'* is a completely different classification from *'Immune cell: Positive'* - and both are distinct from a single *'Positive'* classification (which does not have a base class).  But if a cell has the classification *'Tumor: Positive'*, QuPath knows that the cell is *both* tumor and positive.
+
+> The colors in the above diagram are not particularly pleasant, or as distinct as they might be.  The reason for this is that it becomes really rather difficult to come up with nice colors for all the different classes (and derived classes) that are possible... By default, QuPath shows *'Tumor'* in red, which it also shows *'Tumor: Positive'* in (a different shade of) red and *'Tumor: Negative'* in blue.  This is because scoring biomarkers in tumor cells is a common application, for which these colors match quite intuitively with conventional hematoxylin and DAB staining.  However, positive and negative classes derived from other base classes tend to be distinguishable based upon being slightly lighter or darker than the corresponding base class.
 
 
 ### Classes & complexity
