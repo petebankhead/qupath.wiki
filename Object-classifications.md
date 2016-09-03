@@ -8,18 +8,24 @@ The **name** is optional and can be unique for the object.  It can be important 
 The **classification** is different, and really has an impact on the processing.  This is what can distinguish an object representing a tumor cell from an object representing an immune cell, for example.  Classifications are essential for many of the [Summary statistics](Object-measurements) that QuPath computes, and detecting correct object classifications is often one of the primary tasks in analyzing an image with QuPath.
 
 
-## Assigning classifications
+## Classification basics
 
 ### Available classifications
 
+**Screenshot of classification list**
 
 ### Classifying annotations
 Classifications can be assigned to annotations directly.
 
+**Screenshots of Set classification, right-click and shift + right-click**
 
 ### Classifying detections
-In 'standard' applications of QuPath to date, 
-in [[Classifying objects]].
+The 'normal' way to classify detections within QuPath is by training up a **detection classifier**, as described in [[Classifying objects]].  This applies machine learning techniques to automatically assign classifications based upon:
+
+* a number of example detections for which the classification is assigned manually (by creating annotations around them)
+* the measurements of each detection
+
+There are some other options, e.g. by scripting, or using the *Classify &rarr; Classify by specific feature* command.  This makes it possible to classify detections according to one specific measurement, e.g. immune cells based upon size alone.
 
 
 > The above descriptions apply to 'standard' applications to date.  Classifications of TMA cores are not included, because they are not generally used.  However, by understanding the principles by which object classifications work, it is quite possible to come up with inventive uses of object classification for new applications.
