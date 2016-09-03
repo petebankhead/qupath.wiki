@@ -5,10 +5,27 @@ As described in [[Object-oriented analysis]], objects in QuPath have (among othe
 
 The **name** is optional and can be unique for the object.  It can be important for identifying **TMA cores** (e.g. by storing the grid position) or **annotations**, but otherwise the name, frankly, doesn't matter much from a QuPath point of view.  QuPath will display and export the name, but that is about all.
 
-The **classification** is different, and really has an impact on the processing.  This is what can distinguish an object representing a tumor cell from an object representing an immune cell, for example.
+The **classification** is different, and really has an impact on the processing.  This is what can distinguish an object representing a tumor cell from an object representing an immune cell, for example.  Classifications are essential for many of the [Summary statistics](Object-measurements) that QuPath computes, and detecting correct object classifications is often one of the primary tasks in analyzing an image with QuPath.
 
 
-## Hierarchies of classifications
+## Assigning classifications
+
+### Available classifications
+
+
+### Classifying annotations
+Classifications can be assigned to annotations directly.
+
+
+### Classifying detections
+In 'standard' applications of QuPath to date, 
+in [[Classifying objects]].
+
+
+> The above descriptions apply to 'standard' applications to date.  Classifications of TMA cores are not included, because they are not generally used.  However, by understanding the principles by which object classifications work, it is quite possible to come up with inventive uses of object classification for new applications.
+
+
+## Hierarchies of classification
 Unfortunately there is a hidden element of complexity when it comes to classifications, from which I would prefer to spare you - but we're in too deep now to go back.
 
 As described above, objects each have a single classification.  This is fine for many applications, but sometimes it isn't enough.  For example, an epithelial cell might also need an intensity classification, or a designation as benign or malignant.  Assigning completely separate classifications ("Benign epithelial" and "Malignant epithelial") are possible, but there is something deficient in using separate classifications when there is a deeper relationship to preserve.
