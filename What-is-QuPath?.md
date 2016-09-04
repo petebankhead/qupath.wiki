@@ -4,7 +4,9 @@
 
 
 ## Why *QuPath*?
-*QuPath* is short for *Quantitative Pathology*.  The *QU* also stands for [Queen's University Belfast](www.qub.ac.uk), where QuPath was first developed.
+*QuPath* is short for *Quantitative Pathology*.
+
+The *QU* also stands for [Queen's University Belfast](www.qub.ac.uk), where QuPath was first developed.
 
 ## Who is QuPath designed for?
 
