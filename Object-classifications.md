@@ -5,7 +5,7 @@ As described in [[Object-oriented analysis]], objects in QuPath have (among othe
 
 The **name** is optional and can be unique for the object.  It can be useful for identifying **TMA cores** (e.g. by storing the grid position) or **annotations**, but otherwise the name, frankly, doesn't matter much from a QuPath point of view.  QuPath will display and export the name, but that is about all.
 
-The **classification** is different, and really has an impact on the analysis results.  The classification is what can distinguish an object representing a tumor from a stromal region, for example, or whether a cell is positive or negative for a particular staining.  As such, classifications are essential for many of the [Summary statistics](Object-measurements) that QuPath computes, and detecting correct object classifications is often one of the primary tasks in analyzing an image with QuPath.
+The **classification** is different, and really has an impact on the analysis results.  The classification is what can distinguish an object representing a tumor from a stromal region, for example, or whether a cell is positive or negative for a particular staining.  As such, classifications are essential for many of the [Summary statistics](Object-measurements) that QuPath computes, and determining and assigning appropriate object classifications is often one of the primary tasks in analyzing an image with QuPath.
 
 
 ## Classification basics
