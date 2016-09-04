@@ -3,6 +3,9 @@
 **QuPath** is intended to be user-friendly without compromising on power and flexibility, so that it can easily handle tasks at all levels of complexity: from manually drawing regions and counting structures, to automatically detecting and interactively classifying hundreds of thousands of cells in huge images many gigabytes in size.
 
 
+## Why *QuPath*?
+*QuPath* is short for *Quantitative Pathology*.  The *QU* also stands for [Queen's University Belfast](www.qub.ac.uk), where QuPath was first developed.
+
 ## Who is QuPath designed for?
 
 QuPath aims to meet the diverse needs for a range of users, including both researchers in biology or pathology (who need the analysis results) and algorithm developers (who want a platform on which to develop, run, test and share their algorithms).
