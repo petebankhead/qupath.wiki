@@ -43,7 +43,7 @@ Right-clicking on the image while holding down the *Shift* key whenever an annot
 ### Classifying detections
 The 'normal' way to classify detections within QuPath is by training up a **detection classifier**, as described in [[Classifying objects]].  This applies machine learning techniques to automatically assign classifications based upon:
 
-* a number of example detections for which the classification is assigned manually (by creating annotations around them)
+* a number of 'training' detections for which the classification is assigned manually (by creating annotations around them)
 * the measurements of each detection
 
 #### Classified detection objects
