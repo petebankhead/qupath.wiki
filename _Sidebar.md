@@ -30,6 +30,7 @@
  * [[Workflows]]
  * [[Introduction to scripting]]
  * [[Groovy scripting with IntelliJ]]
+ * [[Scripting examples]]
 7. [[Data exchange]]
  * [[Working with ImageJ]]
  * [[Working with MATLAB]]
