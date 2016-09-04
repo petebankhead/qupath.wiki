@@ -133,10 +133,10 @@ However, QuPath wasn't designed this way for two reasons:
 * I didn't think of allowing multiple classifications at the start (the reason for many things).
 * After I did think of it, I decided it would be too difficult to manage.
 
-My reasoning was that the approach of enforcing one-classification-per-object, and overcoming its limitations using derived classifications, is that this reduces risk of inadvertently creating complicated, non-sensical results.
+My reasoning was that the approach of enforcing one-classification-per-object, and overcoming its limitations using derived classifications, is that this reduces the risk of inadvertently creating complicated, non-sensical results.
 
 For example, suppose that many different cell types were being classified.  If multiple classifications were to be allowed, then it might be easy to accidentally assign incompatible classifications to the same cell.  The same cell could end up being classified as both *'Epithelial'* and *'Red blood cell'*.  This would not only give 'wrong' results on a cell-by-cell basis, but counting up all cells of each class separately could result in a total number of cells that exceeds the actual number of cells within the image.
 
 With derived classifications, this simply cannot happen.  Of course, if the user really wanted to, there could be a *'Epithelial: Red blood cell'* classification.  But even here, the base class would still be *'Epithelial'*.  It wouldn't be the same as a *'Red blood cell: Epithelial'* classification.
 
-In other words, there is considerable flexibility with the current approach.  It can still be abused to result in meaningless classifications, but it's harder to do by accident than it would be if multiple classifications per object were allowed.
+In other words, there is considerable flexibility with the current approach.  It can still be abused to result in meaningless classifications, but it's much harder to do by accident than it would be if multiple classifications per object were allowed.
