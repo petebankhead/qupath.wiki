@@ -39,7 +39,7 @@ Although the focus is currently on brightfield imaging, QuPath has been designed
 In time, these fluorescence capabilities will improve.  But they are already developed enough to be worth trying out, if you want to take advantage of QuPath's many other features when working with fluorescence data.
 
 #### QuPath provides user-friendly, interactive, object-based classification
-Machine learning is becoming increasingly important in bioimage analysis.  However, the tools to apply it can be hard to use for non-experts - and it is hard to visualize what they are doing, or correct any errors.
+Machine learning is becoming increasingly important in bioimage analysis.  However, the tools to apply it can be hard to use for non-experts - and it is difficult to visualize what they are doing, or correct any errors.
 
 QuPath tackles this by making it possible for end users to quickly and interactively classify cells or other structures within an image, simply by drawing around some examples and assigning the correct classes to them.  This allows a user to teach QuPath how to distinguish, for example, tumor cells from immune cells, and watch as QuPath instantly applies this knowledge across a whole slide - color-coding all the cells to display their classifications at a glance.
 
@@ -71,7 +71,7 @@ QuPath incorporates optional view tracking to help with studies like these.  See
 #### QuPath is free, open & extensible
 It's free & open source - you can make it do something else if you like!
 
-The easiest way to start is by scripting.  See [[Groovy scripting with IntelliJ]] to find out how to set this up quickly, with all the benefits of a full IDE.
+The easiest way to start is by scripting.  See the [[Automation]] section to get started, and in particular [[Groovy scripting with IntelliJ]] to find out how to set up scripting with all the benefits of a full IDE.
 
 
 #### Supporting QuPath can help cancer research
@@ -84,5 +84,5 @@ Like many open source bioimage analysis tools, QuPath has been developed by rese
 
 For the sake of (some) balance, here are some reasons why you might want to use something other than QuPath for your image analysis:
 
-* You want commercial-grade support & quality assurance, or are looking for approved analysis for clinical diagnostics.  Then you almost certainly want a commercial software product instead. QuPath is **not** developed for this purpose, but has rather been designed as part of a university research project and is made available to help other researchers.
+* You want commercial-grade support & quality assurance, or are looking for approved analysis for clinical diagnostics.  Then you almost certainly want a commercial software product instead. QuPath is **not** developed for this purpose, but has rather been designed as part of a university research project, and is made available to help other researchers.
 * You don't need whole slide support or QuPath's cell detection classification features.  In this case, [ImageJ](http://imagej.net/Welcome) or [Icy](http://icy.bioimageanalysis.org) might be more for you.  If you want an alternative focussed on machine learning, be sure to check out [ilastik](http://ilastik.org).
