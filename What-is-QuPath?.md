@@ -5,12 +5,12 @@ QuPath is designed to be user-friendly without compromising on power and flexibi
 
 ## Who is QuPath designed for?
 
-QuPath aims to meet the diverse needs for a range of users: including reseachers and algorithm developers.
+QuPath aims to meet the diverse needs for a range of users, including both researchers in biology or pathology (who need the analysis results) and algorithm developers (who want a platform on which to develop, run, test and share their algorithms).
 
 
 ## For which applications is QuPath suitable?
 
-QuPath's primary use to date has been in high throughput biomarker analysis in immunohistochemically stained Tissue Microarrays for cancer research - incorporating fast cell detection with powerful tumor recognition algorithms to greatly speed up the evaluation of thousands of tissue samples.  It even incorporates survival analysis tools to link this back to clinical data to help quickly uncover the prognostic and predictive roles for each biomarker.
+QuPath's primary use to date has been in high throughput biomarker analysis in immunohistochemically stained Tissue Microarrays (TMAs) for cancer research - incorporating fast cell detection with powerful tumor recognition algorithms to greatly speed up the evaluation of thousands of tissue samples.  It even incorporates survival analysis tools to link this back to clinical data to help quickly uncover the prognostic and predictive roles for each biomarker.
 
 However, QuPath has also been used in a range of other studies: from tumor recognition in H&E tissue sections, to manual and automated cell counting for both brightfield and fluorescence data, to tracking how pathologists view digital slides.
 
