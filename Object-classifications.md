@@ -109,7 +109,11 @@ The diagram above shows conceptually how derived classifications work.  *'Tumor'
 
 It is important to note that *'Tumor: Positive'* is a completely different classification from *'Immune cell: Positive'* - and both are distinct from a single *'Positive'* classification (which does not have a base class).  But if a cell has the classification *'Tumor: Positive'*, QuPath knows that the cell is *both* tumor and positive.
 
-> The colors in the above diagram are not particularly pleasant, or as distinct as they might be.  The reason for this is that it becomes really rather difficult to come up with nice colors for all the different classes (and derived classes) that are possible... By default, QuPath shows *'Tumor'* in red, which it also shows *'Tumor: Positive'* in (a different shade of) red and *'Tumor: Negative'* in blue.  This is because scoring biomarkers in tumor cells is a common application, for which these colors match quite intuitively with conventional hematoxylin and DAB staining.  However, positive and negative classes derived from other base classes tend to be distinguishable based upon being slightly lighter or darker than the corresponding base class.
+> The colors in the above diagram are not particularly pleasant, or as distinct as they might be.  The reason for this is that it becomes really rather difficult to come up with nice colors for all the different classes (and derived classes) that are possible.
+
+> By default, QuPath shows *'Tumor'* in red, while it also shows *'Tumor: Positive'* in (a different shade of) red and *'Tumor: Negative'* in blue.  This is because scoring biomarkers in tumor cells is a common application, for which these colors match quite intuitively with conventional hematoxylin and DAB staining.
+
+> However, positive and negative classes derived from other base classes tend to be distinguishable based upon being slightly lighter or darker than the corresponding base class.
 
 
 ### Classes & complexity
