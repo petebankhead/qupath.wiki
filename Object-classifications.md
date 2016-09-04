@@ -14,25 +14,25 @@ The **classification** is different, and really has an impact on the analysis re
 
 When applying analysis within QuPath, there are a default list of available classifications.  These are listed in the *Annotations* tab of the *Analysis panel*.  Double-clicking on any classification within this list gives the option of changing its default color, while right-clicking opens up a menu with options to change the list in some way, such as by adding or removing classes.
 
-##### *Classification list* in the *Annotations* tab
+#### *Classification list* in the *Annotations* tab
 ![Set class of annotation by right-click](images/classification_list.jpg)
 
 ### Classifying annotations
 Classifications can be assigned to selected annotations directly.  For convenience, there are three main approaches to achieve the same goal.
 
-##### Classify selected annotation using *Set class* button
+#### Classify selected annotation using *Set class* button
 ![Set class of annotation](images/classify_annotation_set_class.jpg)
 
 The *Set class* button below the classification list can be used to explicitly set the class of the annotation to whichever class is selected in the list.
 
 The *Auto set* button can be used to ensure that all new annotations are automatically set to have the selected class.  This can help slightly when quickly drawing large numbers of annotations that should all have the same class.
 
-##### Classify selected annotation by right-click
+#### Classify selected annotation by right-click
 ![Set class of annotation by right-click](images/classify_annotation_right_click.jpg)
 
 Right-clicking on the image whenever an annotation is selected brings up a context menu through which the classification can be set.
 
-##### Classify selected annotation by shift + right-click
+#### Classify selected annotation by shift + right-click
 ![Set class of annotation by shift + right-click](images/classify_annotation_circle_menu.jpg)
 
 Right-clicking on the image while holding down the *Shift* key whenever an annotation is selected brings up a circular menu through which the classification can be quickly set.  Hovering the mouse over a color should display the name of the classification that will be applied.
@@ -44,16 +44,16 @@ The 'normal' way to classify detections within QuPath is by training up a **dete
 * a number of example detections for which the classification is assigned manually (by creating annotations around them)
 * the measurements of each detection
 
-##### Classified detection objects
+#### Classified detection objects
 ![Classification of detections](images/classification_detections.jpg)
 
 There are some other methods of classification that can be used, e.g. by scripting, or by using the *Classify &rarr; Classify by specific feature* command.  This makes it possible to classify detections according to one specific measurement, e.g. immune cells based upon size alone.
 
-##### Single feature classification dialog
+#### Single feature classification dialog
 ![Classification of detections by single feature dialog](images/classification_single_feature_dialog.jpg)
 
 
-##### Application of single feature classification
+#### Application of single feature classification
 ![Classification of detections by single feature result](images/classification_single_feature_immune_cells.jpg)
 
 
@@ -79,7 +79,7 @@ The classifications listed within the *Annotations tab* (shown [above](#availabl
 
 To take an example, suppose a cell is classified as *'Tumor'*.  A staining intensity threshold might then be set within QuPath, with the result that the cell is identified as being *'Positive'* for a particular biomarker - and somehow QuPath needs to store that information as well within the object's class.  Since it is not possible to add a second classification to the object, the solution is to derive a classification *'Tumor: Positive'*, and assign this to the cell - replacing its initial classification *'Tumor'*.
 
-##### Derived *'Tumor: Positive'* class for cell scoring
+#### Derived *'Tumor: Positive'* class for cell scoring
 ![Positive tumor cell classification](images/classification_tumor_positive.jpg)
 
 
@@ -92,7 +92,7 @@ Derived classes give the possibility to store multiple pieces of relevant inform
 
 One way to visualize base and derived classifications is in terms of a tree-like structure - very much like the way objects are stored within QuPath, as described in [[Object hierarchies]].
 
-##### Viewing classifications as a hierarchy
+#### Viewing classifications as a hierarchy
 ![Classification hierarchies](images/classification_hierarchy.png)
 
 The diagram above shows conceptually how derived classifications work.  *'Tumor'* and *'Immune cell'* are base classifications, while *'Tumor: Positive'*, *'Tumor: Negative'*, *'Immune cell: Positive'* and *'Immune cell: Negative'* are all derived classifications.
