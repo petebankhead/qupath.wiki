@@ -71,7 +71,7 @@ Experienced users can enter commands and write scripts to perform sophisticated,
 
 ![Data exchange](wiki/images/features/qupath_imagej.jpg)
 
-Exchange data with open source tools (e.g. ImageJ), or read images from a variety of sources, including cloud-based hosting
+Exchange data with open source tools (e.g. [ImageJ](https://imagej.nih.gov/ij/)), or read images from a variety of sources, including cloud-based hosting
 
 ### Analytics & export
 
@@ -89,4 +89,4 @@ View measurements in context by color coding objects according to their features
 
 ![Versatility](wiki/images/features/qupath_versatility.jpg)
 
-QuPath has been developed as a cross-platform application that runs on Windows, Mac OS X and Linux to support a wide range of applications & image types across pathology & the biosciences
+QuPath has been developed as a cross-platform application that runs on Windows, Mac OS X and Linux to support a wide range of applications and image types across pathology and the biosciences
