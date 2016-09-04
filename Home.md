@@ -4,6 +4,8 @@ This is the main place for QuPath documentation, to help you become familiar wit
 
 ## Features
 
+Below are some of the main features of the QuPath software.  If you want to learn more, please use the links on the right sidebar to get started.
+
 ### Whole slide viewing
 
 ![Whole slide viewing](wiki/images/features/qupath_viewer.jpg)
