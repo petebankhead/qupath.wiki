@@ -28,7 +28,7 @@
  * [[Object hierarchies]]
 6. [[Automation]]
  * [[Workflows]]
- * [[Introduction to scripting]]
+ * [[Scripting]]
  * [[Groovy scripting with IntelliJ]]
  * [[Scripting examples]]
 7. [[Data exchange]]
