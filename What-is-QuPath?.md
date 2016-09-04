@@ -1,6 +1,6 @@
 **QuPath** is a powerful, cross-platform software application designed for bioimage analysis - and specifically to meet the needs of whole slide image analysis and digital pathology.
 
-QuPath is designed to be user-friendly without compromising on power and flexibility, so that it can easily handle tasks at all levels of complexity: from manually drawing regions and counting structures, to automatically detecting and interactively classifying hundreds of thousands of cells in huge images many gigabytes in size.
+**QuPath** is intended to be user-friendly without compromising on power and flexibility, so that it can easily handle tasks at all levels of complexity: from manually drawing regions and counting structures, to automatically detecting and interactively classifying hundreds of thousands of cells in huge images many gigabytes in size.
 
 
 ## Who is QuPath designed for?
