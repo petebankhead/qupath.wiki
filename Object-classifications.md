@@ -60,6 +60,7 @@ This makes it possible to classify detections according to one specific measurem
 #### Single feature classification dialog
 ![Classification of detections by single feature dialog](images/classification_single_feature_dialog.jpg)
 
+An example of classifying cells by a single feature.  Here, all cells for which the nucleus area is less than 20µm² are classified as *'Immune cells'*.  All the other cells have their classifications unchanged
 
 #### Application of single feature classification
 ![Classification of detections by single feature result](images/classification_single_feature_immune_cells.jpg)
