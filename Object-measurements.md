@@ -4,9 +4,9 @@ In [[Object-oriented analysis]] it was stated that all objects have their own me
 
 There are actually three main sources of measurements for individual objects within QuPath:
 
-1. Measurement lists (static)
-2. Shape statistics (dynamic)
-3. Summary statistics (dynamic)
+1. **Measurement lists** (static)
+2. **Shape statistics** (dynamic)
+3. **Summary statistics** (dynamic)
 
 The main difference between them is whether they are static (i.e. unchanging) or dynamic (i.e. updating automatically).
 
