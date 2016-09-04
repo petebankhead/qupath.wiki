@@ -108,9 +108,8 @@ Most of QuPath's drawing tools work similarly (i.e. select the tool, click on th
 > Either way, you can quickly activate the tool you want using a shortcut key, e.g. just type **M** for **Move**, **B** for **Brush**, **P** for **Polygon** etc.  You can see all the shortcut keys for drawing tools under the **Tools** menu.
 
 
-#### Annotations
+#### Rectangle, ellipse and polygon annotation objects drawn on an image
 ![Annotations](images/steps_annotations.jpg)
-Rectangle, ellipse and polygon annotation objects drawn on an image.
 
 
 ### Identifying selections
