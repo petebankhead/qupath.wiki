@@ -15,10 +15,8 @@ The *Multi-view &rarr; Synchronize viewers* option allows you to turn on or off 
 
 This can be particularly useful with TMA slides.  If you have dearrayed TMA slides in multiple viewers, then you can double-click to select a core on one viewer and then use the arrow keys to move around the TMA grid.  If synchronization is on, then cores at the corresponding grid locations will be shown for all other open slides.
 
-<center>
+#### Viewing TMA cores for 4 different slides (looking at 4 different biomarkers) side by side
 ![Viewing multiple slides](images/multiview.jpg)
-<div style="font-style: italic;" >Viewing TMA cores for 4 different slides (looking at 4 different biomarkers) side by side.</div><br/>
-</center>
 
 ### Closing viewers
 To close a viewer, right-click on it and choose *Multi-view &rarr; Close viewer*.  If all the viewers for a row or column are closed, you can also choose *Multi-view &rarr; Remove row* or *Multi-view &rarr; Remove column* to remove it and reclaim the space for whatever viewers are left.
