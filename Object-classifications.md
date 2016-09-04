@@ -46,6 +46,8 @@ The 'normal' way to classify detections within QuPath is by training up a **dete
 * a number of 'training' detections for which the classification is assigned manually (by creating annotations around them)
 * the measurements of each detection
 
+> An simple example of how this works: suppose you have a large number of tumor and immune cells and want to train a detection classifier to classify them.  First, you create annotations around cells of each class, as described in [[Classifying objects]].  Then the detection classifier will use the measurements of the cells that were annotated to 'learn' what a tumor and immune cell looks like.  It will then apply this knowledge to classify all the cells in the image.  For example, if all annotated tumor cells had large *Nucleus: Area* values, and immune cells had small values for this measurement, then the *Nucleus: Area* value of the cell being classified will help decide the classification that it will receive.
+
 #### Classified detection objects
 ![Classification of detections](images/classification_detections.jpg)
 
