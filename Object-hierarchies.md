@@ -148,7 +148,7 @@ Also, note the 'breadcrumb bar' below:
 
 Whenever an object is selected this shows its ancestor objects, right back to the root object (referred to as 'Image' here).
 
-One way to select objects further up the ancestor chain is to click on the breadcrumb bar.  Another is to click more times on an image.  With the *Move* tool selected <img src="images/icons/Move.svg" style="width: 25px;"/>, double-clicking on an object will select it.  However triple-clicking will select its parent.  And quadruple-clicking will select its grandparent... and so on, for as many generations as are available.
+One way to select objects further up the ancestor chain is to click on the breadcrumb bar.  Another is to click more times on an image.  With the *Move* tool selected <img src="images/icons/Move.png" width="25px"/>, double-clicking on an object will select it.  However triple-clicking will select its parent.  And quadruple-clicking will select its grandparent... and so on, for as many generations as are available.
 
 
 ----
