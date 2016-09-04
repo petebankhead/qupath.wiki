@@ -7,10 +7,8 @@ Projects provide a means to:
 
 For any serious studies using QuPath where you need to work with more than one image, you will almost certainly want to make a project.
 
-<center>
+#### Project image list within QuPath
 ![Importing images to project](images/project_images.jpg)
-<div style="font-style: italic;" >Project image list within QuPath.</div><br/>
-</center>
 
 
 ## Creating a project
@@ -26,10 +24,8 @@ One of the main benefits of projects is that they help with managing large numbe
 
 A better option is *File &rarr; Project... &rarr; Import images to project*.  Here, you can manually select multiple files from a file chooser, or else copy and paste lists of file paths or URLs.  For the latter, the paths should be represented as plain text, with each path on a new line.
 
-<center>
+#### Import images to a project
 ![Importing images to project](images/project_import.jpg)
-<div style="font-style: italic;" >Import images to a project.</div><br/>
-</center>
 
 ## Removing images from projects
 Select the image you want to remove in the *Project* tab's image list, and right-click to see the option to remove it.
