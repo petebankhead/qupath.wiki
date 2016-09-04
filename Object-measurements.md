@@ -20,15 +20,20 @@ When viewing a results table, the actual measurements can be pulled from any or 
 
 Of particular importance, measurement lists need to be explicitly updated and so should be used for 'permanent' measurements.  The other measurements need to be calculated dynamically.  In this regard, it is strongly preferable that summary statistics are dynamic because it's usually the case that the numbers and classifications of descendent objects could change at any moment... and it's essential to ensure that when a parent object is asked for summary measurements, they are always up-to-date.
 
-However, it is important to be aware that not all summary measurements are necessarily dynamic.  The most common ones for pathology that are built-in to QuPath (e.g. Allred score, H-score, Positive %) are dynamic, but others that are added elsewhere may not be.  For example, if you run a particular script to calculate a new measurement somewhere, it is possible that it creates a static measurement and adds it to a measurement list (because this is easiest for the programmer of the script).  If you want this measurement to be updated later if you make further changes, you might need to run the script again.  Therefore be careful with measurements, and try to always check that you have definitely measured what you think you have, e.g. by moving or deleting an object that you predict should have an effect on the measurement to see if the measurement in quest updates (i.e. it is dynamic) or not.
-
-> Because this can be confusing, in the future QuPath may make it clearer when measurements are dynamic and when they are not.  It is also planned to make it easier for developers to write their own dynamic measurements.
-
-
-### Illustration of the different measurement types within QuPath
+##### Illustration of the different measurement types within QuPath
 
 ![Measurement types](images/measurement_types.jpg)
 
 The measurement list on the left relates to the individual selected cell shown in yellow (a **detection** object).  The measurement table contains both summary and shape statistics for the polygonal **annotation** object.
 
 The summary statistics are based upon the detection objects descended from the annotation.  More information is given in [Object hierarchies](Object-hierarchies#summary-measurements).
+
+
+## A warning about summary statistics
+It is important to be aware that not all summary measurements are necessarily dynamic.  The most common ones for pathology that are built-in to QuPath (e.g. Allred score, H-score, Positive %) are dynamic, but others that are added elsewhere may not be.  It really depends upon how the person who wrote the code to make the measurement designed it.
+
+For example, if you run a particular script to calculate a new measurement somewhere, it is possible that it creates a static measurement and adds it to a measurement list - this is actually quite likely, because it is easiest for the developer of the script to do it this way.  This means that, if you want this measurement to be updated later whenever you make further changes, you probably need to run the script again.
+
+Therefore be careful with measurements, and try to always check that you have definitely measured what you think you have, e.g. by moving or deleting an object that you predict should have an effect on the measurement to see if the measurement in question updates (i.e. it is dynamic) or not.
+
+> Because this can be confusing, in the future QuPath may make it clearer when measurements are dynamic and when they are not.  It is also planned to make it easier for developers to write their own dynamic measurements.
