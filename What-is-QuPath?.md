@@ -1,6 +1,6 @@
-**QuPath** is a powerful, cross-platform software application designed for bioimage analysis - and specifically to meet the needs of whole slide image analysis and digital pathology.
+**QuPath** is a cross-platform software application designed for bioimage analysis - and specifically to meet the needs of whole slide image analysis and digital pathology.
 
-**QuPath** is intended to be user-friendly without compromising on power and flexibility, so that it can easily handle tasks at all levels of complexity: from manually drawing regions and counting structures, to automatically detecting and interactively classifying hundreds of thousands of cells in huge images many gigabytes in size.
+QuPath aims to be user-friendly without compromising on power and flexibility, so that it can handle tasks at all levels of complexity: from manually drawing regions and counting structures, to automatically detecting and interactively classifying hundreds of thousands of cells in huge images many gigabytes in size.
 
 
 ## Why *QuPath*?
@@ -10,16 +10,22 @@ The *QU* also stands for [Queen's University Belfast](www.qub.ac.uk), where QuPa
 
 ## Who is QuPath designed for?
 
-QuPath aims to meet the diverse needs for a range of users, including both researchers in biology or pathology (who need the analysis results) and algorithm developers (who want a platform on which to develop, run, test and share their algorithms).
+QuPath is designed to meet the diverse needs for a range of users, including both researchers in biology or pathology (who need the analysis results) and algorithm developers (who want a platform on which to develop, run, test and share their algorithms).
 
 
 ## For which applications is QuPath suitable?
 
 QuPath's primary use to date has been in high throughput biomarker analysis in immunohistochemically stained Tissue Microarrays (TMAs) for cancer research - incorporating fast cell detection with powerful tumor recognition algorithms to greatly speed up the evaluation of thousands of tissue samples.  It even incorporates survival analysis tools to link this back to clinical data to help quickly uncover the prognostic and predictive roles for each biomarker.
 
+![TMA biomarker analysis](images/what/qupath_tma.png)
+
 However, QuPath has also been used in a range of other studies: from tumor recognition in H&E tissue sections, to manual and automated cell counting for both brightfield and fluorescence data, to tracking how pathologists view digital slides.
 
+![Analysis of other image types](images/what/qupath_data_types.png)
+
 But it doesn't end there.  QuPath has been designed to be both flexible and extensible, and can be readily adapted to new applications - either by applying the built-in functionality in new ways, or writing new scripts or extensions to add new features.
+
+![Extensibility](images/what/qupath_extensible.png)
 
 
 ## Why should you use QuPath?
@@ -50,14 +56,8 @@ QuPath tackles this by making it possible for end users to quickly and interacti
 
 For all users, this provides a flexible and extremely powerful way to apply machine learning to a wide range of applications.  For those who still want more, QuPath's support for diverse machine learning libraries and varying features and parameters offers a means to get into the details of the classification and refine the methods - while still retaining user-friendliness and visual feedback.
 
-![Interactive classification](images/ki67_auto_training_intensity.jpg)
-
 #### QuPath lets you get into the details of your data... or stay on the surface
 One way to use QuPath is to detect some structures and export summary measurements.  But for anyone wanting to look below the surface, QuPath's hierarchical, object-based data model allows much more. It not only enables a detailed investigating of the properties of any individual object (e.g. a cell nucleus) just by double-clicking on it, but objects can also be instantly color-coded according to their classifications or measurements to give 'heat-map' representations that give a visual overview of how properties change across an image. Furthermore, it's possible to select, interrogate and manipulate objects based upon their specific properties to get exactly the result that you need.
-
-
-![Heatmap](images/ki67_auto_map_smoothed.jpg)
-
 
 #### QuPath can exchange data with existing open source software (& MATLAB)
 It may be that you already have your favorite image analysis tools, and you don't really want to learn a new one.  The good news is: QuPath can integrate with some of the most popular tools available - and be adapted to integrate with others.
