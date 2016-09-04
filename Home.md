@@ -2,6 +2,8 @@
 
 This is the main place for **QuPath** documentation, to help you become familiar with using QuPath for whole slide image analysis.
 
+![QuPath logo](wiki/images/qupath_128.png)
+
 ## Features
 
 Below are some of the main features of the QuPath software.  If you want to learn more, please use the links on the right sidebar to get started.
