@@ -48,12 +48,14 @@ The 'normal' way to classify detections within QuPath is by training up a **dete
 
 > An simple example of how this works: suppose you have a large number of tumor and immune cells and want to train a detection classifier to classify them.  First, you create annotations around cells of each class, as described in [[Classifying objects]].  Then the detection classifier will use the measurements of the cells that were annotated to 'learn' what a tumor and immune cell looks like.  It will then apply this knowledge to classify all the cells in the image.
 
-> For example, if all annotated tumor cells had large *Nucleus: Area* values, and immune cells had small values for this measurement, then the *Nucleus: Area* value of the cell being classified will help decide the classification that it will receive.  However, the detection classifier does not only consider individual measurements in isolation, but can consider combinations of measurements when making its decision - to give a more accurate result than if it used *Nucleus: Area* alone.
+> For example, if all annotated tumor cells had large *Nucleus: Area* values, and immune cells had small values for this measurement, then the *Nucleus: Area* value of the cell being classified will help decide the classification that it will receive.  However, the detection classifier does not only consider individual measurements in isolation, but can consider combinations of measurements when making its decision - to help it make a more informed decision.
 
 #### Classified detection objects
 ![Classification of detections](images/classification_detections.jpg)
 
-There are some other methods of classification that can be used, e.g. by scripting, or by using the *Classify &rarr; Classify by specific feature* command.  This makes it possible to classify detections according to one specific measurement, e.g. immune cells based upon size alone.
+There are some other methods of classification that can be used, e.g. by scripting, or by using the *Classify &rarr; Classify by specific feature* command.
+
+This makes it possible to classify detections according to one specific measurement, e.g. immune cells based upon size alone.
 
 #### Single feature classification dialog
 ![Classification of detections by single feature dialog](images/classification_single_feature_dialog.jpg)
