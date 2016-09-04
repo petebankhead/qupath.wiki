@@ -29,10 +29,8 @@ But that quickly becomes tiresome.  A better plan is to simply drag the file you
 > The **File &rarr; Open URL...** option is only useful if any extra QuPath extensions are available for loading images hosted remotely.  Currently, no such extensions are publicly available... but that will hopefully change.
 
 
-<center>
+#### A whole slide image (*CMU-1.svs*) opened within QuPath
 ![Viewing an image within QuPath](images/steps_image.jpg)
-<div style="font-style: italic;" >A whole slide image (*CMU-1.svs*) opened within QuPath.</div><br/>
-</center>
 
 
 ### Seeing the image properties
@@ -54,10 +52,9 @@ To **zoom in and out** of an image within QuPath, use the **scroll wheel** of yo
 * *Right-click* on the image, and choose one of the zoom options e.g. **Display &rarr; 100%**, or
 * *Double-click* on the little magnification box on the toolbar, and enter a value there.
 
-<center>
+#### The *Magnification box*
 ![Changing magnification](images/steps_mag.jpg)
-<div style="font-style: italic;" >Double-clicking on the magnification box on the toolbar (here, the bit that shows 0.33x) opens an input dialog to enter a specific magnification.</div><br/>
-</center>
+Double-clicking on the magnification box on the toolbar (here, the bit that shows 0.33x) opens an input dialog to enter a specific magnification.
 
 
 ### Panning
@@ -69,10 +66,9 @@ Alternatively, you can click on the **Overview image** in the top right to autom
 
 > For other methods to navigate large images - including multitouch support for touchpads, touch-sensitive screens and 3D mice - see [[Viewing images]].
 
-<center>
+#### The *Image overview*
 ![Image overview](images/steps_overview.jpg)
-<div style="font-style: italic;" >Clicking on the image overview (top right) shifts to view another part of the image.</div><br/>
-</center>
+Clicking on the image overview (top right) shifts to view another part of the image.
 
 
 ## Introducing objects
@@ -112,10 +108,9 @@ Most of QuPath's drawing tools work similarly (i.e. select the tool, click on th
 > Either way, you can quickly activate the tool you want using a shortcut key, e.g. just type **M** for **Move**, **B** for **Brush**, **P** for **Polygon** etc.  You can see all the shortcut keys for drawing tools under the **Tools** menu.
 
 
-<center>
+#### Annotations
 ![Annotations](images/steps_annotations.jpg)
-<div style="font-style: italic;" >Rectangle, ellipse and polygon annotation objects drawn on an image.</div><br/>
-</center>
+Rectangle, ellipse and polygon annotation objects drawn on an image.
 
 
 ### Identifying selections
@@ -131,14 +126,16 @@ Usually, you want to make sure an object is selected before you can do something
 
 
 ### Changing colors & properties
-Return now to the **Analysis panel** (left of the screen, <img src="images/icons/Measure.png" width="25px"/>) and click on the **Objects** tab.
+Return now to the **Analysis panel** (left of the screen, <img src="images/icons/Measure.png" width="25px"/>) and click on the ** Annotations** tab.
+
+> Note: in earlier QuPath versions, the tab to select was called **Objects**... which is why the screenshot is different.
 
 You should see a list of your annotations here.  Clicking on this list gives another way to select an object.  But you can also set the properties of your annotations here if you like.  One way is to select from a predefined list of classifications on the right, and choose **Set class**.  Alternatively, right-click on any listed annotation and choose **Set properties** to choose any arbitrary name or color.
 
-<center>
+#### The *Annotations tab*
 ![Annotation panel](images/steps_annotation_panel.jpg)
-<div style="font-style: italic;" >Clicking on the image overview (top right) shifts to view another part of the image.</div><br/>
-</center>
+
+
 
 ### Viewing measurements
 Still in the **Analysis panel**, below the annotation list you should see a table showing measurements for the currently-selected object.  This should update automatically if you click on another annotation.
@@ -157,19 +154,15 @@ Next, try creating detection objects inside an annotation.  First, draw an annot
 
 Run the **Analyze &rarr; Cell analysis &rarr; Cell detection** command.  This should bring up an intimidating list of parameters to adapt the detection to different images.  If you like you can explore these, and hover the mouse over each parameter for a description - but for now, you can also just ignore them and use the defaults (which tend to behave sensibly across a range of images).
 
-<center>
+#### Adjustable parameters for cell detection
 ![Cell detection parameters](images/steps_cell_detection.jpg)
-<div style="font-style: italic;" >Adjustable parameters for cell detection.</div><br/>
-</center>
 
 Press the **Run** button at the bottom of the dialog.  After a few seconds, cells should appear in the area you have selected.
 
 These cells are your first **detection objects**.
 
-<center>
+#### First detected cells, using default detection parameters
 ![Detected cells](images/steps_cells_detected.jpg)
-<div style="font-style: italic;" >First detected cells, using default detection parameters.</div><br/>
-</center>
 
 > Detection objects also have measurements, like annotation objects.  You can select them, and their measurements show up in the same table in the **Analysis panel**.  But you should see that detection objects look a bit different on screen.  For example, if you zoom out to a low magnification, you should see annotations are still clearly visible, drawn with thick lines.  However detections get smaller, their outlines get thinner, and they start to merge into one another.
 
@@ -196,20 +189,18 @@ These allow you to quickly toggle on and off your markup to see switch between l
 
 You can also right-click on the image, and further modify how cells are displayed, i.e. with/without nuclei or boundaries shown.
 
-<center>
+#### Changing the display of cells
 ![Displaying cells](images/steps_cells_display.jpg)
-<div style="font-style: italic;" >Right-click on the image to change how cells are displayed.</div><br/>
-</center>
+Right-click on the image to change how cells are displayed.
+
 
 ### Creating measurement tables
 You can generate a results table containing measurements for your objects by selecting the **Table** button in the toolbar <img src="images/icons/Table.png" width="25px"/>.  You can then choose whether you want your table to contain annotations or detections.
 
 Note that this table remains connected to the image, and allows you to select individual objects, or sort by columns.  You can also generate histograms for any measurements, and save the table to a CSV file or copy its contents for pasting into another application, e.g. Excel.
 
-<center>
+#### A 'detection' measurement table containing details of all the detected cells
 ![Measurement table](images/steps_table.jpg)
-<div style="font-style: italic;" >A 'detection' measurement table containing details of all the detected cells.</div><br/>
-</center>
 
 
 ## Finishing up
