@@ -10,20 +10,20 @@ Below are some of the main features of the QuPath software.  If you want to lear
 
 ![Whole slide viewing](wiki/images/features/qupath_viewer.jpg)
 
-Fast, flexible image viewer capable of displaying whole slide images (often > 30 GB uncompressed) using dynamic color transforms (e.g. stain separation) & tracking slide navigation
+Fast, flexible image viewer capable of displaying whole slide images (often > 30 GB uncompressed) using dynamic color transforms (e.g. stain separation) and tracking slide navigation
 
 
 ### Biomarker quantification
 
 ![Biomarker quantification](wiki/images/features/qupath_biomarkers.jpg)
 
-Nuclear, cytoplasmic & membranous biomarkers can all be quantified quickly using unique, automated segmentation algorithms combined with trainable cell classification
+Nuclear, cytoplasmic & membranous biomarkers can all be quantified quickly using automated segmentation algorithms combined with trainable cell classification
 
 ### Tissue Microarray support
 
 ![TMA support](wiki/images/features/qupath_tmas.jpg)
 
-Automated dearraying of Tissue Microarrays & ability to view related cores side-by-side
+Automated dearraying of Tissue Microarrays and the ability to view related cores side-by-side
 
 ### Sophisticated tumor identification
 
@@ -35,13 +35,13 @@ Powerful tumor identification algorithms can be applied directly to slides of in
 
 ![Fast analysis](wiki/images/features/qupath_fast.jpg)
 
-Large image regions are split into tiles where necessary, & these tiles analyzed in parallel with efficient algorithms - giving fast results without requiring specialist hardware
+Large image regions are split into tiles where necessary, and these tiles analyzed in parallel with efficient algorithms - giving fast results without requiring specialist hardware
 
 ### Flexible object classification
 
 ![Object classification](wiki/images/features/qupath_classification.jpg)
 
-Apply object classification with the default ‘out-of-the-box’ random forest classifier, or create highly-customized algorithms by tuning the choice of classifier, parameters & features used
+Apply object classification with the default ‘out-of-the-box’ random forest classifier (from [OpenCV](www.opencv.org)), or create highly-customized algorithms by tuning the choice of classifier, parameters and features used
 
 ### Interactive tools
 
@@ -61,13 +61,13 @@ Workflows provide guided analysis for common tasks, or users can devise their ow
 
 ![Stain estimation](wiki/images/features/qupath_stains.jpg)
 
-Analysis can be tailored to different stains & scanners using advanced stain estimation, visualization & optimization tools
+Analysis can be tailored to different stains and scanners using advanced stain estimation, visualization & optimization tools
 
 ### Scripting
 
 ![Scripting](wiki/images/features/qupath_scripting.jpg)
 
-Experienced users can enter commands & write scripts to perform sophisticated, customized analysis using QuPath’s powerful, efficient hierarchical data structures
+Experienced users can enter commands and write scripts to perform sophisticated, customized analysis using QuPath’s powerful, efficient hierarchical data structures
 
 ### Data exchange
 
