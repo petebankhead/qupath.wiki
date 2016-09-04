@@ -47,9 +47,7 @@ Apply object classification with the default ‘out-of-the-box’ random forest 
 
 ![Interactive tools](wiki/images/features/qupath_interactive.jpg)
 
-Extensive tools for slide navigation, annotating areas, exporting image regions or manually counting cells
-
-Computer-assisted positive cell identification, e.g. for Ki67 scores
+Extensive tools for slide navigation, annotating areas, exporting image regions or counting cells - either manually, or using automated cell detection
 
 ### User-friendly automated analysis
 
