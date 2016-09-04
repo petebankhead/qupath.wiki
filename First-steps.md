@@ -188,9 +188,8 @@ These allow you to quickly toggle on and off your markup to see switch between l
 
 You can also right-click on the image, and further modify how cells are displayed, i.e. with/without nuclei or boundaries shown.
 
-#### Changing the display of cells
+#### Right-click on the image to change how cells are displayed
 ![Displaying cells](images/steps_cells_display.jpg)
-Right-click on the image to change how cells are displayed.
 
 
 ### Creating measurement tables
