@@ -20,7 +20,7 @@ When viewing a results table, the actual measurements can be pulled from any or 
 
 Of particular importance, measurement lists need to be explicitly updated and so should be used for 'permanent' measurements.  The other measurements need to be calculated dynamically.  In this regard, it is strongly preferable that summary statistics are dynamic because it's usually the case that the numbers and classifications of descendent objects could change at any moment... and it's essential to ensure that when a parent object is asked for summary measurements, they are always up-to-date.
 
-##### Illustration of the different measurement types within QuPath
+#### Illustration of the different measurement types within QuPath
 
 ![Measurement types](images/measurement_types.jpg)
 
