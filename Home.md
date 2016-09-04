@@ -6,7 +6,7 @@ This is the main place for QuPath documentation, to help you become familiar wit
 
 ### Whole slide viewing
 
-![Whole slide viewing](/wiki/images/features/qupath_viewer.jpg)
+![Whole slide viewing](wiki/images/features/qupath_viewer.jpg)
 
 Fast, flexible image viewer capable of displaying whole slide images (often > 30 GB uncompressed) using dynamic color transforms (e.g. stain separation) & tracking slide navigation
 
