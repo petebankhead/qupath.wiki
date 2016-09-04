@@ -12,10 +12,12 @@ The **classification** is different, and really has an impact on the analysis re
 
 ### Available classifications
 
-When applying analysis within QuPath, there are a default list of available classifications.  These are listed in the *Annotations* tab of the *Analysis panel*.  Double-clicking on any classification within this list gives the option of changing its default color, while right-clicking opens up a menu with options to change the list in some way, such as by adding or removing classes.
+When applying analysis within QuPath, there are a default list of available classifications.  These are listed in the *Annotations* tab of the *Analysis panel*.
 
 #### *Classification list* in the *Annotations* tab
 ![Set class of annotation by right-click](images/classification_list.jpg)
+
+Double-clicking on any classification within this list gives the option of changing its default color, while right-clicking opens up a menu with options to change the list in some way, such as by adding or removing classes.
 
 ### Classifying annotations
 Classifications can be assigned to selected annotations directly.  For convenience, there are three main approaches to achieve the same goal.
