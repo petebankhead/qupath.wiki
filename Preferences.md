@@ -4,7 +4,5 @@ While the usefulness of some preferences might not be immediately obvious, hover
 
 Also, you can use the options at the top of the window to search for specific preferences, or to display them in categories (rather than a single long list).
 
-<center>
+#### QuPath's Preference panel
 ![QuPath's Preferences](images/preferences.jpg)
-<div style="font-style: italic;" >QuPath's Preference panel</div><br/>
-</center>
