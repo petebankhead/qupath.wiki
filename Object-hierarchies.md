@@ -22,11 +22,9 @@ In principle, QuPath uses object hierarchies because they can support a natural 
 
 To help make sense of this statement, consider the following simple example:
 
-<center>
+#### Simplified diagram showing structures within a whole slide image
 ![Complex hierarchy](images/hierarchy_complex.png)
-<div style="font-style: italic;" >A simplified diagram showing structures within a whole slide image.</div><br/>
 <!-- <div style="font-style: italic;" >A simplified diagram showing an object hierarchy used to represent structures of interest within a slide, from large structures (at the top) down to individual cells at the bottom (depicted in green).  In practice, there may be many more levels and structures present within an analyzed image, and millions of individual cells.</div><br/> -->
-</center>
 
 <!-- If you knew that the hierarchy in the diagram described the structures present in an image, then you already have a good idea of what the image contains - even without having seen the image itself.
 Even without seeing a corresponding image, the hierarchy shown in the diagram gives a good idea of what the image would contain. -->
@@ -58,13 +56,11 @@ Every time you open an image within QuPath, QuPath will create an object hierarc
 
 At first, every hierarchy contains only one object: the **root object**.  The entire hierarchy is depicted in the following diagram:
 
-<center>
+#### An empty object hierarchy
 ![Empty hierarchy](images/hierarchy_empty.png)
 ![Hierarchy with single annotation](images/hierarchy_image_empty.jpg)
-<div style="font-style: italic;" >An empty hierarchy only contains the root object.</div><br/>
-</center>
 
-The hierarchy is depicted on the left, and a corresponding example image on the right.
+The a conceptual illustration of the hierarchy is depicted above, and a corresponding example image below.
 
 You can think of the **root object** as representing the entire image or slide.  Because it's always there - and it isn't drawn on top of the image - it's easy to ignore, and not very interesting.  But it enables QuPath to enforce the following rule:
 
@@ -74,50 +70,41 @@ Therefore the root is needed to have somewhere to add more objects.
 
 This is what happens when you draw an annotation.  A new annotation object is created, and added as the first child of the root object:
 
-<center>
+#### A hierarchy containing a single annotation object
 ![Hierarchy with single annotation](images/hierarchy_single_annotation.png)
 ![Hierarchy with single annotation](images/hierarchy_image_one.jpg)
-<div style="font-style: italic;" >A hierarchy containing a single annotation object.</div><br/>
-</center>
 
 Having done this, you can proceed to add another annotation.  But what happens next depends upon where you draw the annotation.  If your new annotation is *completely contained* within the existing annotation, then QuPath will add it as a child of the earlier annotation (and therefore grandchild of the root).
 
 > This will be referred to as the **'completely contained rule'** later, and is used to determine where a new annotation will fit into an existing hierarchy.
 
-<center>
+#### Hierarchy containing two annotations, one contained inside the other
 ![Hierarchy with two descendant annotations](images/hierarchy_grandchild.png)
 ![Hierarchy with two descendant annotations](images/hierarchy_image_two_inside.jpg)
-<div style="font-style: italic;" >A hierarchy containing two annotations, one contained inside the other.</div><br/>
-</center>
 
 However, if the new annotation is *outside* the existing one - or only partially overlaps it - then it will be added as a child of the root object instead.
 
-<center>
+#### Hierarchy containing a two sibling annotations
 ![Hierarchy with two sibling annotation](images/hierarchy_siblings.png)
 ![Hierarchy with two sibling annotation](images/hierarchy_image_two_beside.jpg)
-<div style="font-style: italic;" >A hierarchy containing a two sibling annotations.</div><br/>
-</center>
 
 Therefore the relationships in the hierarchy depend upon where the objects are located in the image.
 
 
 ### Hierarchies with detections
 Let's assume that you have an image with three annotations drawn on it - and none of them is completed contained withing any of the others.  The hierarchy looks as follows:
-<center>
+
+#### Hierarchy containing three (sibling) annotation objects
 ![Hierarchy with three annotations](images/hierarchy_three_annotations.png)
 ![Hierarchy with three annotations](images/hierarchy_image_three_original.jpg)
-<div style="font-style: italic;" >A hierarchy containing three (sibling) annotation objects.</div><br/>
-</center>
 
 > Note: In the example image, the circle annotation slightly overlaps the top rectangle.  *This is not enough to make either a child of the other*, since neither annotation 'completely contains' the other.  Therefore they are both children of the root object (and siblings of one another).
 
 Suppose then that you select an annotation, and run a detection command within it - such as cell detection.  The resulting **detection objects** will be added as children of the annotation that was selected, so the new hierarchy will be:
 
-<center>
+#### Hierarchy containing three annotation objects, one of which contains three detection objects
 ![Hierarchy with annotations and detections](images/hierarchy_annotations_detections.png)
 ![Hierarchy with annotations and detections](images/hierarchy_image_three_with_detections.jpg)
-<div style="font-style: italic;" >A hierarchy containing three annotation objects, one of which contains three detection objects.</div><br/>
-</center>
 
 This is another way to build up the hierarchy - through a combination of drawing and detecting.
 
@@ -127,11 +114,9 @@ This is another way to build up the hierarchy - through a combination of drawing
 ### Hierarchies and tissue microarrays
 The idea works in exactly the same with with TMAs, except that in this case **TMA core objects** are the children of the root, and the detections fall within these.  In the following diagram, we have run cell detection on three TMA cores.
 
-<center>
+#### Simple TMA hierarchy with three TMA cores, each containing detection objects
 ![Hierarchy with TMA cores and detections](images/hierarchy_tma.png)
 ![Hierarchy with TMA cores and detections](images/hierarchy_tma_image_detections_unfilled.jpg)
-<div style="font-style: italic;" >A simple TMA hierarchy with three TMA cores, each containing detection objects.</div><br/>
-</center>
 
 For reasons of space and simplicity, only 10 detections are included in the diagram - although  11 657 cells are shown in the image.
 
@@ -139,11 +124,9 @@ For reasons of space and simplicity, only 10 detections are included in the diag
 ### More complex object hierarchies
 The same principles also apply as more objects are added, moved and removed.  A very common application of this is when training tumor identification within [TMAs](tmas.md).  Here, you would start off by dearraying and then detecting cells - leading to a hierarchy such as the one shown above.  You then proceed to add annotations to label regions according to the type of cell they contain.  As you do these, QuPath will update the hierarchy accordingly - so that it might look like this.
 
-<center>
+#### TMA hierarchy containing TMA cores with detections, in addition to annotations within cores
 ![Hierarchy with TMA cores, annotations and detections](images/hierarchy_tma_labelled.png)
 ![Hierarchy with TMA cores, annotations and detections](images/hierarchy_tma_image_annotations_unfilled.jpg)
-<div style="font-style: italic;" >A TMA hierarchy containing TMA cores with detections, in addition to annotations within cores.</div><br/>
-</center>
 
 Here, you can see that annotations have been drawn inside two TMA cores - and when this has happened, they are inserted at the appropriate place in the hierarchy according to their location.  This means that they become child objects for the cores and parents of the detections that they contain.  Again, not all detections are shown, for reasons of space and simplicity.
 
@@ -155,18 +138,13 @@ The best way to get used to the idea of objects hierarchies is to play around in
 
 To do this, open the **Hierarchy view** - it is found in the **Analysis panel** under the **Objects** tab, as shown below:
 
-<center>
+#### *Hierarchy view* within QuPath
 ![Hierarchy tree view screenshot](images/hierarchy_screenshot.jpg)
-<div style="font-style: italic;" >*Hierarchy view* within QuPath</div><br/>
-</center>
 
 This provides a tree-like structure that shows the relationships between objects.  If you draw several annotations, and then move them around, you should see that this tree updates automatically to reflect changes in the hierarchy.
 
 Also, note the 'breadcrumb bar' below:
-<center>
 ![Hierarchy with TMA cores, annotations and detections](images/hierarchy_breadcrumbs.jpg)
-<p>
-</center>
 
 Whenever an object is selected this shows its ancestor objects, right back to the root object (referred to as 'Image' here).
 
@@ -206,15 +184,13 @@ Because of the last point, QuPath can't make any guarantees regarding the state 
 
 
 
-### Summary measurements
-QuPath can create summary measurements for TMA core and annotation objects.  These are based upon the detections they contain, e.g. number of cells, percentage of positive cells etc.
+### Summary statistics
+As described in [[Object measurements]], QuPath can create summary statistics for TMA core and annotation objects.  These are based upon the detections they contain, e.g. number of cells, percentage of positive cells etc.
 
 For any parent object (TMA core or annotation), the summaries are calculated from *all descendent detection objects*, as shown below:
 
-<center>
+#### TMA hierarchy containing TMA cores with detections, in addition to annotations within cores
 ![Hierarchy with TMA cores, annotations and detections](images/hierarchy_dynamic_measurements.png)
-<div style="font-style: italic;" >A TMA hierarchy containing TMA cores with detections, in addition to annotations within cores.</div><br/>
-</center>
 
 This means that *all* detections within a TMA core (or larger) annotation contribute to its summary score.  For this reason, 3/4 cells are positive in the TMA core - and that value would stay the same even if the annotation inside the core were to be removed.  If this wasn't the case, and only the direct children of the core were used, then the score would have been 50% - and annotating cores would change results.  This is almost certainly not what the user would want.
 
@@ -229,7 +205,7 @@ For the annotation within the core, the same rule applies - all its descendant o
 
 
 ### Training a classifier
-When you add in training annotations to create a classifier, QuPath inserts your new annotations into the hierarchy as described above.
+When you add in training annotations to create a classifier, QuPath inserts your new annotations into the hierarchy as described above (e.e. see [[Classifying objects]]).
 
 The classifier is then trained *using the direct child objects of the annotations you have added*.
 
@@ -241,8 +217,10 @@ Therefore if you want to tell QuPath 'this is a tumor cell, learn from it' you n
 
 
 ### Evaluating hierarchies
-From the above, you'll see that hierarchies start off as quite a simple idea - but it rapidly becomes quite complicated once you get into the details.  For these reasons, hierarchies could be considered one of QuPath's strengths... but also one of its weaknesses.
+From the above, you'll see that hierarchies start off as quite a simple idea - but it rapidly becomes quite complicated once you get into the details.  For these reasons, hierarchies could be considered one of QuPath's strengths... but also a potential weakness.
 
-On the one hand, hierarchies allow QuPath to easily represent relationships between different structures, in addition to being able to perform many dynamic measurements and calculations quickly by traversing the hierarchy to pull out only the objects that it needs.  They also allows ROIs for objects to be represented efficiently using arbitrarily polygons, with no need to store a rasterized version (i.e. each pixel in an object).  On the other hand, the flexibility of the representation makes it very difficult to stop objects being created which overlap one another - and this can be the source of some subtle bugs or misinterpretations in very complex cases.  Also, when many thousands of objects are present within an image, evaluating the criteria necessary to determine the correct insertion point for a new object in a hierarchy can still be a performance bottleneck.
+On the one hand, hierarchies allow QuPath to easily represent relationships between different structures, in addition to being able to perform many dynamic measurements and calculations quickly by traversing the hierarchy to pull out only the objects that it needs.  They also allows ROIs for objects to be represented efficiently using arbitrarily polygons, with no need to store a rasterized version (i.e. each pixel in an object).
+
+However, on the other hand, the flexibility of the representation makes it very difficult to stop objects being created which overlap one another - and this can be the source of some subtle bugs or misinterpretations in very complex cases.  Also, when many thousands of objects are present within an image, evaluating the criteria necessary to determine the correct insertion point for a new object in a hierarchy can still be a performance bottleneck.
 
 Therefore for now, hierarchies are here to stay.  They offer too many advantages, and are too embedded in QuPath, to be easily removed.  But it's possible that the concept will be refined in the future.

@@ -1,18 +1,13 @@
 Counting is a common task in pathology, and in bioimage analysis more generally.
 
-This section describes how QuPath can be used to count positive and negative cells when looking at Ki67 in two different ways:
-
-* Fully manually (by clicking on every cell)
-* Semi-automatically (by manually selecting regions, and applying automated counting within the specified regions)
-
-Fully automated analysis, in which QuPath itself is trained to identify the regions in which to count, is also possible - but is covered elsewhere in the context of more general biomarker scoring.
+This section describes how QuPath can be used to *manually* count cells of different types - here, *positive* (brown) and *negative* (blue) tumor cells stained for Ki67.
 
 > Note: The Ki67 image used in several of the figures below is from the [OpenSlide freely-distributable test data (OS-2.ndpi)](http://openslide.cs.cmu.edu/download/openslide-testdata/Hamamatsu/).
 
-<center>
+The tools described here can be used for all kinds of manual counting tasks.  However, we will return to this application in the sections [[Detecting objects]] and [[Classifying objects]] to show how more sophisticated tools within QuPath can be used to automate some or all of the specific task of cell counting.
+
+#### Ki67 (OS-2.ndpi)
 ![Ki67 image](images/counting_image.jpg)
-<div style="font-style: italic;" >Ki67 (OS-2.ndpi)</div><br/>
-</center>
 
 
 ## Manual cell counting
@@ -20,39 +15,30 @@ Fully automated analysis, in which QuPath itself is trained to identify the regi
 ### Choosing a region
 The first task is to find a suitable region in which cells should be counted, using the controls described in [[Viewing images]] to browse around the slide.
 
-<center>
+#### Selected region for counting
 ![Ki67 counting region](images/counting_region.jpg)
-<div style="font-style: italic;" >Selected region for counting</div><br/>
-</center>
 
 Having done this, it is optional - but helpful - to overlay a grid on top of the image to assist with counting in a fixed area.  This can be done simply by clicking the **Show grid** toolbar button <img src="images/icons/Grid.png" width=25 />.
 
-<center>
+#### Applying a counting grid
 ![Counting grid](images/counting_grid.jpg)
-<div style="font-style: italic;" >Applying a counting grid</div><br/>
-</center>
 
 If necessary, the grid spacing can be adjusted with *View &rarr; Set grid spacing*.
-<center>
+
+#### Set counting grid spacing
 ![Setting grid spacing](images/counting_grid_size.jpg)
-<div style="font-style: italic;" >Set counting grid spacing</div><br/>
-</center>
 
 
 ### Clicking cells
 To begin counting in earnest, choose the **Point tool** in the toolbar <img src="images/icons/Points.png" width=25 />.  This will automatically open up a *Counting panel* containing a list of separate point annotations.  You can then begin to click on the image, and a point will be created for each click.  Note: at this stage, you should only click on cells that are of the same class (e.g. positive).
 
-<center>
+#### Starting to count
 ![Starting to count](images/counting_manual_start.jpg)
-<div style="font-style: italic;" >Starting to count</div><br/>
-</center>
 
 After you have clicked for a while, you may want to start counting cells of a different class (e.g. 'negative').  Pressing the *Add* button in the counting panel will start a new annotation to collect your new set of points, but it's likely you'll want to distinguish between points more clearly.  You can do this by double-clicking on an entry in the counting panel, and setting a more informative name and color.  Whenever you click on the image, you will add points to whichever entry in the list is selected.
 
-<center>
+#### Continuing counting
 ![Continuing to count](images/counting_manual_continued.jpg)
-<div style="font-style: italic;" >Continuing counting</div><br/>
-</center>
 
 
 ### Saving & exporting
@@ -69,11 +55,11 @@ Manual counting is generally not very pleasurable - although it can be necessary
 * If you aren't sure if you've made some errant click elsewhere in the image, select *Show point convex hull*.  This will draw a shape around all the points you've drawn - which can help determine if there is a wild outlier somewhere else.
 
 
-<center>
+#### Counting & convex hulls
 ![Convex hull](images/counting_convex.jpg)
-<div style="font-style: italic;" >Turning on the convex hull reveals that a positive cell (red) must have been clicked somewhere way out to the right - beyond the current field of view.  Most likely this was a point that was clicked in error.</div><br/>
-</center>
+Turning on the convex hull reveals that a positive cell (red) must have been clicked somewhere way out to the right - beyond the current field of view.  Most likely this was a point that was clicked in error.
 
+<!--
 
 ## Semi-automated cell counting
 
@@ -117,3 +103,6 @@ However if for some reason you would like to have the benefits of automated dete
 ![Cell counting converted](images/counting_semi_converted.jpg)
 <div style="font-style: italic;" >Cell detections converted to points</div><br/>
 </center>
+
+
+-->
