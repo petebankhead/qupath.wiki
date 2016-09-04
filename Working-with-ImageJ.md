@@ -67,28 +67,3 @@ Together, these integration features add up to both enabling ImageJ to operate w
 > The data exchange functions within QuPath try to take care of this using the *Platform.runLater* and *EDT.involveLater methods*.  Any developer looking to develop any further ImageJ plugins or QuPath extensions to share data will need to be cautious about this too.
 
 > Finally, JavaFX vs. AWT is the cause of an **irritating bug** within QuPath whereby the ImageJ menubar is appended to the end of the QuPath menubar whenever ImageJ is launched - and it doesn't go away easily.  Any fixes for this issue would be much appreciated...
-
-
-----
-
-## Historical note
-It took me a long time to get around to making a proper option to set the plugins directory.  Before then, the clumsy workaround was to copy and paste the following script into QuPath's script editor, then run it:
-
-```java
-import javafx.application.Platform
-import qupath.lib.gui.QuPathGUI
-import qupath.lib.gui.prefs.PathPrefs
-
-// Set the ImageJ plugins path
-String path = PathPrefs.getImageJPath();
-File dir = path == null ? null : new File(path);
-Platform.runLater({ ->
-    dir = QuPathGUI.getDialogHelper().promptForDirectory(dir);
-    if (dir != null)
-        PathPrefs.setImageJPath(dir.getAbsolutePath());
-});
-```
-
-This should open up a directory chooser to let you specify the folder containing the ImageJ plugins you want to use.
-
-It's included here not because you should need it, but rather as an example of how scripts can cover for missing features...
