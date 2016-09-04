@@ -6,7 +6,7 @@ Apart from that, for more extensive help you can try:
 
 * [This documentation](First-steps.md)
 * [Demos on YouTube](https://www.youtube.com/playlist?list=PL4ta8RxZklWnr1oAnYgmHU7fJLtO4l8uk)
-* The [QuPath Users Google Group](https://groups.google.com/forum/#!forum/qupath-users)
+* [QuPath Users Google Group](https://groups.google.com/forum/#!forum/qupath-users)
 * [Open issues on GitHub](https://github.com/qupath/qupath/issues) for bug-reports & status
 
 #### The *Command list* - accessed with *Ctrl + L*
