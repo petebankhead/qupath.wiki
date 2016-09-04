@@ -45,8 +45,14 @@ QuPath tackles this by making it possible for end users to quickly and interacti
 
 For all users, this provides a flexible and extremely powerful way to apply machine learning to a wide range of applications.  For those who still want more, QuPath's support for diverse machine learning libraries and varying features and parameters offers a means to get into the details of the classification and refine the methods - while still retaining user-friendliness and visual feedback.
 
+![Interactive classification](images/ki67_auto_training_intensity.jpg)
+
 #### QuPath lets you get into the details of your data... or stay on the surface
 One way to use QuPath is to detect some structures and export summary measurements.  But for anyone wanting to look below the surface, QuPath's hierarchical, object-based data model allows much more. It not only enables a detailed investigating of the properties of any individual object (e.g. a cell nucleus) just by double-clicking on it, but objects can also be instantly color-coded according to their classifications or measurements to give 'heat-map' representations that give a visual overview of how properties change across an image. Furthermore, it's possible to select, interrogate and manipulate objects based upon their specific properties to get exactly the result that you need.
+
+
+![Heatmap](images/ki67_auto_map_smoothed.jpg)
+
 
 #### QuPath can exchange data with existing open source software (& MATLAB)
 It may be that you already have your favorite image analysis tools, and you don't really want to learn a new one.  The good news is: QuPath can integrate with some of the most popular tools available - and be adapted to integrate with others.
