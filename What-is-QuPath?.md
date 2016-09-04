@@ -16,17 +16,11 @@ QuPath is designed to meet the diverse needs for a range of users, including bot
 ## For which applications is QuPath suitable?
 
 QuPath's primary use to date has been in high throughput biomarker analysis in immunohistochemically stained Tissue Microarrays (TMAs) for cancer research - incorporating fast cell detection with powerful tumor recognition algorithms to greatly speed up the evaluation of thousands of tissue samples.  It even incorporates survival analysis tools to link this back to clinical data to help quickly uncover the prognostic and predictive roles for each biomarker.
-
 ![TMA biomarker analysis](images/what/qupath_tma.png)
-
 However, QuPath has also been used in a range of other studies: from tumor recognition in H&E tissue sections, to manual and automated cell counting for both brightfield and fluorescence data, to tracking how pathologists view digital slides.
-
 ![Analysis of other image types](images/what/qupath_data_types.png)
-
 But it doesn't end there.  QuPath has been designed to be both flexible and extensible, and can be readily adapted to new applications - either by applying the built-in functionality in new ways, or writing new scripts or extensions to add new features.
-
 ![Extensibility](images/what/qupath_extensible.png)
-
 
 ## Why should you use QuPath?
 
