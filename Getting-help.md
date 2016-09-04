@@ -11,7 +11,5 @@ Apart from that, for more extensive help you can try:
 * **GITTER** for developer-related chat (also not in existence yet)
 
 
-<center>
+#### The *Command list* - accessed with *Ctrl + L*
 ![Command list](images/command_list.jpg)
-<div style="font-style: italic;" >The *Command list* - accessed with *Ctrl + L*.</div><br/>
-</center>
