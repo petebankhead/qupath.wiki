@@ -91,6 +91,7 @@ To take an example, suppose a cell is classified as *'Tumor'*.  A staining inten
 #### Derived *'Tumor: Positive'* class for cell scoring
 ![Positive tumor cell classification](images/classification_tumor_positive.jpg)
 
+A *'Tumor: Positive'* cell in context.  Note that this class is shown in the embedded measurements table on the left, at the bottom of the *Analysis panel*.
 
 ### The uses of derived classes
 
