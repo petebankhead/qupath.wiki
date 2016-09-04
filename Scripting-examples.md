@@ -3,7 +3,7 @@
 
 
 ## Showing a directory chooser
-It took a long time for QuPath to have a proper *Preferences* panel <img src="images/icons/Cog.svg" style="width: 25px;"/>.  Before then, the clumsy workaround was to copy and paste a script such as the following one into QuPath's script editor, then run it:
+It took a long time for QuPath to have a proper *Preferences* panel <img src="images/icons/Cog.svg" width ="25px"/>.  Before then, the clumsy workaround was to copy and paste a script such as the following one into QuPath's script editor, then run it:
 
 ```java
 import javafx.application.Platform
