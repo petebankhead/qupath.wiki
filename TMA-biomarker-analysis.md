@@ -4,4 +4,4 @@
 
 <a href="http://www.youtube.com/watch?feature=player_embedded&v=dIfoooAy-wM
 " target="_blank"><img src="http://img.youtube.com/vi/dIfoooAy-wM/maxresdefault.jpg" 
-alt="IMAGE ALT TEXT HERE" width="480" border="10" /></a>
+alt="Analysis of Estrogen Receptor Tissue Microarray" width="480" border="10" /></a>
