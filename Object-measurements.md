@@ -30,7 +30,7 @@ The summary statistics are based upon the detection objects descended from the a
 
 
 ## A warning about summary statistics
-It is important to be aware that not all summary measurements are necessarily dynamic.  The most common ones for pathology that are built-in to QuPath (e.g. Allred score, H-score, Positive %) are dynamic, but others that are added elsewhere may not be.  It really depends upon how the person who wrote the code to make the measurement designed it.
+It is important to be aware that **not all summary measurements are necessarily dynamic**.  The most common ones for pathology that are built-in to QuPath (e.g. Allred score, H-score, Positive %) are dynamic, but others that are added elsewhere may not be.  It really depends upon how the person who wrote the code to make the measurement designed it.
 
 For example, if you run a particular script to calculate a new measurement somewhere, it is possible that it creates a static measurement and adds it to a measurement list - this is actually quite likely, because it is easiest for the developer of the script to do it this way.  This means that, if you want this measurement to be updated later whenever you make further changes, you probably need to run the script again.
 
