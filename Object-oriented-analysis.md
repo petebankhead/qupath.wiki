@@ -1,8 +1,8 @@
 ***This section is still in note form... and likely quite incomprehensible...***
 
-Digital images are composed of pixels.  Pixels are essentially numeric values, often derived from 'amounts of detected light', which can be visualized as colors on a computer monitor.  When we *look at* these colors on the monitor, we don't *see* the numeric values of the individual pixels, but rather we *see* the shapes and structures that the colors suggest: the nuclei, glands, blood vessels, muscle, overall tissue, for example.
+Digital images are composed of **pixels**.  Pixels are essentially numeric values, often derived from 'amounts of detected light', which can be visualized as colors on a computer monitor.  When we *look at* these colors on the monitor, we don't *see* the numeric values of the individual pixels, but rather we *see* the shapes and structures that the colors suggest: the nuclei, glands, blood vessels, muscle, overall tissue, for example.
 
-These shapes and structures are what QuPath represents as *objects*.  For a human, it's easy to see the objects in an image, since humans are rather good at pattern recognition.  For QuPath, it is not so easy.  However, if QuPath is able to find the objects then it is able to count, compare and quantify them with a speed and objectivity that is vastly better than that which a human could manage.
+These shapes and structures are what QuPath represents as **objects**.  For a human, it's easy to see the objects in an image, since humans are rather good at pattern recognition.  For QuPath, it is not so easy.  However, if QuPath is able to find the objects then it is able to count, compare and quantify them with a speed and objectivity that is vastly better than that which a human could manage.
 
 Consequently, the primary challenge of image processing and analysis using QuPath is to turn raw image data (pixel values) into objects.
 
@@ -10,23 +10,35 @@ Consequently, the primary challenge of image processing and analysis using QuPat
 
 The purpose in turning images into objects is that objects are easier to summarize, quantify and interpret.  This is what is needed for deeper understanding and new insights.
 
-QuPath objects are quite simple in themselves.  Nevertheless, they form the building block of a complex representation of the contents of the image.  There is also a lot to be known about objects and their relationships to one another.
+QuPath objects are quite simple in themselves.  Nevertheless, they form the building blocks of a complex representation of the contents of the image.  There is a lot to be known about objects and their relationships to one another.
+
+### Anatomy of an object
 
 At the most basic level, each object in QuPath has:
 
-* A name
-* A classification (e.g. tumor, stroma, artefact)
-* A region of interest (ROI)
-* A list of measurements
+* A **name**
+* A **classification** (e.g. tumor, stroma, artefact)
+* A **region of interest (ROI)**
+* A **list of measurements**
 
-The classification is often very important.  Taking the example where each object is a cell, the classification is what distinguishes between cells of different types, e.g. tumor and immune cells.  Knowing the classification makes it possible to do more interesting things, e.g. to count the numbers of each class of cell, or measure the distance from each cell to the closest cell of a different class.  This second example also needs to use the ROI, since this gives the positional information needed to determine distances.
+The **ROI** is what makes an object 'visible'... it is what is drawn on top of the image to show what part of the image refers to.
 
-In addition to the above, each object also has two other properties:
+The **classification** is also often very important.  Taking the example where each object is a cell, the classification is what distinguishes between cells of different types, e.g. tumor and immune cells.  Knowing the classification makes it possible to do more interesting things, e.g. to count the numbers of each class of cell, or measure the distance from each cell to the closest cell of a different class.  This second example also needs to use the **ROI**, since this gives the positional information needed to determine distances.
 
-* A parent object
-* A list of 'child' objects
+The **list of measurements** can not only be interesting in itself, but it can also be useful in terms of automatically figuring out what the **classification** of the object should be.
 
-These store the relationships between different objects, in a hierarchical (or 'family-tree-like') way.  This makes it possible to use simple objects as the building blocks for more complex structures within QuPath.  For example, an entire tissue section could be considered as one (large) object, and inside it there might be tens of smaller child objects representing different structures (e.g. glands, stromal regions), and inside each of these there may be hundreds of further child objects that are smaller still - the individual cells.  There might even be additional, subcellular structures.
+These are described in more detail in the [[Object measurements]] and [[Object classifications]] sections.
+
+### Relationships between objects
+
+In addition to the above, each object also has two other important properties:
+
+* A **parent object**
+* A **list of 'child' objects**
+
+These store the relationships between different objects, in a **hierarchical** (or 'family-tree-like') way.
+
+This makes it possible to use simple objects as the building blocks for more complex structures within QuPath.  For example, an entire tissue section could be considered as one (large) object, and inside it there might be tens of smaller child objects representing different structures (e.g. glands, stromal regions), and inside each of these there may be hundreds of further child objects that are smaller still - the individual cells.  There might even be additional, subcellular structures.
 
 Not every analysis application needs this hierarchy information, but QuPath provides the tools to represent it - just in case.
 
@@ -117,19 +129,3 @@ Finally, another important different between annotations/TMA cores and detection
 * GIVE EXPLORATORY EXAMPLE
 * *Show annotation view*
 * *Show hierarchy view*
-
-
-
-
-## Creating & classifying objects
-
-For example, suppose the goal of some analysis is to find and count all the immune cells within a fixed distance (say, 50 µm) of the nearest tumor cell.  To do this, it's necessary to first create a collection of objects, one for each cell.
-
-, because an goal in the analysis might be to find and count all the tumor cells or immune cells.  So that means finding all the objects with the 'immune cell' classification
-
-
-The way objects usually come about is by identifying a region of interest (either by drawing it by hand, or automatically detecting it), and then allowing QuPath to create a new object for that ROI.  At this point, the name and classification are probably not set.  Also, the list of measurements might be empty - or else QuPath may have made some measurements for you.  For example,
-
-
-
-The name usually isn't very important - it can just be helpful for the user to identify between objects.
