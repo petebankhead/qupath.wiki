@@ -51,5 +51,104 @@ print('Current hierarchy contains %d objects' %  n_objects)
 (Note from Pete: This works nicely for me, except that I ran into major performance issues when trying to pass an image or anything reasonably large... I'd be happy if anyone has a better way, or can show something I did wrong...)
 
 
+### JEP - Java Embedded Python
+[JEP](https://github.com/mrj0/jep) provides an alternative for accessing CPython.  It is apparently [not 100% reliable with all CPython extensions](https://github.com/mrj0/jep/wiki/Workarounds-for-CPython-Extensions) - but performance can be very good.
+
+Set up is not entirely straightforward, since it's necessary to ensure that the required native libraries are found by Java.  One way is to run QuPath directly through an IDE (e.g. Eclipse).  Another is to install JEP as normal, and then copy some files to some more easy-to-find places.
+
+For example, I have previously set up JEP on OS X by:
+
+* Creating a symbolic link in my *QuPath extensions directory*
+* Copying the native libraries into my main QuPath installation, alongside the other native libraries that are already there (likely inside a directory called *Java* - various native libraries from OpenCV and OpenSlide are already there).
+
+The following script can then be used to get started.  It takes a thumbnail from an open image, then calculates the mean value for each RGB channel - first using Java, then secondly using Python.
+
+```Java
+import jep.Jep
+import jep.JepConfig
+import jep.NDArray
+import qupath.lib.analysis.stats.StatisticsHelper
+import qupath.lib.gui.QuPathGUI
+import qupath.lib.scripting.QPEx
+
+import java.awt.image.BufferedImage
+
+/**
+ * Demonstration of using QuPath with JEP + Numpy.
+ * 
+ * Created by pete on 11/09/2016.
+ */
+
+// Get an RGB thumbnail from the current image
+BufferedImage img = QPEx.getCurrentImageData().getServer().getBufferedThumbnail(200, -1, 0);
+
+// Extract pixels for each channel as float arrays
+int w = img.getWidth();
+int h = img.getHeight();
+float[] red = img.getData().getSamples(0, 0, w, h, 0, (float[])null);
+float[] green = img.getData().getSamples(0, 0, w, h, 1, (float[])null);
+float[] blue = img.getData().getSamples(0, 0, w, h, 2, (float[])null);
+
+// Print mean values for each channel from Java
+println("Mean red (from Java): " + StatisticsHelper.computeRunningStatistics(red).getMean());
+println("Mean green (from Java): " + StatisticsHelper.computeRunningStatistics(green).getMean());
+println("Mean blue (from Java): " + StatisticsHelper.computeRunningStatistics(blue).getMean());
+
+// Create JEP instance
+Jep jep = null;
+try {
+   jep = new Jep(new JepConfig()
+            .setInteractive(false)
+            .setClassLoader(QuPathGUI.getClassLoader()));
+} catch (Throwable t) {
+    // This is clumsy, but will show if there is library-locating trouble
+    println(t)
+    t.printStackTrace();
+    return;
+}
+print("Started JEP: " + jep.toString())
+
+// Send float arrays to JEP
+NDArray<float[]> nd = new NDArray<>(red, h, w);
+jep.set("r", nd);
+nd = new NDArray<>(green, h, w);
+jep.set("g", nd);
+nd = new NDArray<>(blue, h, w);
+jep.set("b", nd);
+
+// Print mean values for each channel using JEP + Numpy
+// Note!  This won't appear in QuPath's log window, since the printing goes to the 'wrong' place...
+String script = """
+print('Mean red value: ' + str(r.mean()))
+print('Mean green value: ' + str(g.mean()))
+print('Mean blue value: ' + str(b.mean()))
+"""
+
+// Move through script, line by line
+// See https://github.com/mrj0/jep/issues/55
+// Also, consider jep.runScript(String path) instead
+for (String s : script.split("\n")) {
+    // Skip empty lines (they might interfere with blocks?)
+    if (s.trim().isEmpty())
+        continue;
+    // Evaluate the line
+    jep.eval(s)
+}
+
+// Print using a different approach...
+// Request results from JEP, then print in a 'standard' Groovy way
+println("Mean red from Python: " + jep.getValue("r.mean()"))
+println("Mean green from Python: " + jep.getValue("g.mean()"))
+println("Mean blue from Python: " + jep.getValue("b.mean()"))
+
+// Flush & finish
+jep.eval(null)
+
+// I really should close this... however, when doing so it can throw an exception if run more than once
+// It appears that running the first time without closing is somehow 'helpful'
+// jep.close();
+```
+
+
 ### Alternatives
-Alternative approaches to connect QuPath with Python, which might address some of the issues above, include [JEP](https://github.com/mrj0/jep) and [JavaBridge](https://pypi.python.org/pypi/javabridge).
+An interesting (but untested) alternative is [JavaBridge](https://pypi.python.org/pypi/javabridge)
