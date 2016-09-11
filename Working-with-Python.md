@@ -135,8 +135,8 @@ for (String s : script.split("\n")) {
     jep.eval(s)
 }
 
-// Print using a different approach...
-// Request results from JEP, then print in a 'standard' Groovy way
+// Print the same results using a different approach
+// Here, we request only the results from JEP, then print in a 'standard' Groovy way
 println("Mean red from Python: " + jep.getValue("r.mean()"))
 println("Mean green from Python: " + jep.getValue("g.mean()"))
 println("Mean blue from Python: " + jep.getValue("b.mean()"))
