@@ -52,7 +52,7 @@ print('Current hierarchy contains %d objects' %  n_objects)
 
 
 ### JEP - Java Embedded Python
-[JEP](https://github.com/mrj0/jep) provides an alternative for accessing CPython.  It is apparently [not 100% reliable with all CPython extensions](https://github.com/mrj0/jep/wiki/Workarounds-for-CPython-Extensions) - but performance can be very good.
+[JEP](https://github.com/mrj0/jep) provides an alternative for accessing CPython.  It is apparently [not 100% reliable with all CPython extensions](https://github.com/mrj0/jep/wiki/Workarounds-for-CPython-Extensions) - but performance can be very good.  Conceivably, it might be used for applications such as cell segmentation using image processing operations coded in Python.
 
 Set up is not entirely straightforward, since it's necessary to ensure that the required native libraries are found by Java.  One way is to run QuPath directly through an IDE (e.g. Eclipse).  Another is to install JEP as normal, and then copy some files to some more easy-to-find places.
 
