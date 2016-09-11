@@ -61,7 +61,7 @@ For example, I have previously set up JEP on OS X by:
 * Creating a symbolic link in my *QuPath extensions directory*
 * Copying the native libraries into my main QuPath installation, alongside the other native libraries that are already there (likely inside a directory called *Java* - various native libraries from OpenCV and OpenSlide are already there).
 
-The following script can then be used to get started.  It takes a thumbnail from an open image, then calculates the mean value for each RGB channel - first using Java, then secondly using Python.
+Assuming the paths have been set appropriately, the following Groovy script can then be used to get started.  It takes a thumbnail from an open image, then calculates the mean value for each RGB channel - first using Java, then secondly using Python.
 
 ```Java
 import jep.Jep
