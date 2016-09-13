@@ -31,7 +31,7 @@
 6. [[Automation]]
  * [[Workflows]]
  * [[From workflows to scripts]]
- * [[Scripting]]
+ * [[Advanced scripting]]
  * [[Groovy scripting with IntelliJ]]
  * [[Scripting examples]]
 7. [[Data exchange]]
