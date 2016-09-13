@@ -2,42 +2,48 @@ QuPath uses **Workflows** to represent sequences of steps that are run whenever 
 
 This includes not only the commands that are run (e.g. *Cell detection*), but also the parameters that are used.
 
-Workflows provide a method to record and standardize how an image is (or should be) analyzed - both so that it is possible to see how the results were generated, and so the same steps can be applied to other images.
+**Workflows** therefore provide a way to record and standardize how an image is (or should be) analyzed - both so that it is possible to see how the results were generated, and so the same steps can be applied to other images.
 
 
 ## Workflows and the *Command history*
 
-If you have run any kind of analysis within QuPath, you will already have done most of the work involved in creating a workflow - even if you didn't intend to.  This is because QuPath automatically logs many of the commands that are run in a **Command history**, to keep a record of what has been done within an image.
+If you have run any kind of analysis within QuPath, you will already have created a workflow - even if you didn't intend to.  This is because QuPath automatically logs many of the commands that are run in a **Command history**, to keep a record of what has been done within an image.
 
 The **Command history** can be found by opening the **Workflow** tab of the **Analysis panel**.
 
-
-## Logging commands
-
-While an image is being analyzed within QuPath, many of the commands are being logged in the background - along with the parameters that were used in running the commands.
-
-These logged commands can be seen by opening the **Workflow** tab of the **Analysis panel**.  The log is seen under the title **Command history**.
-
-#### The *Command history* within QuPath.
+#### The *Command history* within QuPath
 ![Command history within QuPath](images/workflow_window.jpg)
 
-The **Command history** contains a list of commands that were previously run on the current image.  Whenever a command is selected within this list, a table below updates to show any relevant parameters that are associated with the command, along with the values that were used.
+The **Command history** is an example of a workflow that reflects all (or almost all - see below...) of what has been done to the currently-open image.
 
-Double-clicking on a command within the list (usually) results in its dialog box being opened with the same parameters - so that the command can be run again interactively if required.
+Whenever a particular command is selected within this list, a table below updates to show any relevant parameters that are associated with the command, along with the values that were used.
+
+However this is useful not only as a record: double-clicking on a command within the list (usually) results in its dialog box being opened with the same parameters - so that the command can be run again interactively if required.  It is therefore very useful when trying out a command with various settings, by making it possible to go back and revisit previous settings if needed.
 
 > At the time of writing, not all commands can be re-run by double-clicking in the **Command history**... but this limitation should be addressed in a future software update.
 
 
-### Creating workflows
+### Creating new workflows
 
-Below the **Command history** is a button **Create workflow**.  This generates a panel that (currently) looks remarkably similar to the **Command history** itself, but differs in one important way: it can be edited.
+Below the **Command history** is a button **Create workflow**.
 
-> Because it is designed to be a log of the commands that were actually run, the **Command history** itself cannot be edited... otherwise the log wouldn't be very trustworthy.
+This makes it possible to create a new workflow based on the **Command history**, but differing from it in one important way: the new workflow can be edited.
 
-#### A *Workflow* panel
+> In QuPath, as in life, it is neither easy nor wise to rewrite history... because the **Command history** is supposed to be an accurate log of what was actually applied to an image.
+
+#### Editing a *Workflow*
 ![A workflow panel](images/workflow_panel.jpg)
 
-Right-clicking on an entry within a **Workflow** allows some minor editing, e.g. to remove an entry or shift it up or down.
+The new workflow is shown in its own panel.  Right-clicking on any entry within a **Workflow** allows some minor editing, e.g. to remove an entry or shift it up or down.
+
+
+## Working with workflows
+
+At this point, workflows may seem a bit underwhelming.  The **Command history** is useful for reproducibility, but beyond that it is not actually possible to do very much with workflows directly, or even to save edited workflows for posterity.  This will hopefully change with a future software updated.
+
+However, even now workflows are already extremely important within QuPath because of one important feature: workflows can be turned into scripts.  This is the subject of the next section.
+
+
 
 
 ## Generating scripts
@@ -83,16 +89,3 @@ For example, whenever annotations are drawn by hand on an image, these are not l
 This is usually what is wanted: the same specific annotations likely wouldn't make sense on any other image.  Steps that are manual in one image will also likely have to be manual on another image.
 
 On the other hand, commands used for tasks such as setting stain vectors, detecting cells, computing textures or applying a classifier *are* logged.
-
-
-### Combining manual and automated analysis
-
-Taking into consideration the above, in cases where the analysis can't be fully automated, and some manual steps are required, the process is usually as follows:
-
-1. Create a [Project](Projects.md) containing all the images to analyze
-2. Perform all the manual steps on the first image (e.g. to draw annotations in regions of interest)
-3. Perform all the 'loggable' steps within the same image (e.g. to detect and score cells), and generate a script.  At some point near the beginning of the script you will probably need a line reading ```selectAnnotations();```.  This is where all the annotations are selected for processing.
-4. Perform all the manual steps needed across the other images, e.g. drawing annotations as required.  Save the data.
-5. Run the script generated in step (3) for all the other images in the project.
-
-There can of course be variations on this approach, e.g. where several automated steps are applied first using one script, then some manual steps, and finally some more automated steps with another script.
