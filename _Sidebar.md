@@ -30,6 +30,7 @@
  * [[Working with objects]]
 6. [[Automation]]
  * [[Workflows]]
+ * [[From workflows to scripts]]
  * [[Scripting]]
  * [[Groovy scripting with IntelliJ]]
  * [[Scripting examples]]
