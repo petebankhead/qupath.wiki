@@ -1,4 +1,4 @@
-Being able to log commands in the form of a [workflow](Workflows.md) based upon the **Command history** is a reasonable first step towards achieving reproducibility in analysis, since at least it records what has been done to an image.  However, it would be rather unpleasant and slow to have to refer to this workflow and simply repeat all the same steps for every new image that should be analyzed.
+Being able to log commands in the form of a [workflow](Workflows) based upon the **Command history** is a reasonable first step towards achieving reproducibility in analysis, since at least it records what has been done to an image.  However, it would be rather unpleasant and slow to have to refer to this workflow and simply repeat all the same steps for every new image that should be analyzed.
 
 Fortunately, there is a solution to this: turn the **Workflow** into a **Script**, and tell QuPath to run this script over all other images that should be analyzed in the same way.  This makes it possible to automate some or all of the analysis across multiple images.
 
