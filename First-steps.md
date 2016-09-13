@@ -125,7 +125,7 @@ Usually, you want to make sure an object is selected before you can do something
 
 
 ### Changing colors & properties
-Return now to the **Analysis panel** (left of the screen, <img src="images/icons/Measure.png" width="25px"/>) and click on the ** Annotations** tab.
+Return now to the **Analysis panel** (left of the screen, <img src="images/icons/Measure.png" width="25px"/>) and click on the **Annotations** tab.
 
 > Note: in earlier QuPath versions, the tab to select was called **Objects**... which is why the screenshot is different.
 
