@@ -51,6 +51,7 @@
  * [[Viewer tracking]]
  * [[Troubleshooting]]
  * [[Tips & tricks]]
+ * [[Fluorescence handbook]]
 10. [[Reference]]
  * [[Preprocessing]]
  * [[Region identification]]
