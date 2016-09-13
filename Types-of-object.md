@@ -54,18 +54,4 @@ Two examples are used commonly - both of which are derived from the detection ob
 
 > Based upon this, it is evident that the detections shown in the screenshot above are really cells - since they have both an outer border and a nucleus ROI.
 
-> Programmer's note: In terms of implementation within Java, *PathCellObject* and *TileObject* are simply subclasses of *PathDetectionObject*... which in turn is subclassed from *PathObject*.
-
-
-### Customizing object display
-It's possible to independently change whether TMA cores, annotations or detections are displayed, and also to independently switch whether annotations or detections are shown as outlines or filled.  In terms of display, tiles more or less follow detections (since they are special examples of detections) and use the same commands to control them, since you generally only have one or the other.  The same is true of cells, except that there are options available to change whether cells are viewed with/without nuclei, or as nuclei only.
-
-#### Changing how objects are displayed
-![Changing how objects are displayed](images/types_displaying.jpg)
-
-The display of objects can be changed in multiple ways.  Some (e.g. to adjust cell display) are accessible by right-clicking on the image or within the *View* menu.  However, the most common adjustments are accessible using shortcut keys:
-
-* <img src="images/icons/Annotations.png" width="25px"/> **Show and hide annotations** - shortcut **A**
-* <img src="images/icons/TMA_grid.png" width="25px"/> **Show and hide a TMA grid** - shortcut **G**
-* <img src="images/icons/Detections.png" width="25px"/> **Show and hide detections** - shortcut **H** (for 'hide')
-* <img src="images/icons/Detections_fill.png" width="25px"/> **Fill and unfill detections** - shortcut **F**
+> Programming note: In terms of implementation within Java, *PathCellObject* and *TileObject* are simply subclasses of *PathDetectionObject*... which in turn is subclassed from *PathObject*.
