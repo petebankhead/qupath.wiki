@@ -1,0 +1,1 @@
+Before we can start with image analysis, we first need to briefly consider what is an image... and the different types of image that QuPath can handle.
