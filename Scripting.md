@@ -1,20 +1,14 @@
-Scripting is one of QuPath's most useful features.
+The previous section described how scripts can be used to automate analysis within QuPath, and apply it in a high-throughput manner across many images within a project.
+
+In principle, scripts in this case aren't actually needed to get the final result - it would be possible to run all the commands for every image manually, and end up at the same place.  The benefit of scripting is that it makes the process a lot less manual, a lot faster, and a lot more reproducible - no longer undermined by a lapse in concentration leading to an error mouseclick.
+
+However, this isn't the only purpose of scripting within QuPath.  Scripts can also be used to access far more features within QuPath, and to be able to customize the analysis in far greater ways to ensure that it answers the right questions.
+
+This section describes a bit more of the technical background needed to make sense of QuPath's scripts.
 
 
-### Combining manual and automated analysis
+### Why QuPath scripts are Groovy
 
-Taking into consideration the above, in cases where the analysis can't be fully automated, and some manual steps are required, the process is usually as follows:
+The scripts produced by QuPath are created for a particular programming language: [Groovy](http://groovy-lang.org).  This was chosen because *Groovy* has a huge range of features, while closely matching the [Java](https://java.com/en/) programming language in which the majority of QuPath itself is written.  Programmers familiar with Java (or [similar](https://en.wikipedia.org/wiki/List_of_C-family_programming_languages)) languages should have little trouble learning *Groovy* quickly, while someone new to programming can also pick it up due to its support for lots of shortcuts and user-friendly features.
 
-1. Create a [Project](Projects.md) containing all the images to analyze
-2. Perform all the manual steps on the first image (e.g. to draw annotations in regions of interest)
-3. Perform all the 'loggable' steps within the same image (e.g. to detect and score cells), and generate a script.  At some point near the beginning of the script you will probably need a line reading ```selectAnnotations();```.  This is where all the annotations are selected for processing.
-4. Perform all the manual steps needed across the other images, e.g. drawing annotations as required.  Save the data.
-5. Run the script generated in step (3) for all the other images in the project.
-
-There can of course be variations on this approach, e.g. where several automated steps are applied first using one script, then some manual steps, and finally some more automated steps with another script.
-
-
-
-
-
-## Alternative scripting languages
+Nevertheless, if someone *really* wants to use another language - perhaps *Javascript* or *Python*.

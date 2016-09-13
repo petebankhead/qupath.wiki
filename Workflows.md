@@ -42,3 +42,6 @@ The new workflow is shown in its own panel.  Right-clicking on any entry within 
 At this point, workflows may seem a bit underwhelming.  The **Command history** is useful for reproducibility, but beyond that it is not actually possible to do very much with workflows directly, or even to save edited workflows for posterity.  This will hopefully change with a future software update.
 
 However, even now workflows are already extremely important within QuPath because of one important feature: workflows can be turned into **scripts**.
+
+
+> Since **scripts** are written in the form of code that is much more computer-friendly than it is human-friendly, they aren't particularly appealing - especially to non-programmers.  Future versions of QuPath might try to hide scripts from view more, so that **Workflows** can be run directly... but currently, I'm afraid it's necessary to go through the process of creating a script to achieve automation.
