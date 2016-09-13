@@ -22,7 +22,7 @@ If only part of a script should be run, rather than the entire thing, then this 
 
 
 ### Running a script for multiple images
-In order to run the same script over multiple images, it is necessary to first make sure all the images are stored in the same [project](Projects.md).
+In order to run the same script over multiple images, it is necessary to first make sure all the images are stored in the same [project](Projects).
 
 If so, then simply choose *Run &rarr; Run for project*.  This will bring up a window containing all the images in the project on the left side, and an empty list on the right.  This makes it possible to select images from the list on the left, and move them over to the right to indicate that they should be processed with the script.  If necessary, all the images can be brought over to the right list if they all should be processed.
 
@@ -78,7 +78,7 @@ To understand how this works, it is crucial to know that, when a script is appli
 
 As an example, let's imagine that there's an application where cells should be detected and classified within specific annotations.  In this example, it is too awkward to try to automatically identify and create the annotations, and so instead they need to be drawn anew on every single image to be analyzed.  The process could then be as follows:
 
-1. Create a [Project](Projects.md) containing all the images to analyze
+1. Create a [Project](Projects) containing all the images to analyze
 2. Perform all the manual steps on the first image (e.g. to draw annotations in regions of interest)
 3. Perform all the 'loggable' steps within the same image (e.g. to detect and score cells), and generate a script.  At some point near the beginning of the script you will probably need a line reading ```selectAnnotations();```.  This is where all the annotations are selected for processing.
 4. Perform all the manual steps needed across the other images, i.e. drawing annotations as required to define the regions of interest.  Save the **.qpdata** file for each image.
