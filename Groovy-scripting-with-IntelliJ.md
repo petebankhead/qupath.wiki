@@ -43,24 +43,29 @@ First, you will need to install the following on your computer:
 
 * Go to *File &rarr; Project Structure...* and select *Modules* on the left menu and the *Dependencies* tab in the center
 
-<center>
 ![IntelliJ and QUPath](images/intellij_dependencies.jpg)<p>
-</center>
 
 * Click the *+* symbol in the bottom left, and locate your QuPath installation.  Somewhere inside, you should find a *qupath* subdirectory containing files ending with *.jar*.  Select this and press *OK*.
 
-<center>
 ![IntelliJ and QUPath](images/intellij_dependencies_select.jpg)
-<p>
-</center>
-
-> **Update:** There should not be a *sources* subdirectory inside the *qupath* directory.  Add this as well to give IntelliJ access to the original QuPath source code.
 
 * Optionally do the same with the *jars* subdirectory in your QuPath installation, if you want access to some of QuPath's existing third-party dependencies.
 
-<center>
 ![IntelliJ and QUPath](images/intellij_dependencies_complete.jpg)<p>
-</center>
+
+
+### Add QuPath source code (optional)
+
+* Before closing the window from the previous step, double-click on the imported *qupath* directory.  In the small window that appears, click on the *+* symbol on the bottom left to attach another directory.
+
+![IntelliJ and QUPath](images/intellij_attaching_sources.jpg)<p>
+
+* Find the *sources* subdirectory inside the *qupath* directory, and add this.  This will give IntelliJ access to the QuPath source code, which can be a huge help when figuring out how QuPath works and writing scripts.
+
+![IntelliJ and QUPath](images/intellij_sources.jpg)<p>
+
+> By clicking on a method while holding down the *Ctrl* (or *Cmd*) key, IntelliJ will open up the source code for that method - if available.
+
 
 
 ### Create a new script
