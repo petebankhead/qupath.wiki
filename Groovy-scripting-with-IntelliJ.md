@@ -54,7 +54,7 @@ First, you will need to install the following on your computer:
 <p>
 </center>
 
-> **Update: ** There should not be a *sources* subdirectory inside the **qupath** directory.  Adding this as well then gives IntelliJ access to the original QuPath source code, making it possible to view it while scripting.
+> **Update:** There should not be a *sources* subdirectory inside the **qupath** directory.  Adding this as well then gives IntelliJ access to the original QuPath source code, making it possible to view it while scripting.
 
 * Optionally do the same with the *jars* subdirectory in your QuPath installation, if you want access to some of QuPath's existing third-party dependencies.
 
