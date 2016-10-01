@@ -5,7 +5,7 @@ There are two main approaches to use QuPath and MATLAB together interactively, e
     * **Disadvantages:** Setup can be awkward; differences in required native libraries can cause conflicts (e.g. the version of *libtiff* used with OpenSlide and MATLAB are incompatible)
 2. **Control MATLAB from inside QuPath (> MATLAB R2016b only)**
     * **Advantages:** Clean separation between QuPath and MATLAB - both can be run as normal, and data sent from QuPath to MATLAB and variables pulled back; Groovy scripting can make this fast and interactive.
-    * **Disadvantages:** Not possible to control QuPath from within MATLAB, so necessary to switch back and forth between applications.
+    * **Disadvantages:** Not possible to control QuPath from within MATLAB, so necessary to switch back and forth between applications.  No direct access to Java classes from within MATLAB - need to convert on the QuPath side before sending.
 
 This section explains how to get started with both methods, and describes some of the tools already available to help.
 
