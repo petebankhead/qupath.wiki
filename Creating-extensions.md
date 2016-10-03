@@ -18,12 +18,25 @@ During startup, QuPath will check its classpath to find out what extensions are 
 
 ## Installing extensions
 
+To install an extension, a user generally only needs to do two things:
+
+1. Drag one or more Jar files containing the extension onto QuPath
+2. Create a *extensions directory* if one does not already exist, or accept the default
+
+QuPath will then proceed to copy the Jars into the directory, and try to install the extension immediately.  QuPath will also automatically install the extension - along with any others in the *extensions directory* - the next time it is started up.
+
+> The *extensions directory* can be changed later inside the **Preferences** <img src="images/icons/Cog.png" width="25px"/> panel.
+
+
+## Removing extensions
+
+Removing an extension simply involves going to the *extensions directory* and removing the related Jar files.  It is necessary to restart QuPath for this to take effect.
 
 
 
 ## Creating an extension
 
-Creating a QuPath extension involves three main steps:
+Creating a new QuPath extension involves three main steps:
 
 1. Write a Java class that implements the interface ```qupath.lib.gui.extensions.QuPathExtension```
 2. Create a companion text file ```META-INF/services/qupath.lib.gui.extensions.QuPathExtension``` with a single line of contents that gives the full classname of the class created in Step 1.
@@ -116,7 +129,7 @@ public class RichScriptEditorExtension implements QuPathExtension {
 }
 ```
 
-Admittedly, the extension does require a separate class to actually implement ```RichScriptEditor```, and a Maven project to manage the dependency on ```RichTextFX``.  Nevertheless, once these have been written then getting them into QuPath is quite straightforward: simply put both the Jar containing the extension and any dependencies (also Jars) into QuPath's extensions folder, and the next time QuPath is started they should be automatically discovered and installed.
+Admittedly, the extension does require a separate class to actually implement ```RichScriptEditor```, and a Maven project to manage the dependency on ```RichTextFX```.  Nevertheless, once these have been written then getting them into QuPath is quite straightforward: simply put both the Jar containing the extension and any dependencies (also Jars) into QuPath's extensions folder, and the next time QuPath is started they should be automatically discovered and installed.
 
 ### A variation
 
