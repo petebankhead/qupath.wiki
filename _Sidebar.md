@@ -4,6 +4,7 @@
  * [[System requirements]]
  * [[Installing QuPath]]
  * [[Roadmap]]
+ * [[Citing QuPath]]
 2. [[Getting started]]
  * [[First steps]]
  * [[Viewing images]]
