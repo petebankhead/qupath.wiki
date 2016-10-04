@@ -92,3 +92,9 @@ View measurements in context by color coding objects according to their features
 ![Versatility](wiki/images/features/qupath_versatility.jpg)
 
 QuPath has been developed as a cross-platform application that runs on Windows, Mac OS X and Linux to support a wide range of applications and image types across pathology and the biosciences
+
+## Project funding
+The QuPath software has been developed as part of projects that have received funding from:
+
+* Invest Northern Ireland (RDO0712612)
+* Cancer Research UK Accelerator (C11512/A20256)
