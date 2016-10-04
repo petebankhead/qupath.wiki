@@ -14,7 +14,7 @@ The following is a very broad overview of what is planned over the next few mont
 
 ### November 2016
 
-* Improved user documentation, with more tutorials
+* Improved user documentation, with more tutorials & screencasts
 * Developer documentation & API stabilization
 
 ### December 2016
