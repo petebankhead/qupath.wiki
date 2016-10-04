@@ -131,7 +131,7 @@ public class RichScriptEditorExtension implements QuPathExtension {
 
 Admittedly, the extension does require a separate class to actually implement ```RichScriptEditor```, and a Maven project to manage the dependency on ```RichTextFX```.  Nevertheless, once these have been written then getting them into QuPath is quite straightforward: simply put both the Jar containing the extension and any dependencies (also Jars) into QuPath's extensions folder, and the next time QuPath is started they should be automatically discovered and installed.
 
-### A variation
+### A slightly different extension
 
 The above extension replaces QuPath's default script editor using a specific method for this purpose.  Supposing that this wasn't the desired effect, and rather the new script editor should have its own menu item (so that either editor could be opened), then the ```installExtension``` method might be modified as follows.
 
@@ -156,3 +156,29 @@ The above extension replaces QuPath's default script editor using a specific met
 ```
 
 This alternative would add a new command to QuPath's menus that launches the new script editor.  It takes advantage of a ```getMenu(String name)``` helper method to request a particular menu (or submenu, through the use of ```>```), so that it may be added wherever is appropriate.
+
+
+### Extension best practices
+
+The extension API is open to change and improvement to meet new needs, making 'best practice' hard to define at this time.  However, one thing that is good to keep in mind is that it helps to have version information in the Jar Manifest file.
+
+If using Maven for dependency management, this can be achieved by including the following in the POM file for the extension:
+
+```xml
+<!-- Store the version information in the Manifest -->
+<plugin>
+	<groupId>org.apache.maven.plugins</groupId>
+	<artifactId>maven-jar-plugin</artifactId>
+	<version>3.0.2</version>
+	<configuration>
+		<archive>
+			<manifest>
+				<addDefaultImplementationEntries>true</addDefaultImplementationEntries>
+				<addDefaultSpecificationEntries>true</addDefaultSpecificationEntries>
+			</manifest>
+		</archive>
+	</configuration>
+</plugin>
+```
+
+In this case, QuPath is able to show the version number defined in the POM under the *Help &rarr; Installed extensions* menu.
