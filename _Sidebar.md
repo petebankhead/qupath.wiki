@@ -3,6 +3,7 @@
 1. [[What is QuPath?]]
  * [[System requirements]]
  * [[Installing QuPath]]
+ * [[Roadmap]]
 2. [[Getting started]]
  * [[First steps]]
  * [[Viewing images]]
