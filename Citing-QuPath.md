@@ -2,7 +2,7 @@
 
 ----
 
-In the meantime, this is the conference at which QuPath was first (in a very early form) presented:
+In the meantime, here is the information for a very early poster-presentation introducing QuPath:
 
 > Peter Bankhead, David P Boyle, Manuel Salto-Tellez, Peter W Hamilton
 
