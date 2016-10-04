@@ -2,7 +2,7 @@ The following is a very broad overview of what is planned over the next few mont
 
 ### Early October 2016
 
-* Add pre-release version of QuPath to GitHub
+* Add pre-release version of QuPath to GitHub for early testing & feedback
 * Add sample QuPath extensions, e.g.
   * QuPath-MATLAB integration
   * Prototype RNAscope analysis
